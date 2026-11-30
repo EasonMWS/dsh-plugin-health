@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T13:07:06.526Z",
+  "generatedAt": "2026-11-30T14:26:47.564Z",
   "hostVersion": "0.2.3-alpha.3",
-  "plugin": "@restregular/dsh-memory@0.51.3",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-G01Az7",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-G01Az7/home",
+  "plugin": "@restregular/dsh-memory@0.53.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-E3isz7",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-E3isz7/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-11-28T13:07:06.973Z",
-      "durationMs": 1908,
+      "startedAt": "2026-11-30T14:26:48.256Z",
+      "durationMs": 2117,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ @restregular/dsh-memory 0.51.3\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 950ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-G01Az7/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ @restregular/dsh-memory 0.53.0\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 1.1s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-E3isz7/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-11-28T13:07:08.884Z",
-      "durationMs": 3615,
+      "startedAt": "2026-11-30T14:26:50.375Z",
+      "durationMs": 3577,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "[dsh-memory-panel] 路由已注册 /memory/api\ndsh web: http://127.0.0.1:42275/?token=I85-_L6iIZSKEiVOX0vxc3PMqPgbXskfFxs99x2Ler0\n",
+      "stdout": "[dsh-memory-panel] 路由已注册 /memory/api\ndsh web: http://127.0.0.1:36169/?token=Xc17LHKJ3LHLkHXdMDuVYPdBd8rJrZdOXA0Ugq_XHzw\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -39,12 +39,6 @@
         "hostCordis": "4.2.0-alpha.2",
         "footprint": {
           "entries": [
-            {
-              "id": "78773933",
-              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-              "state": 2,
-              "disabled": false
-            },
             {
               "id": "include",
               "name": "cordis:include",
@@ -1384,7 +1378,13 @@
               "disabled": false
             },
             {
-              "id": "99d9b0bb",
+              "id": "25d53780",
+              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+              "state": 2,
+              "disabled": false
+            },
+            {
+              "id": "4f7a03e6",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1400,11 +1400,6 @@
         "assertions": {
           "bootOnly": true,
           "activeEntries": [
-            {
-              "id": "78773933",
-              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-              "state": 2
-            },
             {
               "id": "include",
               "name": "cordis:include",
@@ -2366,7 +2361,12 @@
               "state": 2
             },
             {
-              "id": "99d9b0bb",
+              "id": "25d53780",
+              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+              "state": 2
+            },
+            {
+              "id": "4f7a03e6",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2
             }
@@ -2389,8 +2389,8 @@
   "subjects": [
     {
       "name": "@restregular/dsh-memory",
-      "version": "0.51.3",
-      "integrity": "sha512-AngWkEJ5vnKBk2vbuOGXcV0ZjBfN2ZEPoPWhnuVoxWiibUAsHQhvOXhdJm9u++K0lcb3r5zzU7XNhPZP/W6IIw==",
+      "version": "0.53.0",
+      "integrity": "sha512-H/HxJq560hMdZrmO+k8F5zt01lESLXaWHG378tMSHlQActTEDwhvgSVCABbPda3GHoRZMbmlXvDJEsq3vZDUig==",
       "resolution": "registry"
     }
   ],
@@ -2415,19 +2415,19 @@
   "footprintDelta": {
     "entries": [
       {
-        "id": "78773933",
-        "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-        "state": 2,
-        "disabled": false
-      },
-      {
         "id": "dsh-memory",
         "name": "@restregular/dsh-memory",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "99d9b0bb",
+        "id": "25d53780",
+        "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+        "state": 2,
+        "disabled": false
+      },
+      {
+        "id": "4f7a03e6",
         "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
         "state": 2,
         "disabled": false

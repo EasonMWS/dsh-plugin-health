@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T13:10:34.049Z",
+  "generatedAt": "2026-11-30T14:29:11.979Z",
   "hostVersion": "0.2.1-rc.5",
-  "plugin": "dsh-composer-plus@1.33.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-1q7s3i",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-1q7s3i/home",
+  "plugin": "dsh-composer-plus@1.34.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-kPVKNj",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-kPVKNj/home",
   "profile": "health-smoke",
   "ok": false,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-11-28T13:10:34.503Z",
-      "durationMs": 1959,
+      "startedAt": "2026-11-30T14:29:12.362Z",
+      "durationMs": 1329,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-composer-plus 1.33.0\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 1s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-1q7s3i/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-composer-plus 1.34.0\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 690ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-kPVKNj/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-11-28T13:10:36.464Z",
-      "durationMs": 3889,
+      "startedAt": "2026-11-30T14:29:13.693Z",
+      "durationMs": 2347,
       "ok": false,
       "exitCode": 1,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:34913/?token=AGbGefSFSh0C3IY4Dzjl47uZaFt0PwtH2vOjWIVfLt8\n",
-      "stderr": "dsh: fatal load failure: CordisError: cannot create effect on inactive context\n    at Fiber.assertActive (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:1133:9)\n    at Proxy.plugin (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:1622:18)\n    at Proxy.inject (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:1601:15)\n    at apply (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-1q7s3i/home/profiles/health-smoke/node_modules/dsh-composer-plus/index.js:8021:19) {\n  code: 'INACTIVE_EFFECT'\n}\n",
+      "stdout": "dsh web: http://127.0.0.1:42073/?token=p6cL06NYuQt2itBKxXPuXv7w1HoO_a3gY31CZxZpohg\n",
+      "stderr": "dsh: fatal load failure: CordisError: cannot create effect on inactive context\n    at Fiber.assertActive (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:1133:9)\n    at Proxy.plugin (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:1622:18)\n    at Proxy.inject (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:1601:15)\n    at apply (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-kPVKNj/home/profiles/health-smoke/node_modules/dsh-composer-plus/index.js:8024:19) {\n  code: 'INACTIVE_EFFECT'\n}\n",
       "truncated": false,
       "details": {
         "ok": true,
@@ -1198,13 +1198,13 @@
               "disabled": false
             },
             {
-              "id": "584aa520",
+              "id": "895fd6b2",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             },
             {
-              "id": "ae9d9434",
+              "id": "bc872c84",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2046,12 +2046,12 @@
               "state": 2
             },
             {
-              "id": "584aa520",
+              "id": "895fd6b2",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             },
             {
-              "id": "ae9d9434",
+              "id": "bc872c84",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2
             }
@@ -2074,8 +2074,8 @@
   "subjects": [
     {
       "name": "dsh-composer-plus",
-      "version": "1.33.0",
-      "integrity": "sha512-csADpRyiyxKTVuNs8hyovQ/lq9ONdlZ07zm/gcvo5PbtcSmbUd9jmv2t5W0KazAFCOD6FAabDRZkGEd5cwVQXQ==",
+      "version": "1.34.0",
+      "integrity": "sha512-b+hKm3k9DgBnm0oTx9HhYikZuRZ3I2jBkrMrDn0hoqyAywXNl4gw3yNNTIf2+tNF/6hK7RKm4DpFQ9UkLLGMKg==",
       "resolution": "registry"
     }
   ],
@@ -2111,13 +2111,13 @@
         "disabled": false
       },
       {
-        "id": "584aa520",
+        "id": "895fd6b2",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "ae9d9434",
+        "id": "bc872c84",
         "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
         "state": 2,
         "disabled": false

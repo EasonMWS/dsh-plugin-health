@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T13:09:40.258Z",
+  "generatedAt": "2026-11-30T14:28:31.346Z",
   "hostVersion": "0.2.1-rc.5",
-  "plugin": "@nelsonlongxiang/dsh-open-a2a-net@0.8.3",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-HwVZhX",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-HwVZhX/home",
+  "plugin": "@nelsonlongxiang/dsh-open-a2a-net@0.8.4",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-9aLY9W",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-9aLY9W/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-11-28T13:09:40.603Z",
-      "durationMs": 1459,
+      "startedAt": "2026-11-30T14:28:31.793Z",
+      "durationMs": 2025,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ @nelsonlongxiang/dsh-open-a2a-net 0.8.3\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 795ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-HwVZhX/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ @nelsonlongxiang/dsh-open-a2a-net 0.8.4\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 1.1s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-9aLY9W/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-11-28T13:09:42.066Z",
-      "durationMs": 2462,
+      "startedAt": "2026-11-30T14:28:33.832Z",
+      "durationMs": 4240,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:37753/?token=DfX0yKkDufTwPkLGgkx4NBfcSScwNOFY4ctQ3Z6tS24\n",
-      "stderr": "sh: 1: exec: ygl-trees: not found\nsh: 1: exec: ygl-trees: not found\nsh: 1: exec: ygl-trees: not found\n",
+      "stdout": "dsh web: http://127.0.0.1:38205/?token=_Tlu3cXxaT5jKc_8xrRvPa52YNebTPZlXkz2AtnnL5M\n",
+      "stderr": "sh: 1: exec: ygl-trees: not found\nsh: 1: exec: ygl-trees: not found\nsh: 1: exec: ygl-trees: not found\nsh: 1: exec: ygl-trees: not found\n",
       "truncated": false,
       "details": {
         "ok": true,
@@ -640,6 +640,12 @@
               "disabled": false
             },
             {
+              "id": "superagent-member-work-preset",
+              "name": "@deepseek-ai/dsh-agent-preset",
+              "state": 2,
+              "disabled": false
+            },
+            {
               "id": "superagent-observer-preset",
               "name": "@deepseek-ai/dsh-agent-preset",
               "state": 2,
@@ -1222,13 +1228,13 @@
               "disabled": false
             },
             {
-              "id": "f2c4e8fb",
+              "id": "91b08ee8",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             },
             {
-              "id": "c5bc4300",
+              "id": "a15b0b95",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1238,8 +1244,8 @@
           "toolsUnavailable": true
         },
         "hostContract": {
-          "checked": 169,
-          "active": 169
+          "checked": 170,
+          "active": 170
         },
         "assertions": {
           "bootOnly": true,
@@ -1616,6 +1622,11 @@
             },
             {
               "id": "superagent-member-preset",
+              "name": "@deepseek-ai/dsh-agent-preset",
+              "state": 2
+            },
+            {
+              "id": "superagent-member-work-preset",
               "name": "@deepseek-ai/dsh-agent-preset",
               "state": 2
             },
@@ -2090,12 +2101,12 @@
               "state": 2
             },
             {
-              "id": "f2c4e8fb",
+              "id": "91b08ee8",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             },
             {
-              "id": "c5bc4300",
+              "id": "a15b0b95",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2
             }
@@ -2118,8 +2129,8 @@
   "subjects": [
     {
       "name": "@nelsonlongxiang/dsh-open-a2a-net",
-      "version": "0.8.3",
-      "integrity": "sha512-t+42tqq9qAo1EGpeo58WA0GqlgLeQwhbcb8GTM63hHZ7kPBFy91gORbOxUCvsxtnTIFC2gCd+GkjnDpXGh9Ang==",
+      "version": "0.8.4",
+      "integrity": "sha512-okLx7/ga3djvdoBWm6ga4iZJDSEoot+KWgwrvGQlHjc+0xcBi/b4QD0A3UK7sXTfPiD27rLbvSeyXzrFBW6//A==",
       "resolution": "registry"
     }
   ],
@@ -2162,6 +2173,12 @@
         "disabled": false
       },
       {
+        "id": "superagent-member-work-preset",
+        "name": "@deepseek-ai/dsh-agent-preset",
+        "state": 2,
+        "disabled": false
+      },
+      {
         "id": "superagent-observer-preset",
         "name": "@deepseek-ai/dsh-agent-preset",
         "state": 2,
@@ -2174,13 +2191,13 @@
         "disabled": false
       },
       {
-        "id": "f2c4e8fb",
+        "id": "91b08ee8",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "c5bc4300",
+        "id": "a15b0b95",
         "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
         "state": 2,
         "disabled": false

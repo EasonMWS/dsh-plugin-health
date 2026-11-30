@@ -1,49 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T13:07:35.967Z",
+  "generatedAt": "2026-11-30T14:27:24.002Z",
   "hostVersion": "0.2.3-alpha.3",
-  "plugin": "@goodandready/dsh-russian-lang@0.4.38",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-FrYdAN",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-FrYdAN/home",
+  "plugin": "@goodandready/dsh-russian-lang@0.4.40",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-V3vml6",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-V3vml6/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
-      "name": "allow-version",
-      "startedAt": "2026-11-28T13:07:36.319Z",
-      "durationMs": 146,
-      "ok": true,
-      "exitCode": 0,
-      "signal": null,
-      "timedOut": false,
-      "orphaned": false,
-      "stdout": "dsh: allowed @goodandready/dsh-russian-lang@0.4.38 for DSH 0.2.3-alpha.3\n",
-      "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
-      "truncated": false
-    },
-    {
       "name": "install",
-      "startedAt": "2026-11-28T13:07:36.465Z",
-      "durationMs": 1758,
+      "startedAt": "2026-11-30T14:27:24.730Z",
+      "durationMs": 2055,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @goodandready/dsh-russian-lang 0.4.38\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 992ms using pnpm v11.7.0\n",
-      "stderr": "",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @goodandready/dsh-russian-lang 0.4.40\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 1s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-V3vml6/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-11-28T13:07:38.236Z",
-      "durationMs": 3036,
+      "startedAt": "2026-11-30T14:27:26.808Z",
+      "durationMs": 3958,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:38725/?token=6ixPGxsGPLr0HY2zonbX26CCJEpp4T7oPOhLKiBqmhE\n",
+      "stdout": "dsh web: http://127.0.0.1:33753/?token=j7CgGW738olcOQRr8dnP_3iuvmAeoob8wp9zf2kTitI\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1391,13 +1378,13 @@
               "disabled": false
             },
             {
-              "id": "ef40dac9",
+              "id": "15c9ff1d",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             },
             {
-              "id": "319a6b7c",
+              "id": "105fdf59",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2374,12 +2361,12 @@
               "state": 2
             },
             {
-              "id": "ef40dac9",
+              "id": "15c9ff1d",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             },
             {
-              "id": "319a6b7c",
+              "id": "105fdf59",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2
             }
@@ -2402,8 +2389,8 @@
   "subjects": [
     {
       "name": "@goodandready/dsh-russian-lang",
-      "version": "0.4.38",
-      "integrity": "sha512-+VqKVDtnNz8Mq/AI1XMNpFXjvYPtn8/qt7yDSbwdoGL4USsCbKBzyFokXltXsoXDgNapi89lAodlb75c6p70NQ==",
+      "version": "0.4.40",
+      "integrity": "sha512-2v7kxjQZJrbFEf3Y63TMmrF0jvB46JE16ab+SnoqAcYpdgoOl1o1/7aQJw6xt+q+Ic1Zh7ACDNH/5xJCoe+DPQ==",
       "resolution": "registry"
     }
   ],
@@ -2423,8 +2410,8 @@
   "hostBundles": [
     "@deepseek-ai/dsh-web-app"
   ],
-  "level": null,
-  "declared": false,
+  "level": "V3",
+  "declared": true,
   "footprintDelta": {
     "entries": [
       {
@@ -2434,13 +2421,13 @@
         "disabled": false
       },
       {
-        "id": "ef40dac9",
+        "id": "15c9ff1d",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "319a6b7c",
+        "id": "105fdf59",
         "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
         "state": 2,
         "disabled": false
@@ -2449,10 +2436,5 @@
     "tools": [],
     "toolsUnavailable": true,
     "baseline": "host"
-  },
-  "bypassed": true,
-  "bypass": {
-    "level": "V3",
-    "failure": null
   }
 }

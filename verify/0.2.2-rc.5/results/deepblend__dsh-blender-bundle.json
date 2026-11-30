@@ -1,49 +1,49 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T13:05:03.027Z",
+  "generatedAt": "2026-11-30T14:25:18.729Z",
   "hostVersion": "0.2.2-rc.5",
-  "plugin": "@deepblend/dsh-blender-bundle@0.28.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-DByoQ6",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-DByoQ6/home",
+  "plugin": "@deepblend/dsh-blender-bundle@0.31.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-VNxCUR",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-VNxCUR/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-11-28T13:05:03.411Z",
-      "durationMs": 97,
+      "startedAt": "2026-11-30T14:25:19.206Z",
+      "durationMs": 132,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed @deepblend/dsh-blender-bundle@0.28.0 for DSH 0.2.2-rc.5\n",
+      "stdout": "dsh: allowed @deepblend/dsh-blender-bundle@0.31.0 for DSH 0.2.2-rc.5\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-11-28T13:05:03.508Z",
-      "durationMs": 3208,
+      "startedAt": "2026-11-30T14:25:19.339Z",
+      "durationMs": 2892,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\nProgress: resolved 34, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @deepblend/dsh-blender-bundle 0.28.0\n\nPackages: +19\n+++++++++++++++++++\nProgress: resolved 45, reused 1, downloaded 18, added 19, done\nDone in 2.1s using pnpm v11.7.0\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @deepblend/dsh-blender-bundle 0.31.0\n\nPackages: +19\n+++++++++++++++++++\nProgress: resolved 45, reused 0, downloaded 18, added 18\nProgress: resolved 45, reused 0, downloaded 19, added 19, done\nDone in 2.1s using pnpm v11.7.0\n",
       "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-11-28T13:05:06.733Z",
-      "durationMs": 3890,
+      "startedAt": "2026-11-30T14:25:22.285Z",
+      "durationMs": 4572,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:40115/?token=DcEYKJa9wpTyMXSlsyrMpMqmrxLAZS-WXwnJ7_BXihQ\n",
+      "stdout": "dsh web: http://127.0.0.1:41633/?token=1NaTEpuN1WaNNaEMYryCw2IrmSd0AyH6-zvwHi2K2is\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -52,12 +52,6 @@
         "hostCordis": "4.1.0",
         "footprint": {
           "entries": [
-            {
-              "id": "54543906",
-              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-              "state": 2,
-              "disabled": false
-            },
             {
               "id": "include",
               "name": "cordis:include",
@@ -1301,7 +1295,13 @@
               "disabled": false
             },
             {
-              "id": "f7cbe1d2",
+              "id": "3e990fa8",
+              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+              "state": 2,
+              "disabled": false
+            },
+            {
+              "id": "15b4a129",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1323,11 +1323,6 @@
         "assertions": {
           "bootOnly": true,
           "activeEntries": [
-            {
-              "id": "54543906",
-              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-              "state": 2
-            },
             {
               "id": "include",
               "name": "cordis:include",
@@ -2214,7 +2209,12 @@
               "state": 2
             },
             {
-              "id": "f7cbe1d2",
+              "id": "3e990fa8",
+              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+              "state": 2
+            },
+            {
+              "id": "15b4a129",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2
             }
@@ -2237,8 +2237,8 @@
   "subjects": [
     {
       "name": "@deepblend/dsh-blender-bundle",
-      "version": "0.28.0",
-      "integrity": "sha512-3mfVWYRSd9DSfntjVOZWathU7DrhTfrnBvQ+COTYFev76VCwGrtPpCMTmKy4WHz9jpIpCMPr8pLPjjJvRFu34Q==",
+      "version": "0.31.0",
+      "integrity": "sha512-rAjkk8XSiOoGmnjHrn9eULPiyzxs4OeKKTiGDyxGeUMM+fnC5vNIMtvUz9mgaf2EN2BhOwK5Vq3XSI41tv9LEA==",
       "resolution": "registry"
     }
   ],
@@ -2262,12 +2262,6 @@
   "declared": false,
   "footprintDelta": {
     "entries": [
-      {
-        "id": "54543906",
-        "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-        "state": 2,
-        "disabled": false
-      },
       {
         "id": "deepblend-blender-runtime",
         "name": "@deepblend/dsh-blender-bundle/provider-local",
@@ -2293,7 +2287,13 @@
         "disabled": false
       },
       {
-        "id": "f7cbe1d2",
+        "id": "3e990fa8",
+        "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+        "state": 2,
+        "disabled": false
+      },
+      {
+        "id": "15b4a129",
         "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
         "state": 2,
         "disabled": false

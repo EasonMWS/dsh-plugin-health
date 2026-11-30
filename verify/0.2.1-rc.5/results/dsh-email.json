@@ -1,49 +1,49 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T13:10:47.324Z",
+  "generatedAt": "2026-11-30T14:30:12.038Z",
   "hostVersion": "0.2.1-rc.5",
-  "plugin": "dsh-email@1.0.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-s85RVp",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-s85RVp/home",
+  "plugin": "dsh-email@1.0.1",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-GqBEMv",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-GqBEMv/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-11-28T13:10:47.676Z",
-      "durationMs": 102,
+      "startedAt": "2026-11-30T14:30:12.530Z",
+      "durationMs": 200,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed dsh-email@1.0.0 for DSH 0.2.1-rc.5\n",
+      "stdout": "dsh: allowed dsh-email@1.0.1 for DSH 0.2.1-rc.5\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-11-28T13:10:47.778Z",
-      "durationMs": 1845,
+      "startedAt": "2026-11-30T14:30:12.730Z",
+      "durationMs": 2896,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-email 1.0.0\n\nPackages: +68\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 68, reused 10, downloaded 58, added 68, done\nDone in 1.1s using pnpm v11.7.0\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-email 1.0.1\n\nPackages: +68\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 68, reused 7, downloaded 61, added 18\nProgress: resolved 68, reused 7, downloaded 61, added 68, done\nDone in 1.8s using pnpm v11.7.0\n",
       "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-11-28T13:10:49.642Z",
-      "durationMs": 3361,
+      "startedAt": "2026-11-30T14:30:15.656Z",
+      "durationMs": 5340,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:34443/?token=gjJPQiVEbCQTtngH9nqn4W9s7KOTx8zuEaZYYy2BPD8\n",
+      "stdout": "dsh web: http://127.0.0.1:42749/?token=qO1O6eRKm_Jsepda3tdaGfVF2sYu56iisAWtCMJmKtU\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1211,13 +1211,13 @@
               "disabled": false
             },
             {
-              "id": "d495e337",
+              "id": "481d4b54",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             },
             {
-              "id": "e66930a9",
+              "id": "a45107a5",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2059,12 +2059,12 @@
               "state": 2
             },
             {
-              "id": "d495e337",
+              "id": "481d4b54",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             },
             {
-              "id": "e66930a9",
+              "id": "a45107a5",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2
             }
@@ -2087,8 +2087,8 @@
   "subjects": [
     {
       "name": "dsh-email",
-      "version": "1.0.0",
-      "integrity": "sha512-ajjVcDjwZLqZStAAFm5sOnBVKNi0tgyniFi6OPJ6F2O7ID8Ta1nkzWb9tYOqvImVhJxmT6RdOtRyK9m2Jgk5dg==",
+      "version": "1.0.1",
+      "integrity": "sha512-16qTYa4Qi527XgfSb1ASBSWeukW3RxBRXGOncGVC8/AqvGYQY+vgcAb+llPZydSwTm7fPY/1RDmS80sORi5tgg==",
       "resolution": "registry"
     }
   ],
@@ -2119,13 +2119,13 @@
         "disabled": false
       },
       {
-        "id": "d495e337",
+        "id": "481d4b54",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "e66930a9",
+        "id": "a45107a5",
         "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
         "state": 2,
         "disabled": false

@@ -1,49 +1,49 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T13:05:33.017Z",
+  "generatedAt": "2026-11-30T14:25:42.721Z",
   "hostVersion": "0.2.2-rc.5",
-  "plugin": "dsh-whale-whispers@2.1.6",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-d3W2Yd",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-d3W2Yd/home",
+  "plugin": "dsh-whale-whispers@2.1.9",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-pdbFWD",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-pdbFWD/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-11-28T13:05:33.352Z",
-      "durationMs": 111,
+      "startedAt": "2026-11-30T14:25:43.103Z",
+      "durationMs": 138,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed dsh-whale-whispers@2.1.6 for DSH 0.2.2-rc.5\n",
+      "stdout": "dsh: allowed dsh-whale-whispers@2.1.9 for DSH 0.2.2-rc.5\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-11-28T13:05:33.463Z",
-      "durationMs": 1269,
+      "startedAt": "2026-11-30T14:25:43.282Z",
+      "durationMs": 1869,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-whale-whispers 2.1.6\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 659ms using pnpm v11.7.0\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-whale-whispers 2.1.9\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 1.1s using pnpm v11.7.0\n",
       "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-11-28T13:05:34.734Z",
-      "durationMs": 3528,
+      "startedAt": "2026-11-30T14:25:45.153Z",
+      "durationMs": 3874,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:38393/?token=Q16_KVu01mpwL6-kY_o-0_9rzkzVF2oYMq5Wj0xlXxo\n",
+      "stdout": "dsh web: http://127.0.0.1:32859/?token=2ZqM-l1YvuSeHTAQqMthkBKEzbatZwzRh_irh3P3omE\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -52,12 +52,6 @@
         "hostCordis": "4.1.0",
         "footprint": {
           "entries": [
-            {
-              "id": "70035187",
-              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-              "state": 2,
-              "disabled": false
-            },
             {
               "id": "include",
               "name": "cordis:include",
@@ -1283,7 +1277,13 @@
               "disabled": false
             },
             {
-              "id": "04929f81",
+              "id": "8c4710bf",
+              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+              "state": 2,
+              "disabled": false
+            },
+            {
+              "id": "3f287d0e",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1309,11 +1309,6 @@
         "assertions": {
           "bootOnly": true,
           "activeEntries": [
-            {
-              "id": "70035187",
-              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-              "state": 2
-            },
             {
               "id": "include",
               "name": "cordis:include",
@@ -2185,7 +2180,12 @@
               "state": 2
             },
             {
-              "id": "04929f81",
+              "id": "8c4710bf",
+              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+              "state": 2
+            },
+            {
+              "id": "3f287d0e",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2
             }
@@ -2208,8 +2208,8 @@
   "subjects": [
     {
       "name": "dsh-whale-whispers",
-      "version": "2.1.6",
-      "integrity": "sha512-OZyuZ91L3KkuRpKY99gbC5a5A3ZF+XFt7jy5Qw5czTNZRC3vcSPpNCQ0AfXDBBc/K3OaQ3f829iMUxzPtq4sbQ==",
+      "version": "2.1.9",
+      "integrity": "sha512-0UevKxb2JsmEuDt6sUr20TEa7zneSrMgu8/rudpwWobzBrDPjCELLyF5B01Rf0sKTxSnH21oe55p5LzHLSNjBg==",
       "resolution": "registry"
     }
   ],
@@ -2234,19 +2234,19 @@
   "footprintDelta": {
     "entries": [
       {
-        "id": "70035187",
-        "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-        "state": 2,
-        "disabled": false
-      },
-      {
         "id": "dsh-whale-whispers",
         "name": "dsh-whale-whispers",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "04929f81",
+        "id": "8c4710bf",
+        "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+        "state": 2,
+        "disabled": false
+      },
+      {
+        "id": "3f287d0e",
         "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
         "state": 2,
         "disabled": false

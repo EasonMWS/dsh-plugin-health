@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T13:08:10.204Z",
+  "generatedAt": "2026-11-30T14:27:16.773Z",
   "hostVersion": "0.2.3-alpha.3",
-  "plugin": "dsh-paste-dock@0.1.16",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-8l11jM",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-8l11jM/home",
+  "plugin": "dsh-paste-dock@0.2.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-JWs8k2",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-JWs8k2/home",
   "profile": "health-smoke",
   "ok": false,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-11-28T13:08:10.581Z",
-      "durationMs": 1403,
+      "startedAt": "2026-11-30T14:27:17.084Z",
+      "durationMs": 1579,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-paste-dock 0.1.16\n\nPackages: +2\n++\nProgress: resolved 2, reused 1, downloaded 1, added 2, done\nDone in 608ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-8l11jM/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-paste-dock 0.2.0\n\nPackages: +2\n++\nProgress: resolved 2, reused 0, downloaded 2, added 2, done\nDone in 930ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-JWs8k2/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-11-28T13:08:11.986Z",
-      "durationMs": 2871,
+      "startedAt": "2026-11-30T14:27:18.666Z",
+      "durationMs": 2532,
       "ok": false,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
       "stdout": "",
-      "stderr": "dsh: warning: 1 entry did not activate\ndsh-paste-dock (dsh-paste-dock): ToolRegistryUnavailableError: The selected tool registry is unavailable. Load a native or PTC tool registry in this composition before running the agent.\n    at Proxy.selectRoot (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-tools/lib/index.js:757:34)\n    at Object.apply (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:124:36)\n    at file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-tools/lib/index.js:658:35\n    at Proxy.callRoot (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-tools/lib/index.js:688:11)\n    at Object.apply (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:124:36)\n    at Proxy.get (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-tools/lib/index.js:658:15)\n    at Object.apply (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:124:36)\n    at new apply (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-8l11jM/home/profiles/health-smoke/node_modules/dsh-paste-dock/dist/index.js:602:104)\n    at Fiber.execute (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:385:24)\n    at file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:460:34\n",
+      "stderr": "dsh: warning: 1 entry did not activate\ndsh-paste-dock (dsh-paste-dock): ToolRegistryUnavailableError: The selected tool registry is unavailable. Load a native or PTC tool registry in this composition before running the agent.\n    at Proxy.selectRoot (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-tools/lib/index.js:757:34)\n    at Object.apply (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:124:36)\n    at file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-tools/lib/index.js:658:35\n    at Proxy.callRoot (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-tools/lib/index.js:688:11)\n    at Object.apply (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:124:36)\n    at Proxy.get (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-tools/lib/index.js:658:15)\n    at Object.apply (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:124:36)\n    at new apply (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-JWs8k2/home/profiles/health-smoke/node_modules/dsh-paste-dock/dist/index.js:831:104)\n    at Fiber.execute (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:385:24)\n    at file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:460:34\n",
       "truncated": false,
       "details": {
         "ok": false,
@@ -1378,13 +1378,13 @@
               "disabled": false
             },
             {
-              "id": "2c5f67d3",
+              "id": "d535b855",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             },
             {
-              "id": "8a7692af",
+              "id": "a342dea1",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1410,8 +1410,8 @@
   "subjects": [
     {
       "name": "dsh-paste-dock",
-      "version": "0.1.16",
-      "integrity": "sha512-S7AOb4Y6rqBix8RHXNauYrtwbqATkrypNBeCApDrog/cCRrkxo3o1nTWjuIwaU/pjTAm8w6OkSgqv2oZYfA8Rg==",
+      "version": "0.2.0",
+      "integrity": "sha512-Zm/q4crwkSSsOQ3jdgABRRqj0dC0PIdHe38h2QuPuG+6BW10KmoP0tTMRKOsodqJ199MFiiFAVr4ch/rTEsPfA==",
       "resolution": "registry"
     }
   ],
@@ -1447,13 +1447,13 @@
         "disabled": false
       },
       {
-        "id": "2c5f67d3",
+        "id": "d535b855",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "8a7692af",
+        "id": "a342dea1",
         "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
         "state": 2,
         "disabled": false

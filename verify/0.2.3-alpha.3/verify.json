@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T13:12:05.815Z",
+  "generatedAt": "2026-11-30T14:31:01.455Z",
   "tool": {
     "name": "dsh-plugin-health",
     "version": "3.3.0"
@@ -15,15 +15,15 @@
     ]
   },
   "counts": {
-    "V1": 9,
-    "V2": 10,
-    "V3": 200,
-    "none": 31,
+    "V1": 10,
+    "V2": 11,
+    "V3": 201,
+    "none": 28,
     "failures": {
-      "build-scripts-blocked": 8,
-      "gate-rejected": 31,
+      "build-scripts-blocked": 9,
       "not-activated": 5,
-      "boot-import-error": 1,
+      "gate-rejected": 28,
+      "boot-import-error": 2,
       "unknown": 2,
       "shutdown-hang": 3
     }
@@ -41,57 +41,6 @@
         "detail": "[ERR_PNPM_IGNORED_BUILDS] Ignored build scripts: onnxruntime-node@1.21.0, protobufjs@7.6.6, sharp@0.34.5"
       },
       "result": "results/a9i5k4__dsh-auto-memory.json"
-    },
-    {
-      "name": "@anionex/dsh-computer-use",
-      "version": "0.3.11",
-      "integrity": "sha512-gyV+eoK/J2Id7zkvYQkyzf5qKEoH+quoBZZ8PM/JS92ZYadxB4Tlp9LWtu66JzQyAPpV8xVeat1epu2Vu6Rerw==",
-      "level": null,
-      "declared": false,
-      "bypassed": true,
-      "bypass": {
-        "level": "V3"
-      },
-      "failure": {
-        "stage": "declaration",
-        "kind": "gate-rejected",
-        "detail": "the declared range does not admit this host"
-      },
-      "result": "results/anionex__dsh-computer-use.json"
-    },
-    {
-      "name": "@anionex/dsh-turn-rewind",
-      "version": "0.3.14",
-      "integrity": "sha512-WDoUVLWwM0+oPF/89gO34lIIIUxAUwKXD6Nt9hIVb8KD+Pk8B6PwIqaZSaw06T0mPIkt6cFQ1gzQx3eGKVH40g==",
-      "level": null,
-      "declared": false,
-      "bypassed": true,
-      "bypass": {
-        "level": "V3"
-      },
-      "failure": {
-        "stage": "declaration",
-        "kind": "gate-rejected",
-        "detail": "the declared range does not admit this host"
-      },
-      "result": "results/anionex__dsh-turn-rewind.json"
-    },
-    {
-      "name": "@anionex/dsh-vision-toolkit",
-      "version": "0.1.53",
-      "integrity": "sha512-UEIsafO08LlzVdv1iCY90vGLE2zrN2A+EZX9jKScFAyf0HEe8iMgWliGka7gAplmjq8i6ML6Su9yTwojEWfHLg==",
-      "level": null,
-      "declared": false,
-      "bypassed": true,
-      "bypass": {
-        "level": "V3"
-      },
-      "failure": {
-        "stage": "declaration",
-        "kind": "gate-rejected",
-        "detail": "the declared range does not admit this host"
-      },
-      "result": "results/anionex__dsh-vision-toolkit.json"
     },
     {
       "name": "@anysearch/anysearch-dsh",
@@ -126,8 +75,8 @@
     },
     {
       "name": "@deepblend/dsh-blender-bundle",
-      "version": "0.28.0",
-      "integrity": "sha512-3mfVWYRSd9DSfntjVOZWathU7DrhTfrnBvQ+COTYFev76VCwGrtPpCMTmKy4WHz9jpIpCMPr8pLPjjJvRFu34Q==",
+      "version": "0.31.0",
+      "integrity": "sha512-rAjkk8XSiOoGmnjHrn9eULPiyzxs4OeKKTiGDyxGeUMM+fnC5vNIMtvUz9mgaf2EN2BhOwK5Vq3XSI41tv9LEA==",
       "level": null,
       "declared": false,
       "bypassed": true,
@@ -160,8 +109,8 @@
     },
     {
       "name": "@dickpy/dsh-imagegen",
-      "version": "1.22.1",
-      "integrity": "sha512-lmJIt9vApqFuK8CkbG6bpXMzstZuTwwAbtt4kkYHtnCM/u/6ymDVhJote7Sg2SgM2AIBcp46lDgBYzO3iI6/og==",
+      "version": "1.24.1",
+      "integrity": "sha512-TOvyaJm5cms5cM/rf7jiAhHaHT9ib+NPUE5FFGDNu8y5YUUpz/TRn9LjWnkB0T14AHBp7cp1KAb7W1jqG0OCPA==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -204,29 +153,12 @@
       "result": "results/ggboy123__dsh-paper-reader.json"
     },
     {
-      "name": "@goodandready/dsh-cron",
-      "version": "0.3.52",
-      "integrity": "sha512-37dRY59DpI080Xb3O9QE/sMm2xi8HQtP04hu5STylMuee6cSehmsJLcIUaeCFZpSOvLJJ3/nzzxoBOBjnNpiBw==",
+      "name": "@goodandready/dsh-russian-lang",
+      "version": "0.4.40",
+      "integrity": "sha512-2v7kxjQZJrbFEf3Y63TMmrF0jvB46JE16ab+SnoqAcYpdgoOl1o1/7aQJw6xt+q+Ic1Zh7ACDNH/5xJCoe+DPQ==",
       "level": "V3",
       "declared": true,
       "failure": null,
-      "result": "results/goodandready__dsh-cron.json"
-    },
-    {
-      "name": "@goodandready/dsh-russian-lang",
-      "version": "0.4.38",
-      "integrity": "sha512-+VqKVDtnNz8Mq/AI1XMNpFXjvYPtn8/qt7yDSbwdoGL4USsCbKBzyFokXltXsoXDgNapi89lAodlb75c6p70NQ==",
-      "level": null,
-      "declared": false,
-      "bypassed": true,
-      "bypass": {
-        "level": "V3"
-      },
-      "failure": {
-        "stage": "declaration",
-        "kind": "gate-rejected",
-        "detail": "the declared range does not admit this host"
-      },
       "result": "results/goodandready__dsh-russian-lang.json"
     },
     {
@@ -257,8 +189,8 @@
     },
     {
       "name": "@jayyuen66/dsh-danger-guard",
-      "version": "0.1.22",
-      "integrity": "sha512-pUXU8DzE+i9yNe62tqZaaaSazXJOo9pxzuNreiq2o2YesvX12zvBha5itfJIuBTQfBTfSt2K6ltWQDMqbah7JA==",
+      "version": "0.1.23",
+      "integrity": "sha512-42HMPhBMXu0it8chBVqo40tNJ/a3T58Llp/C+iVg5T3W9AHOMVA9xeBY4cXSIcXPWQJ3GfKs0deXO6gXVIzEJA==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -302,8 +234,8 @@
     },
     {
       "name": "@jayyuen66/dsh-scrapling",
-      "version": "0.1.17",
-      "integrity": "sha512-/ibeTbWx2t/fmSoPMqDsMdCoQ4J1tpSjxDSYKjkGWayT0bUcuAWvi5oG7QHl6O/eLbGmukwQug2f0i/pD31nKw==",
+      "version": "0.2.0",
+      "integrity": "sha512-Hi/9fc0SMTeMU44KhKwIOHu1qX2hikcjpUbjLcLNTe2uOVxy4vwRCaqxZmpUZ4e8FDMCDA6NwXnwwuL4dLPsaA==",
       "level": "V2",
       "declared": true,
       "failure": {
@@ -359,12 +291,25 @@
     },
     {
       "name": "@kenz1117/dsh-ui-usage-billing",
-      "version": "1.8.10",
-      "integrity": "sha512-ATXHGXJGZqGr+yJrRiiq4c3YAqxiT5aL5VXQducu7aDe0fG2hbOwYsM1GEnlZl5OOs8bVNTa3HUkajOCqxCe4w==",
+      "version": "1.8.12",
+      "integrity": "sha512-PMYv048lp5qPtj2gkRXy6qhoU8Z+gYiZLRvp0Or0CBxVh/0Gqcaa07nI2AUBeKP9zxpP9WBIPdAJN8O655XViQ==",
       "level": "V3",
       "declared": true,
       "failure": null,
       "result": "results/kenz1117__dsh-ui-usage-billing.json"
+    },
+    {
+      "name": "@lemoncat7/dsh-partner",
+      "version": "2.29.2",
+      "integrity": "sha512-Hn0gWQAVkRUTzuKoaVx4e6tV697tnArc4GqpXpbE30UXA9guEDCbdmx3+RzMlkVhjsaPVmFh5DHwDAX886jJpQ==",
+      "level": "V2",
+      "declared": true,
+      "failure": {
+        "stage": "runtime",
+        "kind": "boot-import-error",
+        "detail": "partner (@lemoncat7/dsh-partner): failed to import: Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-tool-executor-native' imported from /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-7XUp6w/home/profiles/health-smoke/node_modules/@lemoncat7/dsh-pa"
+      },
+      "result": "results/lemoncat7__dsh-partner.json"
     },
     {
       "name": "@limuyang2/dsh-agent-team",
@@ -523,8 +468,8 @@
     },
     {
       "name": "@mars-sea/dsh-commandcode-provider",
-      "version": "0.19.0",
-      "integrity": "sha512-gJSGxjwS0zSyrXGYPUyoh/oUjP1JT1GauBd04+zc8Iu+JG0LlvjxvDK52Jz+FTwd2bxtT5nZn5z3dhqHcFK1/A==",
+      "version": "0.19.1",
+      "integrity": "sha512-nmCVrODPYzIa6BA9AxufZx8Ih82HsxqECEqQhzCY6//Mfqe2zk0ppfUpRWk03wyoPoEU5FoIeHSZ9I3t/03Ntw==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -532,17 +477,26 @@
     },
     {
       "name": "@marsken/dsh-studio",
-      "version": "0.19.1",
-      "integrity": "sha512-WFqxOHmSHVuRy0gxBDOjCezCfOOMo28eD3Xr7zvCGEXz0ZJUYM9jRtbMTmYbcWSrejhPkt1rq1I2uiKLuXNMiA==",
+      "version": "0.19.4",
+      "integrity": "sha512-pofVpiNOK6o7e0hx0jqq8+LwZbrnyoCDf6pSgrmWyp0CRwHTQT2rIy/iv0v5VxyahvwUnZw6Rtie0Rx7axDhGw==",
       "level": "V3",
       "declared": true,
       "failure": null,
       "result": "results/marsken__dsh-studio.json"
     },
     {
+      "name": "@mebular/dsh-plugin",
+      "version": "0.3.7",
+      "integrity": "sha512-mzvKftbHVu2wM4S38wF5jhEjvJYlGzeTJt91x7QG1zplAAjYU+pY62O92RccWlmR9lNNGTASwbGdUq2XjjuBDw==",
+      "level": "V3",
+      "declared": true,
+      "failure": null,
+      "result": "results/mebular__dsh-plugin.json"
+    },
+    {
       "name": "@memef1f1y/dsh-plugin-tts",
-      "version": "0.10.0",
-      "integrity": "sha512-W6Ywb/u6QcEmB4xWyB5n6nI0Pi32Ump0KSSRe9H+ixY1hwhA8FUz7KBqBK1qAyWQq9CxPudZ13XO73/E+KbnlQ==",
+      "version": "0.11.0",
+      "integrity": "sha512-kGBLXsZ4f1tIjKC2MHSl2aiF+RwyqEIwb6pIxwN8owtlg4tfMpvFJFg3Wd4XYWD+TX9ejHvz/rxrVtacXCIFrw==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -550,8 +504,8 @@
     },
     {
       "name": "@michengai/dsh-agency-agents",
-      "version": "1.4.0",
-      "integrity": "sha512-X/lcn6Uiol8sFmMLWbwvp4NASnZMdK0+Ra8A6zmjuC0BMr9ReO9xZ3JEqAmYg0CnvOs/dd6wY79BLDrHHo2Vmw==",
+      "version": "1.4.1",
+      "integrity": "sha512-kys6V+7IEhkbOgUGQoUNfO/bN4u7gZS/3Fe6XP/r+uT79HN4SPRDQb7cVz1d8AnrAiqXV2plimyk7pXXs3KSNg==",
       "level": "V2",
       "declared": true,
       "failure": {
@@ -563,8 +517,8 @@
     },
     {
       "name": "@michengai/dsh-archive-manager",
-      "version": "1.5.0",
-      "integrity": "sha512-aGJzTJ2W6iPUat6LD4sPzvq+eU86v6YW8TeT9h2IgsnPDUDXxotZxk993OUB8rGXBfsYVkJhjp6ZA6+iHlPw8g==",
+      "version": "1.5.1",
+      "integrity": "sha512-yQflTR35foYk+QsexqQCcR6IYYjcHbuGg58V9QygLMkf0fvnkrkxuJd/LACE7rplUG/rx7R3+9TdeZQ2tSJLHg==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -572,8 +526,8 @@
     },
     {
       "name": "@michengai/dsh-automation",
-      "version": "1.1.3",
-      "integrity": "sha512-ShT0YhWdQ5yxNt8/TizG70ajs7exzJPid8ZZopA7IunhCqpnYJfNMYF2CPvSU5DyA5xhpk3xhcMqLnirAuI+4Q==",
+      "version": "1.1.4",
+      "integrity": "sha512-HSA9xiJ+hv88xheBY/5WE0+4RJHH5dsgYpaN6Xqh/cHE71OgCKkYisHryw1yiV4yuCManOETVdPLSGRIhSf8aw==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -581,8 +535,8 @@
     },
     {
       "name": "@michengai/dsh-btw",
-      "version": "1.4.3",
-      "integrity": "sha512-ldaK5yeVPQFbe2zM7dITvwwAiK6OkArPCfftfIqr+M4tq2CzhT8ne3r7Rt/fnsj331qIn22oeJjxwYnyt689ng==",
+      "version": "1.4.4",
+      "integrity": "sha512-4/FOA7aFbFjMJNC101+EivM+0oNFNxZDrlF9LxfDEyZf5bs4wL2e/fl2bRmCGolSuXgJwPaE2j0py/fQQZyHSQ==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -590,8 +544,8 @@
     },
     {
       "name": "@michengai/dsh-code-review",
-      "version": "1.0.15",
-      "integrity": "sha512-/pJJLiOqPyuww4MAoqRij4SVPrAeGK9ZIURE4zd2FU1DtdLanTXan7RjUqqnHEBxwWBEUH8eXWevnLfB9gd7XQ==",
+      "version": "1.0.16",
+      "integrity": "sha512-E3RFkfN5nPso3rLRS04q+Za92UtzKUZWr6jb25FtHJqQA/+BUnJCAjqF95mP4SZj44THxJuBsO/BF21qMbpQpA==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -599,8 +553,8 @@
     },
     {
       "name": "@michengai/dsh-codex-ui",
-      "version": "2.4.7",
-      "integrity": "sha512-w2mCcvbH/3ldElJQQz/QK6O8JCzmm8c5kJx7n2jL9N+kmH1hdFNSvFlBqp/Id4XJgpDwB5n4nkbaURxtXcdiAQ==",
+      "version": "2.4.10",
+      "integrity": "sha512-0JwkMAz42uNyiPdoBh+WvnXlLqbbo5X+yVYY6fpO+czKwvGBZlzsXfyN/HguOIlEoebgY01dt06GD/x3bv7ubw==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -608,8 +562,8 @@
     },
     {
       "name": "@michengai/dsh-im-connect",
-      "version": "1.0.57",
-      "integrity": "sha512-Uu6NRCsAaJWcgEm68XGd0sp+6kEZ0t1dZ4C/ZqpR5bvl9035mWE8KxSyB0TbyeayCvZtXYjAR5j3Eq5Ho1AntQ==",
+      "version": "1.0.58",
+      "integrity": "sha512-dxrdsusinMk47DBVNAPRo1PsWKOY80lJJdBJ3xB0ZmSo1r4u5XEpVjibUUeMuYt6L5aCdfB6mQIWyBfotYs09A==",
       "level": "V1",
       "declared": true,
       "failure": {
@@ -621,8 +575,8 @@
     },
     {
       "name": "@michengai/dsh-pua",
-      "version": "1.0.15",
-      "integrity": "sha512-blouvRH61PHKqmvAcJanTWKy2mrZ1LaPTg8vXRxKK5/+n+ofD38PR9QSX4xkYQ9X03yK7CuXp2yVTqx5wDroFg==",
+      "version": "1.0.16",
+      "integrity": "sha512-oQMBlIXu4cZKyM/dRhWwI2Tw78g1pq6b3asDmHBphCaMLcTEuh4a0E3lp4FIIp/Xk292ORedFCzIjQMZXP4URQ==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -630,8 +584,8 @@
     },
     {
       "name": "@michengai/dsh-simplify",
-      "version": "1.0.13",
-      "integrity": "sha512-lwZbU/Pc2sXKvGp9DrK8bEy3tplv/7hXvWdQTQRO+3CJnWjL7jmF6URQSx1z8mvn0lc2hlZbu8r2BTpOivetUA==",
+      "version": "1.0.14",
+      "integrity": "sha512-4dGz2VSobwPd/byNzHcNOzBbx5hjXwjrvo3hna2r/8D9TBkAiJnQ33BtNaAsKj9uOpL9L0gIVxlyNyo9e5MJVw==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -639,8 +593,8 @@
     },
     {
       "name": "@michengai/dsh-skills-manager",
-      "version": "1.5.5",
-      "integrity": "sha512-rDXjqPUOQ4oJpoekNw+pQK0c3BQFwo575ZoXwNYSuF0wh+l25v8ZbKKn+nDEcgcyw5QIgJxmBhkeqckD1nZwfQ==",
+      "version": "1.5.6",
+      "integrity": "sha512-pLWzxKN3zNDdFa1tue7snufP7KmIHSQrxaDkJeSZgePsvqGnyNYZVpfNz2F0Mxd7ovhgBapSxx8BD1MgIMeBaA==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -657,8 +611,8 @@
     },
     {
       "name": "@mokuyoaxis/agent-guard",
-      "version": "0.3.2",
-      "integrity": "sha512-2GEAdLNmVJFIf4SM2EYqZWy5F/nRN/1OTJ41LHn1FU/dbYKtlvBV9uG095oBsUc5a8E3TgSRVyU2lCDCMAsnjQ==",
+      "version": "0.3.3",
+      "integrity": "sha512-GB9jfsLHwOJ+1iWfa8+PF7+i6+1B/pSz2irUxMEn/ePc81pnuFdt2Q8roHWL9AH8OLcuAtBsoY/ym4T8ePs1hQ==",
       "level": null,
       "declared": false,
       "bypassed": true,
@@ -671,32 +625,6 @@
         "detail": "the declared range does not admit this host"
       },
       "result": "results/mokuyoaxis__agent-guard.json"
-    },
-    {
-      "name": "@mokuyoaxis/dsh-iris",
-      "version": "0.3.2",
-      "integrity": "sha512-MjJA6ZNAhOCNNXOgs9N0sGsijDQIF7GiiKs2+YBSzSstbC13+oIDM6KSvh2qJJthchLj0hm1r3HPv/WdUBqVJQ==",
-      "level": null,
-      "declared": false,
-      "bypassed": true,
-      "bypass": {
-        "level": "V3"
-      },
-      "failure": {
-        "stage": "declaration",
-        "kind": "gate-rejected",
-        "detail": "the declared range does not admit this host"
-      },
-      "result": "results/mokuyoaxis__dsh-iris.json"
-    },
-    {
-      "name": "@momasiku/dsh-pilot",
-      "version": "0.7.7",
-      "integrity": "sha512-qZtVMVNeA4dn7lH4C9DUv7E/Awfv1wDYa6qdfVd38Gs2FOSJCNHl9qMaRJeRiSH7nA8+yl82AzTdhIzBLIz1OQ==",
-      "level": "V3",
-      "declared": true,
-      "failure": null,
-      "result": "results/momasiku__dsh-pilot.json"
     },
     {
       "name": "@morehao/dsh-github-trending",
@@ -718,8 +646,8 @@
     },
     {
       "name": "@nelsonlongxiang/dsh-open-a2a-net",
-      "version": "0.8.3",
-      "integrity": "sha512-t+42tqq9qAo1EGpeo58WA0GqlgLeQwhbcb8GTM63hHZ7kPBFy91gORbOxUCvsxtnTIFC2gCd+GkjnDpXGh9Ang==",
+      "version": "0.8.4",
+      "integrity": "sha512-okLx7/ga3djvdoBWm6ga4iZJDSEoot+KWgwrvGQlHjc+0xcBi/b4QD0A3UK7sXTfPiD27rLbvSeyXzrFBW6//A==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -762,8 +690,8 @@
     },
     {
       "name": "@restregular/dsh-memory",
-      "version": "0.51.3",
-      "integrity": "sha512-AngWkEJ5vnKBk2vbuOGXcV0ZjBfN2ZEPoPWhnuVoxWiibUAsHQhvOXhdJm9u++K0lcb3r5zzU7XNhPZP/W6IIw==",
+      "version": "0.53.0",
+      "integrity": "sha512-H/HxJq560hMdZrmO+k8F5zt01lESLXaWHG378tMSHlQActTEDwhvgSVCABbPda3GHoRZMbmlXvDJEsq3vZDUig==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -771,8 +699,8 @@
     },
     {
       "name": "@smalltailqwq/dsh-client-ui-skin-maid-atelier",
-      "version": "0.1.12",
-      "integrity": "sha512-vzNX10aJIIk15Ce90jb5KnQcaKR/R5005erjebQWXrJjzmKG4Y4ref2cex/GX6laXA2xV60RkB/Ec0eMHYdqPg==",
+      "version": "0.1.13",
+      "integrity": "sha512-bhOctAuqM/CEHctaoVxxBaYH6GQcE2EToniAqihGLdcnLjJnRb8RsXFQenL8JR9YV4QyUtogxwsBNNmuU/FWZw==",
       "level": null,
       "declared": false,
       "bypassed": true,
@@ -787,13 +715,39 @@
       "result": "results/smalltailqwq__dsh-client-ui-skin-maid-atelier.json"
     },
     {
+      "name": "@ssamurias/dsh-fish",
+      "version": "1.1.3",
+      "integrity": "sha512-yfYG/aJGq58pG46yu1JmVcnn7uZpLjpKxK75SOXmm7DFDOhvrPxivTKrN8AnCzwbuJOfvCV01mO8DyIvl1Gu8g==",
+      "level": "V3",
+      "declared": true,
+      "failure": null,
+      "result": "results/ssamurias__dsh-fish.json"
+    },
+    {
       "name": "@stofone/dsh-agent-roster",
-      "version": "1.36.0",
-      "integrity": "sha512-84WE+VX+i/2k+VZlEszbAYWJYxs/Ii49MP5I1CUvtHo6FyVn/OS9ikrcdq6/M5BQykEpPcpB3Md5hlCTYa/B1Q==",
+      "version": "1.37.0",
+      "integrity": "sha512-tMd72WoJWS+ju1uIxP27s/+wTHZmWwgByH6FLFe6k+9t7EN/jeYf9AVNC/9yTwKMnHHOZyHZmkf6Ah3z5oEhVA==",
       "level": "V3",
       "declared": true,
       "failure": null,
       "result": "results/stofone__dsh-agent-roster.json"
+    },
+    {
+      "name": "@struktoai/mirage-dsh",
+      "version": "0.1.0",
+      "integrity": "sha512-zbT3Duxr45c0OAU5jTbkA8YqYNS6OQpgAggVk4gQT9Mi78i5kgfq5we0yo+e8NWBS66kts0DLKDpy2Ky+k8PyQ==",
+      "level": null,
+      "declared": false,
+      "bypassed": true,
+      "bypass": {
+        "level": "V2"
+      },
+      "failure": {
+        "stage": "declaration",
+        "kind": "gate-rejected",
+        "detail": "the declared range does not admit this host"
+      },
+      "result": "results/struktoai__mirage-dsh.json"
     },
     {
       "name": "@suifei/dsh-ai-team",
@@ -900,8 +854,8 @@
     },
     {
       "name": "@twinsearth/w2m-dsh-plugin",
-      "version": "3.7.7",
-      "integrity": "sha512-OuoxH7v59jNGDr3rFrgCQMwQZwu9xbL0hxvm1jiE2GnpUDgi8tmKIqsmCtRJxsGUo849MEOAQkZCB0kAXYI//w==",
+      "version": "3.8.2",
+      "integrity": "sha512-BwDM9/1+3FaG+yzwB622qus3pjJM+btBkP6R3CVXPzuSe8ZIboVKulWd7vFSZpBvhgHwLsSqClfaCBTzpDNSIg==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -909,12 +863,21 @@
     },
     {
       "name": "@vectorize-io/hindsight-coding-agents",
-      "version": "0.8.8",
-      "integrity": "sha512-NqHK64z9gBrblOpaVSaAeHaLQcxPCp7wilY6X4M6k4BvgRO5VwUNY/cMTJZt0C0dJkqEllNY3N6A2fxy3tlfNg==",
+      "version": "0.9.0",
+      "integrity": "sha512-4hlLKun9W5Xqg2WoVVJb+K/L8k82Gfrnrav+rcsM71wBGaKveH6tElCWoVr4g3/gRIgq5RN98E2G4cCoetbyag==",
       "level": "V3",
       "declared": true,
       "failure": null,
       "result": "results/vectorize-io__hindsight-coding-agents.json"
+    },
+    {
+      "name": "@wjj865-code/dsh-orchestrator",
+      "version": "0.43.3",
+      "integrity": "sha512-YNkURNeGwbko1/ATPB9gmfpjhARpOwjkk2sIJe09KDevG4Si/gnCx4dJ5fnUmjG96c2ppD4yYpaxdBUvurURYQ==",
+      "level": "V3",
+      "declared": true,
+      "failure": null,
+      "result": "results/wjj865-code__dsh-orchestrator.json"
     },
     {
       "name": "@wxg-prc-cpg/browser-skill-dsh-plugin",
@@ -945,8 +908,8 @@
     },
     {
       "name": "@zaofan/dsh-qqbot",
-      "version": "1.13.29",
-      "integrity": "sha512-O1uzSEALKaLcfLbDzsPNYNUGoPmIpKkw97d4FoX9iS/HS4MZ5KVO9xSD9J6/viSHeGRFCPiXl4EBtXmaeB0umA==",
+      "version": "1.13.39",
+      "integrity": "sha512-EyxBxHjp9XpitVNFb69X4RplxKpgSWQfz+x6qP7EcLE68vgjLu8ONSVphB7TeE1BxcIBZEDeEwCpqtZ3vGHyHQ==",
       "level": "V1",
       "declared": true,
       "failure": {
@@ -967,8 +930,8 @@
     },
     {
       "name": "balance-dsh",
-      "version": "2.3.8",
-      "integrity": "sha512-RhXX5Vy1v/AbW1J+1+1lr7HoFvw/dYAjvlUE5F2nzFJFaqvXG+E4q3emZbFd1tIruf3+a46trvHaT8SqWtuttA==",
+      "version": "2.4.2",
+      "integrity": "sha512-DIJGpVpCLEZJawnN3fNGLW0xVB3B9kUhH/yYS/F9TkpIzGgFcC2EYVtB8mw4gan0UlJ1i9cHZz3uZ13Jw+b4EA==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -976,8 +939,8 @@
     },
     {
       "name": "billion-context",
-      "version": "0.1.216",
-      "integrity": "sha512-98Q5eSqk0LyemCJ45OrYmZvEd0qpzBjLokthZlQ4yA7yvgUlzuM7fp6iq9dPAJ4N4vaplnvZeld0JxM4S7Ti1A==",
+      "version": "0.1.217",
+      "integrity": "sha512-/jvilLbnwJHwSQvrsXfbslt5gOGApQpX+sVlFpTfKVqPaiXNjjEiQA02ehAr+hSUKPEOTUXd02F3Qc9YjnPn4Q==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -985,8 +948,8 @@
     },
     {
       "name": "cc-safety-net",
-      "version": "2.8.3",
-      "integrity": "sha512-nR4jTWOMpSgdrrhBMjEmQLXDX+GVMQdnHqW3CBJTOgktQu+JnuA/3k6+pQ7OhPIzzuWU23HXVudYnTWVubJ4wA==",
+      "version": "2.9.0",
+      "integrity": "sha512-c5s2p8L7I1oOCWPobgEJ685yFA0MqSwtto2AALwRCGK7bFX8Wfz1cVn5P2JXF6EbZrRo0ktAVFadIfKB9JdUdw==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -1003,8 +966,8 @@
     },
     {
       "name": "dsh-agent-compare",
-      "version": "3.3.1",
-      "integrity": "sha512-GIZyQ7js3ARgFxHHr7dW9KGLm1V9U8yWbVSNNWgp7bcES5ykwIHd24AZc1ip87BK3Y6UWUoCZz9AiplJMa9kkg==",
+      "version": "3.4.1",
+      "integrity": "sha512-fT5WvFrODp4OD2spYDyPYSNQk3yzuqUUnX7d1LFEEa3SvMfTs/uL3ombdDlBdZU3/Ncvqy6RU4j+4DRibeOOwg==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -1012,8 +975,8 @@
     },
     {
       "name": "dsh-agy-link",
-      "version": "0.6.105",
-      "integrity": "sha512-V4kuTRsKfVjNJ2S8Stjb6RL3tqAfqz/uU43mgw/+HjoEqMZ+V1slQGy4NeK557Xkeqz0MQ2HWv5zuI3a2YOI/A==",
+      "version": "0.6.116",
+      "integrity": "sha512-PJ5g6d0MWUzELr2Q8Kjzhu/rcc72BhZFXOrCuJPwejQ7OAIK2qLmT6909Sgi8JTmrH6zaDXTXPX0e6uuwwxhNA==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -1021,8 +984,8 @@
     },
     {
       "name": "dsh-aiyayi",
-      "version": "1.24.1",
-      "integrity": "sha512-UjEuLOk1vrgUewpMgNqr7n6XjPM5ZHWd1DpgX9XF6ObpSOehJ62gQZB6u0HACW0vf4Zlkuw/xWc8ytarg1JRMQ==",
+      "version": "1.25.3",
+      "integrity": "sha512-GySiLFXV8FODiJ9xpJmUzikZqNQBkv8BCa2MQxzwkrC0kozLRRI11xi3kMqI5jzYnTLll8C6dhoBP+BMhxfOPQ==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -1048,8 +1011,8 @@
     },
     {
       "name": "dsh-awesome-optimizer",
-      "version": "4.5.0",
-      "integrity": "sha512-3R8rxhxZsJrSLw1pXzl77Q8bcWc//wgX41GC760+u2UYckTDi8LXZKCHeY+MPJyzOUWoI68LXlgLaEd8Y+ZseQ==",
+      "version": "4.6.0",
+      "integrity": "sha512-u1dWetsaJG0Kg6/98D340c10A3/s6AQz8aLrByEOK6mSvv2QpqEHDy+k1/scXzS7V8cbx+TrwRgmNX3uWxdGpw==",
       "level": null,
       "declared": false,
       "bypassed": true,
@@ -1065,8 +1028,8 @@
     },
     {
       "name": "dsh-bash-terminal-ts",
-      "version": "0.9.5",
-      "integrity": "sha512-EKkRXsPHd2N4UG2kOzEGr7I9ikCaDNmk8iEDrGsyvCIvIxORlTqMu0wqPGWbcw4nh/9a4hhq0t/r9MStfCrm9Q==",
+      "version": "0.10.0",
+      "integrity": "sha512-V/S/9ein67RkrqK4+YZiAR/GzYIbLWvgB39iVzG132Z8+/Xgyycc6Ou6i9Qv4x/6RiNAJ3kD393KQkDRcWMCRA==",
       "level": "V1",
       "declared": true,
       "failure": {
@@ -1105,8 +1068,8 @@
     },
     {
       "name": "dsh-bili-watch",
-      "version": "0.4.19",
-      "integrity": "sha512-o8kIz1mBoCblA0/PtzgW9Hw/7Cv7b7x0INu1ytkuda37HlnVRBQqsn0g7WqNbXZmW04jFgQR0sAtewpF8aQ/Dg==",
+      "version": "0.4.21",
+      "integrity": "sha512-UvKfYGIwpLyNbXy60gJzBQjBOHcRN6BG/jiLjDzWgCweOAdFZHHJKEwzhXrU4yK4NOsb6Im3F3ovf0mgwkHJng==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -1132,8 +1095,8 @@
     },
     {
       "name": "dsh-boot-suite",
-      "version": "2.16.16",
-      "integrity": "sha512-lOyTsi2byOrvNrdKqNmJM9g/VrX5gvs3DrgKOj6uSepny48YYl9F+ndxRxBgboZAhdcI0yvENXIc3HXCDU7rSg==",
+      "version": "2.16.17",
+      "integrity": "sha512-RerwDIFUkFEclucagtboxWT0R+/sp2mEYow9k8bKBS2Zxy9dCVmWQZkouDW+CMCec6/7iErRkgjnA1SYyt1SVA==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -1141,8 +1104,8 @@
     },
     {
       "name": "dsh-bottom-info-bar",
-      "version": "1.30.1",
-      "integrity": "sha512-3BskuHI0xxMy7KpxE/9FHMeXZFIbVh0Awd2jFTb8+LuSsW4OEZu+8St6HADFm8ZdvpvmQh0oycZGtX/QxUa8jQ==",
+      "version": "1.30.2",
+      "integrity": "sha512-YNxyCCKAKH94ETBe/vZcgk8jl1+z+L6XR2pobtMZC6JF95nA0t/FqunwdAxbQcAHSAnYFHn1c5Ue7PUhR64HwQ==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -1159,8 +1122,8 @@
     },
     {
       "name": "dsh-browser-cdp",
-      "version": "1.15.6",
-      "integrity": "sha512-rEEng1Em3fZwR8aPQYCNJrtFWsIix2Ytk/S9GdLT0Vhtbk1mJY6iMhcf3MYN3ok4R4T4n9wTBZct2HSo1rSHwg==",
+      "version": "1.16.0",
+      "integrity": "sha512-g3ZTb7FU4rJAeccHP152+X9Ujb4MRNQUqErsfSLkpA0TKUAfn7pX8V+cf3a2urHXrOPh/5wK5Q9GtAiXQafMQg==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -1168,8 +1131,8 @@
     },
     {
       "name": "dsh-builtin-browser",
-      "version": "1.0.1",
-      "integrity": "sha512-TgE7atx7wauMx+mhU6uBBYD06H0u7VzsxtcLu7D9yNexV34vCXTjY4cFW3RJ32OvAz/EY6IXpYHmhM1ErhN9zA==",
+      "version": "1.1.0",
+      "integrity": "sha512-WIyaCLGA5xHSy0kCeRhiRMFVzk9EoyA8PUVnPbDGTc+lwoZIQYKAFpMWBtjS1XS8pjKfZOf/kC5SIzZLN6q0dQ==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -1221,8 +1184,8 @@
     },
     {
       "name": "dsh-cite",
-      "version": "0.13.1",
-      "integrity": "sha512-PJ40y/1dpe8l702RLWqN5IjIxxvtzuLIxU7zLO0amLgfxopI1Wd3KK0xPwk81GgOyMlaxxa2fSSzIwuLP1dcZQ==",
+      "version": "0.13.2",
+      "integrity": "sha512-JvkBzypngsUW7CPJdBlqg+kQ+1iIRvqyJhHjZDhCQqrLh+G6y2yfeiQYD3+rQDt5Xvfr3O2Jno1LmfoNNXUVwA==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -1230,8 +1193,8 @@
     },
     {
       "name": "dsh-claude-style",
-      "version": "0.22.4",
-      "integrity": "sha512-ns/kEIqa7vzndsoz0mBlMpzeEc4UZCW8nmykXMo5FL0a8c17PvZQypXkzq3kli15RCotj+sPRKf80KbOu4LzwA==",
+      "version": "0.22.5",
+      "integrity": "sha512-dMLVjlaDmR30Shj1TLZT/NxTZSg8+lGj70baWUL5gL3xwkFRxr03ut3eiG+22W5r7Dmz7SVfjTUQmbxH0lSruA==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -1257,8 +1220,8 @@
     },
     {
       "name": "dsh-codex-subscription",
-      "version": "3.2.33",
-      "integrity": "sha512-Ckp2ERPYLd/dUEKneVK0JiabCRoMmvFByzNcl60pGbwyGwm4w+WoWAik757jm2iMagrgDyiFz4iFzWMN0UKX+A==",
+      "version": "3.2.36",
+      "integrity": "sha512-Tc9t04pL6cVPgWQI+pgVSCdZdbDxdbUyQvAczsJmkt7n/RM+bENF8hOaQbg0ar5oH1jw7JKeAxLxOD68DSnZlg==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -1266,8 +1229,8 @@
     },
     {
       "name": "dsh-composer-plus",
-      "version": "1.33.0",
-      "integrity": "sha512-csADpRyiyxKTVuNs8hyovQ/lq9ONdlZ07zm/gcvo5PbtcSmbUd9jmv2t5W0KazAFCOD6FAabDRZkGEd5cwVQXQ==",
+      "version": "1.34.0",
+      "integrity": "sha512-b+hKm3k9DgBnm0oTx9HhYikZuRZ3I2jBkrMrDn0hoqyAywXNl4gw3yNNTIf2+tNF/6hK7RKm4DpFQ9UkLLGMKg==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -1275,8 +1238,8 @@
     },
     {
       "name": "dsh-computer-use-win",
-      "version": "0.6.4",
-      "integrity": "sha512-Sp14LsYn7BwGrAvBF1PfzeEpUMs+9mDivAwFnGoVmSA5SBuDgVG3rTDp+muAbLoJ2Dqd5lANxwUlLmNkTF9Pfg==",
+      "version": "0.6.5",
+      "integrity": "sha512-ur7mqNKfcBC/a/wF7n5+cIIbiM56Isw9ZQQglQw9ReN9Cc8JsAVyH3Ul7oLc8C0w9BVAoQjJX9wx0ShgoLiAyA==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -1292,9 +1255,18 @@
       "result": "results/dsh-config-manager.json"
     },
     {
+      "name": "dsh-config-sync-plugin",
+      "version": "0.4.27",
+      "integrity": "sha512-8CKbUGo/K3HA3Xl5Z4l3bqOZBApgyXSQyHYZGdWnyskBe/YmSS4OU+VI1HSQG80xBlVwCbZI+goYDIBqHDoAIA==",
+      "level": "V3",
+      "declared": true,
+      "failure": null,
+      "result": "results/dsh-config-sync-plugin.json"
+    },
+    {
       "name": "dsh-connect-trae",
-      "version": "4.19.3",
-      "integrity": "sha512-oRduBAN8FiWX2Dz7ifrqBgO8CLnpIMcNSTPyIiugrb7FZ5AIf/baoU2tOixYBroZ1ujgZtCZoW4QtskXR/rImA==",
+      "version": "4.19.4",
+      "integrity": "sha512-kC/d7WUu6yEEJ+NciqoPdlyRya1qhaismFvXc4/4FCePkzT2smgh73xd9+iMYN3VJ120vFLDd+/lpgL2JQe1wg==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -1302,8 +1274,8 @@
     },
     {
       "name": "dsh-connect-workbuddy",
-      "version": "5.34.0",
-      "integrity": "sha512-OmYc4l47sGNQ3CnLXadUax5HIi6YTwyNywvlIaW4q+PaGzc99J7eEouUjiJW+Iv5C1AL7hw7GbKR4VTiZfvLiA==",
+      "version": "5.34.3",
+      "integrity": "sha512-m7FaK7qkDTp4lWkWjfO0Wf3W8quTvCqz0MKjWGEsCb5XP9a35Kipmq6prWfW0OtMF8Nq5YHJx79J2h5vycUTNw==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -1311,8 +1283,8 @@
     },
     {
       "name": "dsh-context",
-      "version": "0.87.2",
-      "integrity": "sha512-GsSNrdiDpbF20DTZItXhnihz6DBXRSNAMbHs6SohshqdgTcGsAW0l2WZHdXwGvaIGLdfGIL/qZ7qsDFFtHLGIw==",
+      "version": "0.88.0",
+      "integrity": "sha512-A+4AS8/JA9szt/QH74Ah9yN9GF0T0Pgvb+4DlqFK4T0zJl7ojotSa60Gq36fgibNpX41tRTNbHdAk9T4gcn3ZQ==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -1333,8 +1305,8 @@
     },
     {
       "name": "dsh-cookie-cleaner",
-      "version": "0.7.4",
-      "integrity": "sha512-qgM2KoYMEEC36qO0/oETy4889fBXED/T/lNtANbbP1KxRyap27vIq5F+weaE6Mdhuh6fq2wscRzjUR6rzaMzrg==",
+      "version": "0.8.0",
+      "integrity": "sha512-+TusyxLVjW1fvVIHPBi6HrxH4IeWvLJwS9486zNzwtPg2mqPIFsYmSptxG62/jD4my7Mhc3w7k/2FfC0NP9ZFg==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -1342,21 +1314,12 @@
     },
     {
       "name": "dsh-cost-meter",
-      "version": "1.9.94",
-      "integrity": "sha512-eDG6Ygs7oSt+dIZTrNdfR1vyPCnZN+8+mxnUUOYYswJovSW+aEYGvSuiWhy7QcLiPjaWwZjkYMKndtP827PDCA==",
+      "version": "1.9.98",
+      "integrity": "sha512-mJztLXTERBUuQ7oKLree7ktMNmX+qhG4KOpfR2u4qrDxCjiZ77IkZaGt4JSQLVbDU0XdIitAr8YfW4/l2EYLSw==",
       "level": "V3",
       "declared": true,
       "failure": null,
       "result": "results/dsh-cost-meter.json"
-    },
-    {
-      "name": "dsh-dafeiyu-life",
-      "version": "2.8.2",
-      "integrity": "sha512-JU/TGP3tmLynTlVMjhrA8rC3bi4d++0hu4DDKupxlhAxvyeiVJHmNOt60veZ51iglPX6Pd1FxZAEOJbqgDJC1w==",
-      "level": "V3",
-      "declared": true,
-      "failure": null,
-      "result": "results/dsh-dafeiyu-life.json"
     },
     {
       "name": "dsh-date-wrapper",
@@ -1369,8 +1332,8 @@
     },
     {
       "name": "dsh-deep-ptc-mode",
-      "version": "2.6.0",
-      "integrity": "sha512-5m6IuAwJ0+mRxZ7deISTbXiBvzNDwSziDp4a1h2BwLEFlg+DRSQ37ljmoQZleM291kmW5aN8MwO6iC+5/6+ZMg==",
+      "version": "2.6.2",
+      "integrity": "sha512-/y/FT2xnCTzPhlYnpTevCVvI+oaRBqo4dIG9nnm6MXUYIGbwGmfzX70E3FFboLflHltlFFM7pbejQDBFr6AOJw==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -1378,8 +1341,8 @@
     },
     {
       "name": "dsh-design-studio",
-      "version": "1.5.0",
-      "integrity": "sha512-jh3a7ouLgAk1xuBnxpDvLk5hrGFD3DJJ3ePM4Nf5+zf+4JMPGsB8kmhf4q6Leu3aIA433u3KTO87kLHwR3pKxg==",
+      "version": "2.0.1",
+      "integrity": "sha512-PXhJq+u3xTGyrafr34N2Elx9c3H8aPGqBXp2Jot9Jabbsyrf430B8MUZEXZqpRWxRgUCNEQcDcmXZmuhWAWh4g==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -1405,8 +1368,8 @@
     },
     {
       "name": "dsh-dream-skin",
-      "version": "11.16.0",
-      "integrity": "sha512-XKkSrI6w+fU8I0mzG2Bog/Zm9WmYcIeP5MDbPp3mUWtRMO27L65Azd6XSDuzstSGIKmTxUSH07OSK2GrPcQNIQ==",
+      "version": "11.29.0",
+      "integrity": "sha512-YD8dACxmUKf/qWcQwkyibToibs0phkUoLSqET0Y7xzvCZS4sjM9cxSzDyvFpaYFBV4Veo1kNfNB3ddRzfnXAVw==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -1414,8 +1377,8 @@
     },
     {
       "name": "dsh-email",
-      "version": "1.0.0",
-      "integrity": "sha512-ajjVcDjwZLqZStAAFm5sOnBVKNi0tgyniFi6OPJ6F2O7ID8Ta1nkzWb9tYOqvImVhJxmT6RdOtRyK9m2Jgk5dg==",
+      "version": "1.0.1",
+      "integrity": "sha512-16qTYa4Qi527XgfSb1ASBSWeukW3RxBRXGOncGVC8/AqvGYQY+vgcAb+llPZydSwTm7fPY/1RDmS80sORi5tgg==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -1423,8 +1386,8 @@
     },
     {
       "name": "dsh-fast-mode",
-      "version": "1.7.45",
-      "integrity": "sha512-k+esEbFoP26GRwcyhXuUXv9PAfhxTwEdUWkoa16VqLxwbLEwMiZ1NnM25BftbM0cPzHfaUjdkf0dMbfUrUfLuw==",
+      "version": "1.7.48",
+      "integrity": "sha512-l2RHWoiD2bpiF+3Kqs8r96g2VGQxl8Ck0l/cy64HERyJ6xXx3bRYPAqrex+iCtC2mTZzG2ypYKzOLREGDavluA==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -1441,8 +1404,8 @@
     },
     {
       "name": "dsh-ffmpeg",
-      "version": "0.7.21",
-      "integrity": "sha512-UhIN9BYX6CDez3cf7msoyRJk888NNxKJMWmwyrw/3OFmBWo+XoBDfVWEVI+F+bjYRxuSIP7XATchmsWsSKXIIg==",
+      "version": "0.7.22",
+      "integrity": "sha512-CeKm9OYlg0rWbgOfrNS8QnYpuLcurfYNenK/bPtTyEBNrkh87PGQLk0WAfWBdfoaacR4Qav63Pss1aTrlE3DjQ==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -1476,8 +1439,8 @@
     },
     {
       "name": "dsh-fish-soul",
-      "version": "0.19.5",
-      "integrity": "sha512-kwTnKxHdhm4Pvg026vqVYfObzg/zv79LmmVlu/PNf87Joxxwtyu9OaPNgbWBROVUwuVP0O8J8zD+ae2htxn9mA==",
+      "version": "0.19.13",
+      "integrity": "sha512-hSFh9tyd0L/6kgapygfb7DfSjic+gRHEPDtc6UDjebfdJ/EBIz+80YxlyW4oR7qMlOtn2T/99yYt0e5jNpaLyQ==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -1485,8 +1448,8 @@
     },
     {
       "name": "dsh-free-search",
-      "version": "0.9.89",
-      "integrity": "sha512-ObFObDkYwHuVl4RCDqRJ+9QY+SOvhvzsg1xQW6q6XCk7Q83zK+x2w9Y/2Q59yQVT54jLMj0pxug+55SpWAfgPw==",
+      "version": "0.9.92",
+      "integrity": "sha512-JKaAccIm16+Tc1B38Mf0KPITE0ubBsal1/XeHJy9TFILbLy122gxRAbYay4WYVZBkzeeGNUypGumI6yR+TJeeA==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -1512,8 +1475,8 @@
     },
     {
       "name": "dsh-gufa-code",
-      "version": "1.3.215",
-      "integrity": "sha512-SmLh9oNOxJft9maMsaMUV49vfkmpCUpviFizU9FB2FcM7VbQOLrmlekOXGZpCFoVRWrYqJyWKaDpd7zEnuppVQ==",
+      "version": "1.3.218",
+      "integrity": "sha512-FSldkjL8u076nrTM2M+uhin+PTeFVGyb0PH6wshRu1Z2R5XzIhUBG0ykbWuCFlxWpm+Q2k/AkCnqAW+AvCummQ==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -1530,8 +1493,8 @@
     },
     {
       "name": "dsh-half-page",
-      "version": "0.4.50",
-      "integrity": "sha512-8L3XvHH4VOAsXbA6yAON9VyVZkT4nbGb1q6Yld2AOUh6/ZnVwOiW8tq3FbgQF+E04i6E2DxK+Y1n+nBFktYPyA==",
+      "version": "0.4.54",
+      "integrity": "sha512-qp31v6d45O+j8c17WgjtsS3LGVVhVA1dAnOZXjYxFB2EGX4zs4v6OHy5urx9E/r+6n9LVJ7ecm2Kr2Ge87QJPQ==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -1548,8 +1511,8 @@
     },
     {
       "name": "dsh-hyperframes",
-      "version": "0.14.4",
-      "integrity": "sha512-rS04OWk+cdmG/evasTPA2pgHI/O4dwWO4WBW7Y/DT6VOstBwAI+PUQUVSqEB7U/KOcaRpZVNJ8bVARjFFtKYLg==",
+      "version": "0.14.6",
+      "integrity": "sha512-tUX/BsWYPu4OfPiGiIj3p6XT93TqJK1di4yzfc6eS+HzmpN+j+VFtXupLnJS2uBVtCIY3+Pw/DpBmBi+560MmQ==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -1613,13 +1576,21 @@
       "result": "results/dsh-input-traffic.json"
     },
     {
-      "name": "dsh-lite-memory",
-      "version": "0.18.86",
-      "integrity": "sha512-f/wRERGKtOsYNPVktqWWpo5RSZst/gxOP3DP05vEUbxzl1I5kMkZDSZMotvSJ+B1eQwPAYPezisSGldVJWxExg==",
-      "level": "V3",
-      "declared": true,
-      "failure": null,
-      "result": "results/dsh-lite-memory.json"
+      "name": "dsh-lit-search",
+      "version": "0.2.2",
+      "integrity": "sha512-oMl+1TxZUXcIPyXPZDNQHka8gzQhIQo3xwodJRMFVvbKV6dJxVaid+ykULSWn6ReAa8utJ2+A+O7Rb16ieQNnA==",
+      "level": null,
+      "declared": false,
+      "bypassed": true,
+      "bypass": {
+        "level": "V3"
+      },
+      "failure": {
+        "stage": "declaration",
+        "kind": "gate-rejected",
+        "detail": "the declared range does not admit this host"
+      },
+      "result": "results/dsh-lit-search.json"
     },
     {
       "name": "dsh-live-token-stats",
@@ -1632,8 +1603,8 @@
     },
     {
       "name": "dsh-m",
-      "version": "0.12.26",
-      "integrity": "sha512-S+AmefGv3xxwCF2dfQqn4vwuIv9Vxqwa+740TkbhNfnYfZ/jpf52MIuR0bHuCGNoSyeHzuA2y9xRrpxKC/4EBg==",
+      "version": "0.12.27",
+      "integrity": "sha512-OhQqUjtObbzz8/I1ZHVudxwdnD38eptBXym7LUWgDfkKY/XBwHOLLYW6PLrBiSMNBKPWsOsrGOU8usz0AfVy3Q==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -1641,8 +1612,8 @@
     },
     {
       "name": "dsh-manage-session",
-      "version": "2.0.30",
-      "integrity": "sha512-wm+7L3fOPGr5vWzfZIc6gzxRSIpy848JaSMfHZpmeYrL6HsRuoxOru3Wfb0pG4Bedg3q8E+XhRQC5X1q6Z/XNw==",
+      "version": "2.0.32",
+      "integrity": "sha512-tURQ2ES+SZT2dtzFmB9qEfZsdr9LcBoelHwOvNOzBf3E0DsjH0bFZSXag/Yu0ZvQh7QkjMEIFRLX1jybubZUOg==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -1650,8 +1621,8 @@
     },
     {
       "name": "dsh-mcp-connector",
-      "version": "0.2.122",
-      "integrity": "sha512-UTNfLwNJvabM71x245T8B8hEyRUilwBUzgSIqSRIQmbKOdPR7HFANOwuIxdz6dvf0DgjBnF7ZsXk/EwPBEt1gg==",
+      "version": "0.2.124",
+      "integrity": "sha512-X1iGCW9KeKAjd8Pb1sAP4pGhOBJTaLkn3mlnrsWFRdIHUafDyO6Dv4Av83Jb8QZD7VxhcKs2PjgqWmiRTn1aPg==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -1731,8 +1702,8 @@
     },
     {
       "name": "dsh-mobile",
-      "version": "0.9.2",
-      "integrity": "sha512-E85tw0k4LmH3ekqVdGx3KH0FJCh1ciOMAwlxJLTACEUH8IpDTfyLtRNoxmEwfjGEiIF1/Zn9+3SEleMhL2H4ow==",
+      "version": "0.9.3",
+      "integrity": "sha512-CvflKKtIWL6miKT1xKBtjSOC58tMKwk/lL295d6KVyeVoHFO9oyFo/14ep+Y1exQCG5yGCmrBvosfAfE2cx9Cg==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -1740,8 +1711,8 @@
     },
     {
       "name": "dsh-mobile-plugin",
-      "version": "0.5.129",
-      "integrity": "sha512-XjylSwg1S6zFLqMr0Ux1gOJqQbrwuaHQ6X2kZCmtkq+VcfzhVYFwihGqcy51LiqX62fe96pIk4Jcs9sZCoqlfg==",
+      "version": "0.5.143",
+      "integrity": "sha512-rB3q0slpJAa1ctJKukdYybfzcP4HSUi5unXl+TF3DSgcJaD/hz7f7zz2b3FgqX1TrgFOdUVGHJMVbAaql01++w==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -1765,35 +1736,9 @@
       "result": "results/dsh-model-groups.json"
     },
     {
-      "name": "dsh-motor-ai",
-      "version": "1.2.7",
-      "integrity": "sha512-vdWObntR4nJPHgJKxRi7NdChzgwT869s1/QoTN48stBBiRK9RWZHKjly6rnkrn+bDbs5w/D4pLefj2LvEY+kEw==",
-      "level": null,
-      "declared": false,
-      "bypassed": true,
-      "bypass": {
-        "level": "V3"
-      },
-      "failure": {
-        "stage": "declaration",
-        "kind": "gate-rejected",
-        "detail": "the declared range does not admit this host"
-      },
-      "result": "results/dsh-motor-ai.json"
-    },
-    {
-      "name": "dsh-multipane",
-      "version": "1.1.10",
-      "integrity": "sha512-4ebylKP1Kv1vSxejCe59vIg0isYkz04G5fiMUacGr/5DvtBCfCSQq22g6kwODqkIo0JU8DuUzvnb3ijUZbN3DQ==",
-      "level": "V3",
-      "declared": true,
-      "failure": null,
-      "result": "results/dsh-multipane.json"
-    },
-    {
       "name": "dsh-music-panel",
-      "version": "0.47.1",
-      "integrity": "sha512-geHmSLo/B0QdqfvJTIf2BqXww13mLj0bnc8HEUuTCrs8smoPR4nL84h9GYmKTFMl4P6iBcQUqjDJwdVrKXGRVg==",
+      "version": "0.49.0",
+      "integrity": "sha512-x9g3lCpMQM9S9839jHLhZQZS5fXStzmCZG6SNNv42nzAWMv4MtdUPFVGAxaaNVPVw3NZcmu8unKDFUXUGBjinw==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -1801,8 +1746,8 @@
     },
     {
       "name": "dsh-notify-me",
-      "version": "1.28.2",
-      "integrity": "sha512-8CQvWCPB6YD1v/DsmpMqhuPRhVI/VIhYT5dPGXW5WriNz8hCAeW1+OMq13GAHyKhjpcSR8LHP7xWcTOvsLtyBQ==",
+      "version": "1.28.3",
+      "integrity": "sha512-entL+KlxbSJ9HvXVFJGJe+cBoGMRFfC6V3ifkhcNL2YllaF5KroLl6Andn6OGcf5uFBMhWhgv+ed8sr4vFpbHQ==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -1810,55 +1755,21 @@
     },
     {
       "name": "dsh-onebot-qq",
-      "version": "0.11.1",
-      "integrity": "sha512-XZn0+6pEoUdBpJSy2Zg4yasdjJ90TEquRIxCQV+vHY7+b8L4ufjNGWfk6ubil8z6poaE09B7cV5SfenpLjIxAw==",
+      "version": "0.11.2",
+      "integrity": "sha512-fkEn2ioLSgECZa13CAW+T+eUKlM1rciiIck1Wqx9jPJkXcMMJIU+V7iewXfDzNEwnHY3EkQYGREfHseIp2atMA==",
       "level": "V3",
       "declared": true,
       "failure": null,
       "result": "results/dsh-onebot-qq.json"
     },
     {
-      "name": "dsh-opencode-free",
-      "version": "0.6.0",
-      "integrity": "sha512-l20oFokgSb1/Fq1tsqgVvksr6gmqfv41uqzGTE79McNsvHev9B4PUubzHpR+aRIzrz3qk0S+fKbq86X73y5vYQ==",
-      "level": null,
-      "declared": false,
-      "bypassed": true,
-      "bypass": {
-        "level": "V3"
-      },
-      "failure": {
-        "stage": "declaration",
-        "kind": "gate-rejected",
-        "detail": "the declared range does not admit this host"
-      },
-      "result": "results/dsh-opencode-free.json"
-    },
-    {
       "name": "dsh-opencode-go",
-      "version": "0.5.1",
-      "integrity": "sha512-q1IOaAUpfAESirYdqRXyAO5E5VybPXG+9El0U3EHejp6mKuoBc4PVm+ii4q4nFGneg+oPaVDsByFimmIeHhurQ==",
+      "version": "0.5.2",
+      "integrity": "sha512-c8XNnn5nbtPwQKPavVvGQt0Ub1lcRR8anIkJIiTNsJF/eRGECYHWuB+LarKR61yVrz3N4ix5ytBAhe+DUfqwUw==",
       "level": "V3",
       "declared": true,
       "failure": null,
       "result": "results/dsh-opencode-go.json"
-    },
-    {
-      "name": "dsh-openwrite",
-      "version": "0.2.40",
-      "integrity": "sha512-79aouc2G/XFqgOfjfBu5gn0DNrCGlbZuxjsCmeYvdElQtQ7FJlRu3ezy2RB6uAGUzvRFYEydTS9jMVlMDc5MxQ==",
-      "level": null,
-      "declared": false,
-      "bypassed": true,
-      "bypass": {
-        "level": "V3"
-      },
-      "failure": {
-        "stage": "declaration",
-        "kind": "gate-rejected",
-        "detail": "the declared range does not admit this host"
-      },
-      "result": "results/dsh-openwrite.json"
     },
     {
       "name": "dsh-ops",
@@ -1878,9 +1789,18 @@
       "result": "results/dsh-ops.json"
     },
     {
+      "name": "dsh-parallel-tools-prompt",
+      "version": "0.2.5",
+      "integrity": "sha512-EU/MXhX2Yk1m+0VmuIMNSd8cBuLDMz7JKaJ0Z0IV4EV+hsptr3KvGSeclnu9RizPgmPN1FoEZGNBc3vS1ozJuA==",
+      "level": "V3",
+      "declared": true,
+      "failure": null,
+      "result": "results/dsh-parallel-tools-prompt.json"
+    },
+    {
       "name": "dsh-paste-dock",
-      "version": "0.1.16",
-      "integrity": "sha512-S7AOb4Y6rqBix8RHXNauYrtwbqATkrypNBeCApDrog/cCRrkxo3o1nTWjuIwaU/pjTAm8w6OkSgqv2oZYfA8Rg==",
+      "version": "0.2.0",
+      "integrity": "sha512-Zm/q4crwkSSsOQ3jdgABRRqj0dC0PIdHe38h2QuPuG+6BW10KmoP0tTMRKOsodqJ199MFiiFAVr4ch/rTEsPfA==",
       "level": "V2",
       "declared": true,
       "failure": {
@@ -1901,8 +1821,8 @@
     },
     {
       "name": "dsh-pdf-mineru",
-      "version": "0.2.4",
-      "integrity": "sha512-xsr6/IC3Emn8AiG3g2EaK8P/9IklDvkj/YD4mYLNtrfl927JBBmVQe0XFxIrpdzo3zfnE0jOcvhI8UXWJjI24Q==",
+      "version": "0.2.5",
+      "integrity": "sha512-bvK25HbdSWkCB9PjU0A7fQK0qZgB37co1e3mVimitBJvUAthkdI90tSwZoXZ7RMqRH9F56MfImntJexvnT3jBg==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -1910,8 +1830,8 @@
     },
     {
       "name": "dsh-perm-gate",
-      "version": "5.10.0",
-      "integrity": "sha512-O8JZpCa6VT4o3gqTpLGxSLouGIZqbySUeN+zZEeyMV6U1+4c+jpryW/KvHnuA5tw3Z6GlwkovP4rWaAPXnQNzg==",
+      "version": "5.10.1",
+      "integrity": "sha512-0a43GdYFAQUh6ocXjBzTvaiSX05T8wxUbRstOJez2kQIHDZZi5dGf7QeI5tmufo+6XVgxgn5WVz40Snma2YeRw==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -1936,15 +1856,6 @@
       "result": "results/dsh-pet.json"
     },
     {
-      "name": "dsh-pet-live2d",
-      "version": "3.7.0",
-      "integrity": "sha512-BOSQ5trQf9I5ovP5ctfB551EGzeDVUe822qOX+cSiYqN2ZaXm+sy30b485uv0l8PlkQVImZCBtzK0tB5cidL6g==",
-      "level": "V3",
-      "declared": true,
-      "failure": null,
-      "result": "results/dsh-pet-live2d.json"
-    },
-    {
       "name": "dsh-plugin-guide",
       "version": "0.5.12",
       "integrity": "sha512-7MrG7sTUCM96jjCHZ5gurBJIU2YWQXfS8vNSpCjZAB9d2UoO36j/kFzuLrs7skILtVdtYt6Kgwb8s82eX9oZvA==",
@@ -1963,6 +1874,15 @@
       "result": "results/dsh-plugin-health.json"
     },
     {
+      "name": "dsh-plugin-image-workbench",
+      "version": "1.1.135",
+      "integrity": "sha512-Yh7qgiOSIpsMsCtsXwPTTrl1zo3NpQngVcgj2efotGV1BHeOKE74k/KZzIM98QWCW9iZGVeGsNG/tu6LqfUADg==",
+      "level": "V3",
+      "declared": true,
+      "failure": null,
+      "result": "results/dsh-plugin-image-workbench.json"
+    },
+    {
       "name": "dsh-plugin-memory",
       "version": "0.21.0",
       "integrity": "sha512-2dZkXbJTQG7EM0N1YYiiUtjTM3gQw26k6t9C7sQdhzTclhVpSwAep76Ehh48fGSHwguLgucovo2hjINennY9dw==",
@@ -1979,6 +1899,15 @@
       "declared": true,
       "failure": null,
       "result": "results/dsh-plugin-save-token.json"
+    },
+    {
+      "name": "dsh-plugin-subagent-director",
+      "version": "0.9.2",
+      "integrity": "sha512-IwkLMquoq2hh1cv3gEAgskLS3PAOD5G5AWjdhZCmJl9eqR3uw92HQWIkFVCd6E9vb06cE6cJFdcqFIOyQYF1LQ==",
+      "level": "V3",
+      "declared": true,
+      "failure": null,
+      "result": "results/dsh-plugin-subagent-director.json"
     },
     {
       "name": "dsh-plugin-subscriptions",
@@ -2004,8 +1933,8 @@
     },
     {
       "name": "dsh-plugin-toolkit",
-      "version": "0.23.0",
-      "integrity": "sha512-Yi75jy3qh0o7xHpQPO/Bmy96/hR1ABBTs2NWwqWouy+i150l7BqU4r/9OQ0XqU0R0p5p2rZho/XwnPDrv+F0Fw==",
+      "version": "0.23.1",
+      "integrity": "sha512-AfIlUzFdSppecOTGepdduiWIXlS71qoUj0XMJzynU6XnpgVVmvWCXvkgF8A8XPAX6jgjm4sRi+RMKaoL9fpXAA==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -2022,8 +1951,8 @@
     },
     {
       "name": "dsh-plugin-weixin",
-      "version": "1.5.14",
-      "integrity": "sha512-DKN8VXvfDR+HM4/0sX0Oh/pr0/E1e6OZ1LEex91kJf50Q0fWfHpbsdJO/U/VCogAOyYXmLiJzyLa0Imydnm7Xw==",
+      "version": "1.5.15",
+      "integrity": "sha512-QRhUCN0Kip3DyjXZHQVT6CGT2Cffxk5aVftxUqIPuKygZ5o9bcgjwRnDaDX7Ni2jFmc5+DrKHR5+dJDB+MYg/Q==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -2049,8 +1978,8 @@
     },
     {
       "name": "dsh-ppt",
-      "version": "1.1.0",
-      "integrity": "sha512-/1GHFGobiGrE74m3j0u7Zz5BvlQEEHzz973IahfBQgiAaNR2Wo/WVuGgX335lB2VoyqTqYf7sJR5IwIYK/hs0A==",
+      "version": "1.1.4",
+      "integrity": "sha512-hqQupiR1b+EQrhVBsp63vK3GK2CyAyy7XJ2TCEW9KxuPpHYCjfc9EzkwnyyamJA+ZD1dlURO8MIhhkxTTl66uA==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -2058,8 +1987,8 @@
     },
     {
       "name": "dsh-preset-doctor",
-      "version": "0.9.6",
-      "integrity": "sha512-fnQsl7Kvf7yfUWBflwCLRDXoAhT2/0UyWZZElS2hr1oJaBZ21FP6owgRdyJPEeZxL/AoZKUVhapnx5XRVZN+IQ==",
+      "version": "0.9.7",
+      "integrity": "sha512-3sNR2PsMOk4OjNu0K9sBFcJh9RTyxANnQAPXMi9StlPxuYOSD4KHu6WALokYDCBWQC6tkCvTxOLoKyAwVbtNXQ==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -2067,8 +1996,8 @@
     },
     {
       "name": "dsh-prime-memory",
-      "version": "0.29.5",
-      "integrity": "sha512-R+NhkGdr9zOf8dGCXxa0narPTbBSpOBgC/qM7lStpRQl2hpZ+Ww2LSXrqRsMJLcGfbQC8kfawLTFPcirutg9ug==",
+      "version": "0.29.8",
+      "integrity": "sha512-Y+s5tGaZi0FCHf62Ug9FSrZyVIAAF2W1IHA/mJHLOkliIKLLV3JTvzt5P+0PKMNAtIQdUzRoH+vUj4NtcQgLUw==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -2084,6 +2013,23 @@
       "result": "results/dsh-profile-stats.json"
     },
     {
+      "name": "dsh-prompt-coach",
+      "version": "0.4.29",
+      "integrity": "sha512-JGPgrxFAhVjKq0IlNeHXLuU9OJjVHdpTbT3wjFMuPPCN8/LtJ+S7a9DIDMcWyQ73Ko7f5TUALqvEEZAsZfseEA==",
+      "level": null,
+      "declared": false,
+      "bypassed": true,
+      "bypass": {
+        "level": "V3"
+      },
+      "failure": {
+        "stage": "declaration",
+        "kind": "gate-rejected",
+        "detail": "the declared range does not admit this host"
+      },
+      "result": "results/dsh-prompt-coach.json"
+    },
+    {
       "name": "dsh-prompt-setting",
       "version": "0.3.0",
       "integrity": "sha512-WmhDCdc2AK78NTW+Bjk666iuNNV82/b7wGLOWJyfUvS6yDkyJvh2C9pK0Ii8KYxK/vUUUp58PDBemkBDa9c1iA==",
@@ -2094,8 +2040,8 @@
     },
     {
       "name": "dsh-qq-link",
-      "version": "1.6.8",
-      "integrity": "sha512-+fAmZ4jn923tkJc5ENORzoop7A+0mGm2dzXWH4iLko1/Pb7yACAmVQmT8kAjtY33YiJNBkwewadP6tKVHzkVFA==",
+      "version": "1.6.9",
+      "integrity": "sha512-ef+iYwWWNlWinlOQQIgBTz9mUNG/LR1FwUbHsrgJGiCSvl3SFlv1pFHQmS8zDUDVK1TVXp9cI+D2Qnydu6baXA==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -2125,8 +2071,8 @@
     },
     {
       "name": "dsh-remote",
-      "version": "1.5.0",
-      "integrity": "sha512-NsY1BH7QfxA+srVKw5nZJ+rqAxELKachXe7uwcn0kwBA8O4XL05PO8kfDH6jqjCf7cnWIxMZiSsj9pCkOKFCDw==",
+      "version": "1.6.3",
+      "integrity": "sha512-+oMZcTDVGJZoKj1d4LZj/Ho6Yf2FKiGYxnUog6cNhcdyntXETa7KZezyLWaBU0JbwGWT1xVo9Qp2U6NWyHiQ4A==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -2134,8 +2080,8 @@
     },
     {
       "name": "dsh-remotion",
-      "version": "0.13.4",
-      "integrity": "sha512-9kWreMKMqT9B/MGl+EpEQbgPvh7EXvo4zwCYQShdcwj8IvlmIZ7gkjLGlOWBJNnK/KSkH9llLgBgdQuDvdbTQQ==",
+      "version": "0.13.6",
+      "integrity": "sha512-7oM10z4nACZ2y8z4k1A4GfYZr+gb/ouWpfb55inl7QRt8Cbltk9vezE6n71cmNgGam7AEc+3O5pthyKZmTN+sA==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -2143,8 +2089,8 @@
     },
     {
       "name": "dsh-rewind-plugin",
-      "version": "0.24.1",
-      "integrity": "sha512-hUfMhRurkDmr4l57uITp3lVIZS9n9cQAxCJjp0mphOE7rvzpre1Hj4FgY0U+tePetwx70GZCLpYPGNSsSv/kLA==",
+      "version": "0.25.0",
+      "integrity": "sha512-zaMvYTUZYL4SvyGT9iAOdTVRLRyM350AnGa60YOko38RCJ7xfuP0vJERltchPPZaEDcW4TKqPQ09il2w4AmefQ==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -2152,8 +2098,8 @@
     },
     {
       "name": "dsh-roost",
-      "version": "1.4.7",
-      "integrity": "sha512-TUQd5Ko3YYLl56/GpZwFI7C7p5NUBQee0Zz2+yaI1nkj7hF85IWFVeCH7IhoXVrC2XqHR7LG7smkwGEutCcLfg==",
+      "version": "1.4.9",
+      "integrity": "sha512-vES/gM4mYQv4HZbDC48hmGzOwSH6mCBMSnEfeBshUEul4gDJksYmWonG3mjKe7VRyGwS4BvSzSBTrPV2e2N1VQ==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -2200,8 +2146,8 @@
     },
     {
       "name": "dsh-session-guard",
-      "version": "4.4.5",
-      "integrity": "sha512-wVVSWwYNobUQUGJlBYVScfZNZfAMQ/7B3801XGSaAzGNt6bH2KyNKCIMXeqLMYVb9dgiAAfpeZLG1Pi9+1GkVw==",
+      "version": "4.7.0",
+      "integrity": "sha512-raFhr3KsyvLSKNxvtJEMhNRPWUKQPUpa94SZ41xknKXSIKq+J/OY7ns40i4laitPlvWU9MgJgL9SeRJbf3Hpdw==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -2263,21 +2209,12 @@
     },
     {
       "name": "dsh-talk-map",
-      "version": "0.8.11",
-      "integrity": "sha512-f+GJgPegRLQ/zwVcTJ1Ot2AwnICGGt1UjkmGCookyr4W30d55Cd/9SVFzU9WPdV+ihwd4y+kp8Wb03X0O8+Fhw==",
+      "version": "0.8.27",
+      "integrity": "sha512-fh4EtpO0/k7/G4CIFqOilvu8BCW8D1dwd0wtnNgU+7Frviol2D20rWz8o56yMOSIQ8QZ7ERQAoLBtrVgidx5jA==",
       "level": "V3",
       "declared": true,
       "failure": null,
       "result": "results/dsh-talk-map.json"
-    },
-    {
-      "name": "dsh-task-ledger",
-      "version": "0.2.8",
-      "integrity": "sha512-OACAjwKGkRmOSV53OIjVMjSJwcBRJh5v/ty3C3ayhUX8edvmCpjtpyW8Df07atKjTfvgfu0YHK93S+zPeynMHw==",
-      "level": "V3",
-      "declared": true,
-      "failure": null,
-      "result": "results/dsh-task-ledger.json"
     },
     {
       "name": "dsh-tg-bridge",
@@ -2290,8 +2227,8 @@
     },
     {
       "name": "dsh-thinking-levels",
-      "version": "4.7.8",
-      "integrity": "sha512-xWymCKW3GmlrQiMizjekP44pdTArWTIDBt3Y8ahZsQvMjkynz+qMbmj0XcHeVzJobRcIS77MoAJzqBLnYz0RpQ==",
+      "version": "4.13.3",
+      "integrity": "sha512-nwvF1wAvt7K6kwY122fWDg5RCKy8Hvq0ORey8yjZ1anMeYftIHWkomNViin5+6nvA2Vjw7lz1YmRZvNZOZQlIQ==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -2299,8 +2236,8 @@
     },
     {
       "name": "dsh-tidy-display",
-      "version": "0.6.8",
-      "integrity": "sha512-eQhlpXqVnw9KQ79+DoxT0UKIlg9CeeP7H15lLdLr7gCki9uciaiNyVwuhI5H7wtgVo4d10e7Yd2Vr+8LfRPByA==",
+      "version": "0.9.0",
+      "integrity": "sha512-POEKUXXfBENP5gM3Y9yQSbC6Z3avYXbQ42GA87Glmwk2C7NvZMc9WohJK3p8HllqpfRZIDljKZ15bZtJCzWrVw==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -2317,8 +2254,8 @@
     },
     {
       "name": "dsh-tokenbank",
-      "version": "0.2.6",
-      "integrity": "sha512-03Ctnq3nkOqEi48W9FbZ3dfkDu3LscTWA83gjEFbynvNPQJPQg2cN2NYTAd2HgxJZDp4IuGokv/h4UxdJ+1NxQ==",
+      "version": "0.2.7",
+      "integrity": "sha512-SkAs73fQvuGqwM+QxyefeIZNURhMFI/B5jiJV/uFf5wAnFgKjLchW2l+5NBfsgU626MkjWNuKIKEL350ULNZmw==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -2326,8 +2263,8 @@
     },
     {
       "name": "dsh-trust-check",
-      "version": "0.2.6",
-      "integrity": "sha512-schcUuzkx9W/nHxKhCBg4yErYnQZlkNwI55l2M8Fo9XlCDpiBBHETPISzZFVz66xLyJF0LgC5uyljxYS5OTASg==",
+      "version": "0.2.8",
+      "integrity": "sha512-In8kx311I9Z+/VveVwbuEuDdILRGVTZ8NUx4VAuAn7C0pfId+z263kJ0MacGWTMHKFk+2iyyIWFPSOsXXUFA6w==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -2335,8 +2272,8 @@
     },
     {
       "name": "dsh-union-search",
-      "version": "0.13.0",
-      "integrity": "sha512-qL/hCa2to1n/uJ994FhqOe8qTcM3HTr/8biqI47m/CUD4wlM4xTLP9PsyGffNv8umEqoLF8Q/F/rXcgbFjGpKw==",
+      "version": "0.19.1",
+      "integrity": "sha512-mV5zI25GQoHiUr+t63iq0N+XM2YPKT9lYp7fivMJKSZiXwAaBU+EW7D3KL+DAS2oDWfxOcPXHZne/10E8fjd+Q==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -2353,16 +2290,42 @@
     },
     {
       "name": "dsh-unlag",
-      "version": "1.17.11",
-      "integrity": "sha512-0g4ijMplqyq2pZ2bbfuzkRWh9SIzQv7M0mTQMrm6qUb//6dpiqgDDPkHn9pvx2J1wyTqzLnYMYkdMw7Xl0hbbA==",
+      "version": "1.17.13",
+      "integrity": "sha512-OgnfLHlUejsUCbL5sAERDkDNBBHizjMhErrNC/g8DacZGPzEbefO39VqxVbS6HAzMJC+ORMay98Q1c2K/qyEaw==",
       "level": "V2",
       "declared": true,
       "failure": {
         "stage": "runtime",
         "kind": "unknown",
-        "detail": "dsh web: http://127.0.0.1:37609/?token=yHTJzdMj8Y0x6AkFMs6IRZLToDdURAH9xbkoKlHSIFI"
+        "detail": "dsh web: http://127.0.0.1:33697/?token=dUD0AkGIZW9lLuu5DjjB5Iu0KrQXz9KcrYUjqkdLfQY"
       },
       "result": "results/dsh-unlag.json"
+    },
+    {
+      "name": "dsh-unlimited-retry",
+      "version": "4.0.1",
+      "integrity": "sha512-WuQS+fO6Ez+bowedl56TeXsEGR3mrRsZS2RPaGKaOTeWg7OxmPCH25ZCAbXYGOk3v1ZyW2GWV5j7WK38OV4oMw==",
+      "level": "V3",
+      "declared": true,
+      "failure": null,
+      "result": "results/dsh-unlimited-retry.json"
+    },
+    {
+      "name": "dsh-video-gen",
+      "version": "0.2.4",
+      "integrity": "sha512-P7+AQkptDvmu4GIEZEODmrsABNnCwLLuwwpv2h/hxbJolWWsovMPcTImBeyTrrdaZG/ncH+N7qVsKazsIPrR0g==",
+      "level": null,
+      "declared": false,
+      "bypassed": true,
+      "bypass": {
+        "level": "V3"
+      },
+      "failure": {
+        "stage": "declaration",
+        "kind": "gate-rejected",
+        "detail": "the declared range does not admit this host"
+      },
+      "result": "results/dsh-video-gen.json"
     },
     {
       "name": "dsh-video-skin",
@@ -2384,8 +2347,8 @@
     },
     {
       "name": "dsh-vision-router",
-      "version": "3.4.0",
-      "integrity": "sha512-89lp7xFrdwe/VzuJCQaoPz+WmXWHl5cg8QonQHtJ5sw7qKAmfs9fvqTuFSAD/Ge+SIeBytNWUvwC9tc7PRVEOg==",
+      "version": "3.5.0",
+      "integrity": "sha512-sabySUIppwZg8whFsA5Tc2l8PRtHS7Vwyl5ncBidWNM8qxUAdGjV6Z4LGrqoeB+YwR0/8XHxDbSasxyaKcUiQA==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -2393,8 +2356,8 @@
     },
     {
       "name": "dsh-voice",
-      "version": "0.11.4",
-      "integrity": "sha512-xLJWk2zAhxziytusbCEL3BhkKYg4uE72AUK+KwXxMZDH7muejNI6QaEtuIt9HOBhQEPYvg56YPA4m0qZadvPhw==",
+      "version": "0.11.5",
+      "integrity": "sha512-PFJz17xJChPtUG867zNqbY1HogQ69sDT7QiGFPgPBG2mY2gPn1oPcNBDn0eJhj+0Zmq7V+nznn6cf3gLneUliA==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -2429,8 +2392,8 @@
     },
     {
       "name": "dsh-whale-whispers",
-      "version": "2.1.6",
-      "integrity": "sha512-OZyuZ91L3KkuRpKY99gbC5a5A3ZF+XFt7jy5Qw5czTNZRC3vcSPpNCQ0AfXDBBc/K3OaQ3f829iMUxzPtq4sbQ==",
+      "version": "2.1.9",
+      "integrity": "sha512-0UevKxb2JsmEuDt6sUr20TEa7zneSrMgu8/rudpwWobzBrDPjCELLyF5B01Rf0sKTxSnH21oe55p5LzHLSNjBg==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -2464,21 +2427,12 @@
     },
     {
       "name": "dsh-windows-mcp",
-      "version": "0.2.13",
-      "integrity": "sha512-QMO9ncZ+vLoZGBXr+ZZkI+d31Hr+bgkDIQkL4j0WVNTazG7ak7fOisYitnq+5SGUwa0NJSiWI/Lb+pq2I/hy1Q==",
+      "version": "0.2.14",
+      "integrity": "sha512-02YQMLLBHy8R4XPXMgqelcGl0FcttH/HuUtUF8nHe/6koP9H1e5sSodVNWgjb27bWZ0fkLTiycOHOmp/Rtal7Q==",
       "level": "V3",
       "declared": true,
       "failure": null,
       "result": "results/dsh-windows-mcp.json"
-    },
-    {
-      "name": "dsh-workplan",
-      "version": "3.4.1",
-      "integrity": "sha512-nM/3JhHtiBt9ezqlYQ0X9LIg0CdXJ4wuaX8pov9k4gjkghhLOfGW8oD3gLGgXRuxAl1dGasaHxHXqF/BAzD5Zg==",
-      "level": "V3",
-      "declared": true,
-      "failure": null,
-      "result": "results/dsh-workplan.json"
     },
     {
       "name": "dsh-ws-recency",
@@ -2500,8 +2454,8 @@
     },
     {
       "name": "dsh-xiaomi-tts",
-      "version": "5.7.0",
-      "integrity": "sha512-P4uHaIIMDeyP7Q9oR6vBZgLs4Z8d1aoPOKZdbaTsbNxJe/s0pDZsT0mB7NBYULyYznA97Id0NivJtQcKRjLaKA==",
+      "version": "5.7.2",
+      "integrity": "sha512-lc6MrjU8hXBLHxz9y1EdtuL2CqPim5M83rZbx/riV6ozBZYGA78m+JvJfgzcOw4d7qcJnxx5yY8zsvcWuBuoBw==",
       "level": "V3",
       "declared": true,
       "failure": null,
@@ -2517,13 +2471,43 @@
       "result": "results/dsh-xingxi.json"
     },
     {
+      "name": "dshhub-market",
+      "version": "0.8.60",
+      "integrity": "sha512-ZwosVdEtxQFffiggXCK9gaV9yUovEk/bwNXGRoM+qUj/nxzGdeZ/sJIueuI+ZozYDIpSK2oT0PzyPWBg0w5kfg==",
+      "level": null,
+      "declared": false,
+      "bypassed": true,
+      "bypass": {
+        "level": "V2"
+      },
+      "failure": {
+        "stage": "declaration",
+        "kind": "gate-rejected",
+        "detail": "the declared range does not admit this host"
+      },
+      "result": "results/dshhub-market.json"
+    },
+    {
       "name": "dshmarket",
-      "version": "1.84.2",
-      "integrity": "sha512-3EKXhI11oZNDoqynfT0T+fyvJ4j9z9Hb6rWYx+eNUB0pG6o2c8Q+HXk+5KWHVxKS881yzXLglZ+Bin1HjDfyng==",
+      "version": "1.85.1",
+      "integrity": "sha512-hUFnHiqtZiyCctT+E/3WIGsvhL/B9xkj3kVyVEFLMvK4cTevUDtuGdttzRgCoHeDPhAtmQIbUQ2XZWaDFIZUnQ==",
       "level": "V3",
       "declared": true,
       "failure": null,
       "result": "results/dshmarket.json"
+    },
+    {
+      "name": "huaweicloud-devkit",
+      "version": "1.1.16",
+      "integrity": "sha512-aF+E/GdgnUPl/y6ewPpi1Nn2AxXYgNTVDnbwtJj2ltRDccnjChbUqqR6W5dR+lQu/Yp7kZRcHbrpOgUZx8Aj6g==",
+      "level": "V1",
+      "declared": true,
+      "failure": {
+        "stage": "install",
+        "kind": "build-scripts-blocked",
+        "detail": "[ERR_PNPM_IGNORED_BUILDS] Ignored build scripts: huaweicloud-devkit@1.1.16"
+      },
+      "result": "results/huaweicloud-devkit.json"
     },
     {
       "name": "meow-memory",
@@ -2592,8 +2576,8 @@
     },
     {
       "name": "stratagate-dsh",
-      "version": "0.3.71",
-      "integrity": "sha512-1jxpqW4vT+tXyMkYEQxPNupMXexL/l6+LVSkFwSmJkJE8qkOIzY3AHDal3qiFgsI+bvAlBLOWeq34c+s21+2Yg==",
+      "version": "0.3.76",
+      "integrity": "sha512-xJltSznCHbHwkg7uG5Qsqikg54kEhVK0OGzvx38avbiUH8++f6kKYdcZnT/At8qTRm/amu5GNKV6GaAF6quklQ==",
       "level": "V2",
       "declared": true,
       "failure": {
@@ -2618,9 +2602,9 @@
       "kind": "entry-id",
       "name": "dsh-memory",
       "plugins": [
-        "@restregular/dsh-memory@0.51.3",
+        "@restregular/dsh-memory@0.53.0",
         "dsh-plugin-memory@0.21.0",
-        "dsh-prime-memory@0.29.5"
+        "dsh-prime-memory@0.29.8"
       ],
       "predicted": true
     },
@@ -2628,12 +2612,12 @@
       "kind": "entry-id",
       "name": "dsh-plugin-shared",
       "plugins": [
-        "@jayyuen66/dsh-danger-guard@0.1.22",
+        "@jayyuen66/dsh-danger-guard@0.1.23",
         "@jayyuen66/dsh-dir-prep-organize@0.1.16",
         "@jayyuen66/dsh-lesson-loop@0.1.17",
         "@jayyuen66/dsh-ocr-review@0.1.23",
         "@jayyuen66/dsh-quality-gate@0.1.14",
-        "@jayyuen66/dsh-scrapling@0.1.17",
+        "@jayyuen66/dsh-scrapling@0.2.0",
         "@jayyuen66/dsh-session-rescue@0.1.18",
         "@jayyuen66/dsh-zvec-grep@0.1.21"
       ],
@@ -2652,8 +2636,8 @@
       "kind": "entry-id",
       "name": "web-search-free",
       "plugins": [
-        "dsh-free-search@0.9.89",
-        "dsh-union-search@0.13.0"
+        "dsh-free-search@0.9.92",
+        "dsh-union-search@0.19.1"
       ],
       "predicted": true
     }
