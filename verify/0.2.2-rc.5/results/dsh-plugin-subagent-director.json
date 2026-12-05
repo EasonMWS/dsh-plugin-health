@@ -1,50 +1,50 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T14:25:30.060Z",
+  "generatedAt": "2026-12-05T19:19:52.802Z",
   "hostVersion": "0.2.2-rc.5",
-  "plugin": "dsh-plugin-subagent-director@0.9.2",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-p2M2uw",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-p2M2uw/home",
+  "plugin": "dsh-plugin-subagent-director@0.10.1",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-NYFq07",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-NYFq07/home",
   "profile": "health-smoke",
   "ok": false,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-11-30T14:25:30.421Z",
-      "durationMs": 142,
+      "startedAt": "2026-12-05T19:19:53.149Z",
+      "durationMs": 128,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed dsh-plugin-subagent-director@0.9.2 for DSH 0.2.2-rc.5\n",
+      "stdout": "dsh: allowed dsh-plugin-subagent-director@0.10.1 for DSH 0.2.2-rc.5\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-11-30T14:25:30.564Z",
-      "durationMs": 1588,
+      "startedAt": "2026-12-05T19:19:53.277Z",
+      "durationMs": 1369,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-plugin-subagent-director 0.9.2\n\nPackages: +2\n++\nProgress: resolved 2, reused 0, downloaded 2, added 2, done\nDone in 913ms using pnpm v11.7.0\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-plugin-subagent-director 0.10.1\n\nPackages: +2\n++\nProgress: resolved 2, reused 0, downloaded 2, added 2, done\nDone in 778ms using pnpm v11.7.0\n",
       "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-11-30T14:25:32.169Z",
-      "durationMs": 4313,
+      "startedAt": "2026-12-05T19:19:54.648Z",
+      "durationMs": 3413,
       "ok": false,
       "exitCode": 1,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:39013/?token=pUWHZ2aQCZJ6lhT2-0MATP6WmRVVl4m7T11425SYVwA\n",
-      "stderr": "dsh: warning: 1 entry did not activate\nsubagent-director (dsh-plugin-subagent-director): failed to import: file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-p2M2uw/home/profiles/health-smoke/node_modules/dsh-plugin-subagent-director/lib/index.js:2\nimport { AgentToolRegistry } from '@deepseek-ai/dsh-tools/pipeline';\n         ^^^^^^^^^^^^^^^^^\nSyntaxError: The requested module '@deepseek-ai/dsh-tools/pipeline' does not provide an export named 'AgentToolRegistry'\n    at ModuleJob._instantiate (node:internal/modules/esm/module_job:226:21)\n    at async ModuleJob.run (node:internal/modules/esm/module_job:335:5)\n    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:681:26)\n    at async file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis-plugin-loader/lib/index.js:342:41\n    at async Entry._init (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis-plugin-loader/lib/index.js:583:22)\n",
+      "stdout": "dsh web: http://127.0.0.1:37957/?token=Aw9L-JF1aaxi9EnldtWzVs5ULK1wxEN_X3Z89QQ154U\n",
+      "stderr": "dsh: warning: 1 entry did not activate\nsubagent-director (dsh-plugin-subagent-director): failed to import: file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-NYFq07/home/profiles/health-smoke/node_modules/dsh-plugin-subagent-director/lib/index.js:2\nimport { AgentToolRegistry } from '@deepseek-ai/dsh-tools/pipeline';\n         ^^^^^^^^^^^^^^^^^\nSyntaxError: The requested module '@deepseek-ai/dsh-tools/pipeline' does not provide an export named 'AgentToolRegistry'\n    at ModuleJob._instantiate (node:internal/modules/esm/module_job:226:21)\n    at async ModuleJob.run (node:internal/modules/esm/module_job:335:5)\n    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:681:26)\n    at async file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis-plugin-loader/lib/index.js:342:41\n    at async Entry._init (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis-plugin-loader/lib/index.js:583:22)\n",
       "truncated": false,
       "details": {
         "ok": false,
@@ -1283,13 +1283,13 @@
               "disabled": false
             },
             {
-              "id": "ce082e10",
+              "id": "fe07f8df",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             },
             {
-              "id": "fe6689b2",
+              "id": "175efaee",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1326,8 +1326,8 @@
   "subjects": [
     {
       "name": "dsh-plugin-subagent-director",
-      "version": "0.9.2",
-      "integrity": "sha512-IwkLMquoq2hh1cv3gEAgskLS3PAOD5G5AWjdhZCmJl9eqR3uw92HQWIkFVCd6E9vb06cE6cJFdcqFIOyQYF1LQ==",
+      "version": "0.10.1",
+      "integrity": "sha512-MjFlpbUpmaRiuuBPJontKJfkDcGfTBaI+P3X8rKzASfHxTYeuq51B3ic5Am4o+PG5M3PudyqtJTS1AuyF5AqZQ==",
       "resolution": "registry"
     }
   ],
@@ -1369,13 +1369,13 @@
         "disabled": false
       },
       {
-        "id": "ce082e10",
+        "id": "fe07f8df",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "fe6689b2",
+        "id": "175efaee",
         "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
         "state": 2,
         "disabled": false

@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T14:25:28.735Z",
+  "generatedAt": "2026-12-05T19:19:32.282Z",
   "hostVersion": "0.2.2-rc.5",
-  "plugin": "@stofone/dsh-agent-roster@1.37.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-rpAgwa",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-rpAgwa/home",
+  "plugin": "@stofone/dsh-agent-roster@1.38.2",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-DzwOs2",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-DzwOs2/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-11-30T14:25:29.505Z",
-      "durationMs": 2486,
+      "startedAt": "2026-12-05T19:19:32.786Z",
+      "durationMs": 2279,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ @stofone/dsh-agent-roster 1.37.0\n\nPackages: +5\n+++++\nProgress: resolved 5, reused 3, downloaded 2, added 5, done\nDone in 1.4s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-rpAgwa/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ @stofone/dsh-agent-roster 1.38.2\n\nPackages: +5\n+++++\nProgress: resolved 5, reused 0, downloaded 5, added 5, done\nDone in 1.5s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-DzwOs2/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-11-30T14:25:31.995Z",
-      "durationMs": 5224,
+      "startedAt": "2026-12-05T19:19:35.068Z",
+      "durationMs": 4238,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:40703/?token=3B0oA24h-2McCpVPwUL9ffnPa5VoHO7ZjLnDcVrXC0E\n",
+      "stdout": "dsh web: http://127.0.0.1:38219/?token=VEUDI8kEn_4E87oZNjNCghnBYgTg0_WWuYiI54yQUUQ\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1264,19 +1264,20 @@
               "disabled": false
             },
             {
-              "id": "f6f70d94",
+              "id": "1eecb2b2",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             },
             {
-              "id": "8eebc8bf",
+              "id": "254fe979",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
           "tools": [
+            "roster_adopt",
             "roster_capture",
             "roster_changes",
             "roster_compile",
@@ -2176,12 +2177,12 @@
               "state": 2
             },
             {
-              "id": "f6f70d94",
+              "id": "1eecb2b2",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             },
             {
-              "id": "8eebc8bf",
+              "id": "254fe979",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2
             }
@@ -2204,8 +2205,8 @@
   "subjects": [
     {
       "name": "@stofone/dsh-agent-roster",
-      "version": "1.37.0",
-      "integrity": "sha512-tMd72WoJWS+ju1uIxP27s/+wTHZmWwgByH6FLFe6k+9t7EN/jeYf9AVNC/9yTwKMnHHOZyHZmkf6Ah3z5oEhVA==",
+      "version": "1.38.2",
+      "integrity": "sha512-vkbqH+2DRlYDuILpD5dCq1eR0K+hNL0FEOAZBXqPRb1Sw9rV2GMMuE32am5GBIm7asGiX/huu8sMzg9YSvS+jw==",
       "resolution": "registry"
     }
   ],
@@ -2236,19 +2237,20 @@
         "disabled": false
       },
       {
-        "id": "f6f70d94",
+        "id": "1eecb2b2",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "8eebc8bf",
+        "id": "254fe979",
         "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
     "tools": [
+      "roster_adopt",
       "roster_capture",
       "roster_changes",
       "roster_compile",

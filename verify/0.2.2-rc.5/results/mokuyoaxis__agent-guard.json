@@ -1,49 +1,49 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T14:25:13.001Z",
+  "generatedAt": "2026-12-05T19:19:39.012Z",
   "hostVersion": "0.2.2-rc.5",
-  "plugin": "@mokuyoaxis/agent-guard@0.3.3",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-5fT9bi",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-5fT9bi/home",
+  "plugin": "@mokuyoaxis/agent-guard@0.3.5",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-kBH2fj",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-kBH2fj/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-11-30T14:25:13.401Z",
-      "durationMs": 129,
+      "startedAt": "2026-12-05T19:19:39.389Z",
+      "durationMs": 133,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed @mokuyoaxis/agent-guard@0.3.3 for DSH 0.2.2-rc.5\n",
+      "stdout": "dsh: allowed @mokuyoaxis/agent-guard@0.3.5 for DSH 0.2.2-rc.5\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-11-30T14:25:13.531Z",
-      "durationMs": 1799,
+      "startedAt": "2026-12-05T19:19:39.522Z",
+      "durationMs": 1752,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ @mokuyoaxis/agent-guard 0.3.3\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 1s using pnpm v11.7.0\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ @mokuyoaxis/agent-guard 0.3.5\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 1s using pnpm v11.7.0\n",
       "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-11-30T14:25:15.338Z",
-      "durationMs": 4830,
+      "startedAt": "2026-12-05T19:19:41.288Z",
+      "durationMs": 3917,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "[agent-guard] Hook registered; local Python checker passed. Live host interception is unverified. Inspect agent_guard_status for diagnostics.\ndsh web: http://127.0.0.1:41099/?token=VrpyNSYvi75jVuh3HsesEgBD81P3vU9-nBYt6nTHEag\n",
+      "stdout": "[agent-guard] Hook registered; local Python checker passed. Live host interception is unverified. Inspect agent_guard_status for diagnostics.\ndsh web: http://127.0.0.1:35787/?token=_kmW01XpGnfoLTNHrfrRnHP9s6YZ7HZ8htUcRZiRupE\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1277,13 +1277,13 @@
               "disabled": false
             },
             {
-              "id": "9c60f055",
+              "id": "62427cbc",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             },
             {
-              "id": "3dafcf8a",
+              "id": "c542d9bd",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2179,12 +2179,12 @@
               "state": 2
             },
             {
-              "id": "9c60f055",
+              "id": "62427cbc",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             },
             {
-              "id": "3dafcf8a",
+              "id": "c542d9bd",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2
             }
@@ -2207,8 +2207,8 @@
   "subjects": [
     {
       "name": "@mokuyoaxis/agent-guard",
-      "version": "0.3.3",
-      "integrity": "sha512-GB9jfsLHwOJ+1iWfa8+PF7+i6+1B/pSz2irUxMEn/ePc81pnuFdt2Q8roHWL9AH8OLcuAtBsoY/ym4T8ePs1hQ==",
+      "version": "0.3.5",
+      "integrity": "sha512-cCMSfH8zywYOeijyBypA2vD+ZIjk6GVWs5dwgIJv3vNOJd7nY5oY8fPk+/5RQAF17tgRB3Z2EDeHvt8Py+IU+Q==",
       "resolution": "registry"
     }
   ],
@@ -2239,13 +2239,13 @@
         "disabled": false
       },
       {
-        "id": "9c60f055",
+        "id": "62427cbc",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "3dafcf8a",
+        "id": "c542d9bd",
         "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
         "state": 2,
         "disabled": false

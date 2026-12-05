@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T13:06:05.148Z",
+  "generatedAt": "2026-12-05T19:20:14.201Z",
   "hostVersion": "0.2.2-rc.5",
-  "plugin": "sage-mem@2.22.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-hD7yYQ",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-hD7yYQ/home",
+  "plugin": "sage-mem@2.28.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-XB7K4E",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-XB7K4E/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-11-28T13:06:05.551Z",
-      "durationMs": 1642,
+      "startedAt": "2026-12-05T19:20:14.561Z",
+      "durationMs": 1566,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ sage-mem 2.22.0\n\nPackages: +2\n++\nProgress: resolved 2, reused 1, downloaded 1, added 2, done\nDone in 870ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-hD7yYQ/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ sage-mem 2.28.0\n\nPackages: +2\n++\nProgress: resolved 2, reused 1, downloaded 1, added 2, done\nDone in 853ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-XB7K4E/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-11-28T13:06:07.195Z",
-      "durationMs": 4045,
+      "startedAt": "2026-12-05T19:20:16.142Z",
+      "durationMs": 4218,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:38867/?token=AEjQ4N3X1SXHD6oPyARS2JDmzZpdk6kw_99Viu-5w7Y\n",
+      "stdout": "dsh web: http://127.0.0.1:33465/?token=KhZRWrSOjZdRmTb8NYP379yBdvMDZIzueFTJvz74SiM\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -39,6 +39,12 @@
         "hostCordis": "4.1.0",
         "footprint": {
           "entries": [
+            {
+              "id": "93302723",
+              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+              "state": 2,
+              "disabled": false
+            },
             {
               "id": "include",
               "name": "cordis:include",
@@ -1270,13 +1276,7 @@
               "disabled": false
             },
             {
-              "id": "9d0cb2bd",
-              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-              "state": 2,
-              "disabled": false
-            },
-            {
-              "id": "3a35c703",
+              "id": "97ad3eb6",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1301,6 +1301,11 @@
         "assertions": {
           "bootOnly": true,
           "activeEntries": [
+            {
+              "id": "93302723",
+              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+              "state": 2
+            },
             {
               "id": "include",
               "name": "cordis:include",
@@ -2177,12 +2182,7 @@
               "state": 2
             },
             {
-              "id": "9d0cb2bd",
-              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-              "state": 2
-            },
-            {
-              "id": "3a35c703",
+              "id": "97ad3eb6",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2
             }
@@ -2205,8 +2205,8 @@
   "subjects": [
     {
       "name": "sage-mem",
-      "version": "2.22.0",
-      "integrity": "sha512-J54+kaUymHEm7ITsmlRd44SOuLgEw8CHDNO2qYeJe/VRioqmOy7wK4zFfj0fscpOSQhjfunhgPZ3W3ae93xI+w==",
+      "version": "2.28.0",
+      "integrity": "sha512-eY+l3ISDXls18kAB3N1hQ9q5jXpT5blpZ+C4BxlC2qjYh7RKQqN6Ycdn7aZNslDPGZtGy7MKL0Y8uRv/re7Jmg==",
       "resolution": "registry"
     }
   ],
@@ -2231,6 +2231,12 @@
   "footprintDelta": {
     "entries": [
       {
+        "id": "93302723",
+        "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+        "state": 2,
+        "disabled": false
+      },
+      {
         "id": "sage-mem",
         "name": "sage-mem",
         "state": 2,
@@ -2243,13 +2249,7 @@
         "disabled": false
       },
       {
-        "id": "9d0cb2bd",
-        "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-        "state": 2,
-        "disabled": false
-      },
-      {
-        "id": "3a35c703",
+        "id": "97ad3eb6",
         "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
         "state": 2,
         "disabled": false

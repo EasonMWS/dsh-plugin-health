@@ -1,50 +1,50 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T14:28:37.192Z",
+  "generatedAt": "2026-12-05T19:24:04.699Z",
   "hostVersion": "0.2.1-rc.5",
-  "plugin": "@michengai/dsh-agency-agents@1.4.1",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-9wCJAb",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-9wCJAb/home",
+  "plugin": "@michengai/dsh-agency-agents@1.4.3",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Ln1RY4",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Ln1RY4/home",
   "profile": "health-smoke",
   "ok": false,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-11-30T14:28:37.567Z",
-      "durationMs": 98,
+      "startedAt": "2026-12-05T19:24:05.194Z",
+      "durationMs": 148,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed @michengai/dsh-agency-agents@1.4.1 for DSH 0.2.1-rc.5\n",
+      "stdout": "dsh: allowed @michengai/dsh-agency-agents@1.4.3 for DSH 0.2.1-rc.5\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-11-30T14:28:37.665Z",
-      "durationMs": 1722,
+      "startedAt": "2026-12-05T19:24:05.343Z",
+      "durationMs": 2107,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @michengai/dsh-agency-agents 1.4.1\n\nPackages: +2\n++\nProgress: resolved 2, reused 1, downloaded 1, added 2, done\nDone in 804ms using pnpm v11.7.0\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @michengai/dsh-agency-agents 1.4.3\n\nPackages: +2\n++\nProgress: resolved 2, reused 1, downloaded 1, added 2, done\nDone in 1.2s using pnpm v11.7.0\n",
       "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-11-30T14:28:39.391Z",
-      "durationMs": 3297,
+      "startedAt": "2026-12-05T19:24:07.495Z",
+      "durationMs": 3518,
       "ok": false,
       "exitCode": 1,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:39377/?token=bzzZkUikMX5oGlKPEOZNWrRDBSyU01SRCdHohuLsrxk\n",
-      "stderr": "dsh: warning: 1 entry did not activate\nagency-agents (@michengai/dsh-agency-agents): Error: This host has no live-updating agency-agents config fields, so the plugin cannot save the enabled list.\n    at new apply (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-9wCJAb/home/profiles/health-smoke/node_modules/@michengai/dsh-agency-agents/lib/src-CFO11fDu.js:5414:42)\n    at Fiber.execute (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:1068:24)\n    at file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:1142:34\n    at file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-9wCJAb/home/profiles/health-smoke/#agency-agents\n    at file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-9wCJAb/home/profiles/health-smoke/#include\n",
+      "stdout": "dsh web: http://127.0.0.1:46827/?token=oohIUcSMEwnHoXjlHQK-oLzAOX-I7b3EjtZSUn8cRgw\n",
+      "stderr": "dsh: warning: 1 entry did not activate\nagency-agents (@michengai/dsh-agency-agents): Error: This host has no live-updating agency-agents config fields, so the plugin cannot save the enabled list.\n    at new apply (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Ln1RY4/home/profiles/health-smoke/node_modules/@michengai/dsh-agency-agents/lib/src-CFO11fDu.js:5414:42)\n    at Fiber.execute (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:1068:24)\n    at file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:1142:34\n    at file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Ln1RY4/home/profiles/health-smoke/#agency-agents\n    at file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Ln1RY4/home/profiles/health-smoke/#include\n",
       "truncated": false,
       "details": {
         "ok": false,
@@ -1217,13 +1217,13 @@
               "disabled": false
             },
             {
-              "id": "2781d70e",
+              "id": "4d2cf78d",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             },
             {
-              "id": "386162d6",
+              "id": "612ab6da",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1254,8 +1254,8 @@
   "subjects": [
     {
       "name": "@michengai/dsh-agency-agents",
-      "version": "1.4.1",
-      "integrity": "sha512-kys6V+7IEhkbOgUGQoUNfO/bN4u7gZS/3Fe6XP/r+uT79HN4SPRDQb7cVz1d8AnrAiqXV2plimyk7pXXs3KSNg==",
+      "version": "1.4.3",
+      "integrity": "sha512-+UcZI8175a2qyMcA49NaUsMuOZL0JYHrrxI7SZBwOSM6kJOGwu4tCfqXzpqc5KkaKg6/hWu9pKwuAhGX63a9Hg==",
       "resolution": "registry"
     }
   ],
@@ -1297,13 +1297,13 @@
         "disabled": false
       },
       {
-        "id": "2781d70e",
+        "id": "4d2cf78d",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "386162d6",
+        "id": "612ab6da",
         "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
         "state": 2,
         "disabled": false

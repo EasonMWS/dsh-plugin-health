@@ -1,50 +1,50 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T13:05:09.559Z",
+  "generatedAt": "2026-12-05T19:19:41.489Z",
   "hostVersion": "0.2.2-rc.5",
-  "plugin": "@lornatang/dsh-atlassian@0.1.20",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-tuXiRK",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-tuXiRK/home",
+  "plugin": "@lornatang/dsh-atlassian@0.1.21",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-YQH97B",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-YQH97B/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-11-28T13:05:09.982Z",
-      "durationMs": 99,
+      "startedAt": "2026-12-05T19:19:42.165Z",
+      "durationMs": 199,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed @lornatang/dsh-atlassian@0.1.20 for DSH 0.2.2-rc.5\n",
+      "stdout": "dsh: allowed @lornatang/dsh-atlassian@0.1.21 for DSH 0.2.2-rc.5\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-11-28T13:05:10.081Z",
-      "durationMs": 2304,
+      "startedAt": "2026-12-05T19:19:42.365Z",
+      "durationMs": 3367,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @lornatang/dsh-atlassian 0.1.20\n\nPackages: +96\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 96, reused 3, downloaded 93, added 96, done\nDone in 1.6s using pnpm v11.7.0\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @lornatang/dsh-atlassian 0.1.21\n\nPackages: +96\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 96, reused 0, downloaded 6, added 0\nProgress: resolved 96, reused 0, downloaded 96, added 96, done\nDone in 2.2s using pnpm v11.7.0\n",
       "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-11-28T13:05:12.416Z",
-      "durationMs": 3695,
+      "startedAt": "2026-12-05T19:19:45.787Z",
+      "durationMs": 4631,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:36641/?token=zCJiXfF107NPn70S1S3hk-4DuydJOouT8iCC2VeLAKA\n",
-      "stderr": "(node:2817) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n",
+      "stdout": "dsh web: http://127.0.0.1:40021/?token=UUt6sYkEyZJEMh0fw2SDur5OchyqNvdQegNRKw-0hBc\n",
+      "stderr": "(node:2845) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n",
       "truncated": false,
       "details": {
         "ok": true,
@@ -1277,13 +1277,13 @@
               "disabled": false
             },
             {
-              "id": "9ba840b7",
+              "id": "6d464562",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             },
             {
-              "id": "1e6493a0",
+              "id": "351d03a0",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2176,12 +2176,12 @@
               "state": 2
             },
             {
-              "id": "9ba840b7",
+              "id": "6d464562",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             },
             {
-              "id": "1e6493a0",
+              "id": "351d03a0",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2
             }
@@ -2204,8 +2204,8 @@
   "subjects": [
     {
       "name": "@lornatang/dsh-atlassian",
-      "version": "0.1.20",
-      "integrity": "sha512-/sIN6Ebi9qNNPkHNC9VLF3IvqNPn/cdf+6I/C9Ev5dWlti4TrEnwRgSUrn1Xzj5jqM88KjRpLZa5mk+yO4qoEA==",
+      "version": "0.1.21",
+      "integrity": "sha512-NIVLYAhpF4iaiVZLagCCyiRTaH95GOafKdDmX4h9iQbRJM5EoHNdjsge/teyWKR52/Xe6jeUmC5BaAXx9c+/kA==",
       "resolution": "registry"
     }
   ],
@@ -2236,13 +2236,13 @@
         "disabled": false
       },
       {
-        "id": "9ba840b7",
+        "id": "6d464562",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "1e6493a0",
+        "id": "351d03a0",
         "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
         "state": 2,
         "disabled": false

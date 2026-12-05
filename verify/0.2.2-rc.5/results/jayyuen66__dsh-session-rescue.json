@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T13:05:09.662Z",
+  "generatedAt": "2026-12-05T19:19:31.282Z",
   "hostVersion": "0.2.2-rc.5",
-  "plugin": "@jayyuen66/dsh-session-rescue@0.1.18",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-mG4jPF",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-mG4jPF/home",
+  "plugin": "@jayyuen66/dsh-session-rescue@0.1.20",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-X1dMft",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-X1dMft/home",
   "profile": "health-smoke",
   "ok": false,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-11-28T13:05:10.097Z",
-      "durationMs": 107,
+      "startedAt": "2026-12-05T19:19:31.583Z",
+      "durationMs": 102,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed @jayyuen66/dsh-session-rescue@0.1.18 for DSH 0.2.2-rc.5\n",
+      "stdout": "dsh: allowed @jayyuen66/dsh-session-rescue@0.1.20 for DSH 0.2.2-rc.5\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-11-28T13:05:10.204Z",
-      "durationMs": 2115,
+      "startedAt": "2026-12-05T19:19:31.685Z",
+      "durationMs": 2504,
       "ok": false,
       "exitCode": 1,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @jayyuen66/dsh-session-rescue 0.1.18\n\nPackages: +4\n++++\nProgress: resolved 4, reused 0, downloaded 4, added 4, done\nDone in 839ms using pnpm v11.7.0\n",
-      "stderr": "\ndsh: installation rejected: Plugin @jayyuen66/dsh-plugin-shared@0.2.13 is incompatible with dsh 0.2.2-rc.5: requirements {\"engines.dsh\":\"^0.2.3-alpha.2\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for @jayyuen66/dsh-plugin-shared@0.2.13 on dsh 0.2.2-rc.5 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\ndsh: restored package.json, pnpm-lock.yaml, and node_modules.\ndsh: to accept the risk, run: dsh plugin --profile health-smoke allow-version @jayyuen66/dsh-plugin-shared@0.2.13 --dsh-version 0.2.2-rc.5 --accept-risk\ndsh: plugin command failed; diagnostics: /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-mG4jPF/home/profiles/health-smoke/.plugin-manager/logs/operation-GXMbh7/pnpm.log\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @jayyuen66/dsh-session-rescue 0.1.20\n\nPackages: +4\n++++\nProgress: resolved 4, reused 0, downloaded 4, added 4, done\nDone in 1.1s using pnpm v11.7.0\n",
+      "stderr": "\ndsh: installation rejected: Plugin @jayyuen66/dsh-plugin-shared@0.3.3 is incompatible with dsh 0.2.2-rc.5: requirements {\"engines.dsh\":\"^0.2.3-alpha.3\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for @jayyuen66/dsh-plugin-shared@0.3.3 on dsh 0.2.2-rc.5 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\ndsh: restored package.json, pnpm-lock.yaml, and node_modules.\ndsh: to accept the risk, run: dsh plugin --profile health-smoke allow-version @jayyuen66/dsh-plugin-shared@0.3.3 --dsh-version 0.2.2-rc.5 --accept-risk\ndsh: plugin command failed; diagnostics: /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-X1dMft/home/profiles/health-smoke/.plugin-manager/logs/operation-DSLY2e/pnpm.log\n",
       "truncated": false
     }
   ],
@@ -71,7 +71,7 @@
   "failure": {
     "stage": "install",
     "kind": "gate-rejected",
-    "detail": "dsh: installation rejected: Plugin @jayyuen66/dsh-plugin-shared@0.2.13 is incompatible with dsh 0.2.2-rc.5: requirements {\"engines.dsh\":\"^0.2.3-alpha.2\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk ex"
+    "detail": "dsh: installation rejected: Plugin @jayyuen66/dsh-plugin-shared@0.3.3 is incompatible with dsh 0.2.2-rc.5: requirements {\"engines.dsh\":\"^0.2.3-alpha.3\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk exp"
   },
   "level": null,
   "declared": false,
@@ -82,7 +82,7 @@
     "failure": {
       "stage": "install",
       "kind": "gate-rejected",
-      "detail": "dsh: installation rejected: Plugin @jayyuen66/dsh-plugin-shared@0.2.13 is incompatible with dsh 0.2.2-rc.5: requirements {\"engines.dsh\":\"^0.2.3-alpha.2\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk ex"
+      "detail": "dsh: installation rejected: Plugin @jayyuen66/dsh-plugin-shared@0.3.3 is incompatible with dsh 0.2.2-rc.5: requirements {\"engines.dsh\":\"^0.2.3-alpha.3\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk exp"
     }
   }
 }

@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T14:25:32.700Z",
+  "generatedAt": "2026-12-05T19:19:52.908Z",
   "hostVersion": "0.2.2-rc.5",
-  "plugin": "dsh-remote@1.6.3",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-bqrVzy",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-bqrVzy/home",
+  "plugin": "dsh-remote@1.6.7",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-9Ia7Ts",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-9Ia7Ts/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-11-30T14:25:33.089Z",
-      "durationMs": 1718,
+      "startedAt": "2026-12-05T19:19:53.249Z",
+      "durationMs": 1579,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-remote 1.6.3\n\nPackages: +7\n+++++++\nProgress: resolved 7, reused 2, downloaded 5, added 7, done\nDone in 926ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-bqrVzy/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-remote 1.6.7\n\nPackages: +7\n+++++++\nProgress: resolved 7, reused 2, downloaded 5, added 7, done\nDone in 977ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-9Ia7Ts/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-11-30T14:25:34.810Z",
-      "durationMs": 3868,
+      "startedAt": "2026-12-05T19:19:54.831Z",
+      "durationMs": 3520,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:42171/?token=0qN3ZL698ZOD-ocoUqiK13lZ4nop98qmv9nMyrWAs1U\n",
+      "stdout": "dsh web: http://127.0.0.1:46801/?token=SfgsQ5kqsByw31MjRUdKdxn1hV7EwZPhYFLAyHIMskc\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1264,13 +1264,13 @@
               "disabled": false
             },
             {
-              "id": "7118a923",
+              "id": "48744bbd",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             },
             {
-              "id": "46424b46",
+              "id": "79eb6efd",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1288,6 +1288,11 @@
             "rw_info",
             "rw_list_dir",
             "rw_machines",
+            "rw_memory_export",
+            "rw_memory_list",
+            "rw_memory_peer",
+            "rw_memory_search",
+            "rw_memory_write",
             "rw_mkdir",
             "rw_move",
             "rw_pick_workspace",
@@ -2185,12 +2190,12 @@
               "state": 2
             },
             {
-              "id": "7118a923",
+              "id": "48744bbd",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             },
             {
-              "id": "46424b46",
+              "id": "79eb6efd",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2
             }
@@ -2213,8 +2218,8 @@
   "subjects": [
     {
       "name": "dsh-remote",
-      "version": "1.6.3",
-      "integrity": "sha512-+oMZcTDVGJZoKj1d4LZj/Ho6Yf2FKiGYxnUog6cNhcdyntXETa7KZezyLWaBU0JbwGWT1xVo9Qp2U6NWyHiQ4A==",
+      "version": "1.6.7",
+      "integrity": "sha512-BYDpZsCsFen8ATnCNMdPYLnllzXzwMwM7sP9PoKjdaCP1LzwvIT1kFqy6YRiq4/6wJW3SoJqO4nVrNf7qD6oFA==",
       "resolution": "registry"
     }
   ],
@@ -2245,13 +2250,13 @@
         "disabled": false
       },
       {
-        "id": "7118a923",
+        "id": "48744bbd",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "46424b46",
+        "id": "79eb6efd",
         "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
         "state": 2,
         "disabled": false
@@ -2269,6 +2274,11 @@
       "rw_info",
       "rw_list_dir",
       "rw_machines",
+      "rw_memory_export",
+      "rw_memory_list",
+      "rw_memory_peer",
+      "rw_memory_search",
+      "rw_memory_write",
       "rw_mkdir",
       "rw_move",
       "rw_pick_workspace",
