@@ -1,49 +1,49 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:23:14.365Z",
+  "generatedAt": "2026-12-07T14:14:52.621Z",
   "hostVersion": "0.2.1-rc.5",
-  "plugin": "@hui-xu-ai/dsh-wensu@0.17.11",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-MOMwCG",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-MOMwCG/home",
+  "plugin": "@hui-xu-ai/dsh-wensu@0.19.15",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-zw8O7h",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-zw8O7h/home",
   "profile": "health-smoke",
   "ok": false,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-12-05T19:23:14.907Z",
-      "durationMs": 146,
+      "startedAt": "2026-12-07T14:14:53.171Z",
+      "durationMs": 129,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed @hui-xu-ai/dsh-wensu@0.17.11 for DSH 0.2.1-rc.5\n",
+      "stdout": "dsh: allowed @hui-xu-ai/dsh-wensu@0.19.15 for DSH 0.2.1-rc.5\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-12-05T19:23:15.053Z",
-      "durationMs": 2177,
+      "startedAt": "2026-12-07T14:14:53.300Z",
+      "durationMs": 2727,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @hui-xu-ai/dsh-wensu 0.17.11\n\nPackages: +19\n+++++++++++++++++++\nProgress: resolved 19, reused 3, downloaded 16, added 19, done\nDone in 1.2s using pnpm v11.7.0\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @hui-xu-ai/dsh-wensu 0.19.15\n\nPackages: +19\n+++++++++++++++++++\nProgress: resolved 19, reused 0, downloaded 19, added 19, done\nDone in 1.9s using pnpm v11.7.0\n",
       "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-05T19:23:17.239Z",
-      "durationMs": 3611,
+      "startedAt": "2026-12-07T14:14:56.044Z",
+      "durationMs": 3650,
       "ok": false,
       "exitCode": 1,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:43269/?token=8QveUz5YhLZoX41ZUHZN7DQHlhqhcTtA9gcm9vee9u0\n",
+      "stdout": "dsh web: http://127.0.0.1:45201/?token=LcKoy3_bYxs1eaS7Ki4xoC6bILNLqgGgoD1fB0wO-94\n",
       "stderr": "dsh: disabling profile plugin row \"mcp-scholar-search\": Plugin @deepseek-ai/dsh-mcp-client@0.2.2-rc.5 is incompatible with dsh 0.2.1-rc.5: requirements {\"@deepseek-ai/dsh-attachment\":\"0.2.2-rc.5\",\"@deepseek-ai/dsh-llm\":\"0.2.2-rc.5\",\"@deepseek-ai/dsh-scope\":\"0.2.2-rc.5\",\"@deepseek-ai/dsh-subprocess\":\"0.2.2-rc.5\",\"@deepseek-ai/dsh-timeout\":\"0.2.2-rc.5\",\"@deepseek-ai/dsh-tools\":\"0.2.2-rc.5\",\"@deepseek-ai/dsh-mcp-resources\":\"0.2.2-rc.5\",\"@deepseek-ai/dsh-system-prompt\":\"0.2.2-rc.5\",\"@deepseek-ai/dsh-credentials\":\"0.2.2-rc.5\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for @deepseek-ai/dsh-mcp-client@0.2.2-rc.5 on dsh 0.2.1-rc.5 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\n",
       "truncated": false,
       "details": {
@@ -1211,13 +1211,13 @@
               "disabled": false
             },
             {
-              "id": "1700de56",
+              "id": "c69c06ed",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             },
             {
-              "id": "d2cf5014",
+              "id": "5234756a",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1248,8 +1248,8 @@
   "subjects": [
     {
       "name": "@hui-xu-ai/dsh-wensu",
-      "version": "0.17.11",
-      "integrity": "sha512-F54/izGE5sgEEfIhiDv+gitcQSAPXqlqHVQNDW25tvSCd2EvySjWknCgk4tLZyKi7bnxqr1viLpCcCwy6MKqog==",
+      "version": "0.19.15",
+      "integrity": "sha512-VDfTURy2Uc7wCUGpdb8UPcirsyc/TyShbmyEx80qkjFseEydMIoIwPKBFOr6DosilieTVxWzXxdhx+UfILnOlg==",
       "resolution": "registry"
     }
   ],
@@ -1285,13 +1285,13 @@
         "disabled": true
       },
       {
-        "id": "1700de56",
+        "id": "c69c06ed",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "d2cf5014",
+        "id": "5234756a",
         "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
         "state": 2,
         "disabled": false

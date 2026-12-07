@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:22:50.578Z",
+  "generatedAt": "2026-12-07T14:13:41.128Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-world@0.8.7",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-GgOg1d",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-GgOg1d/home",
+  "plugin": "dsh-world@0.8.8",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-bHbyKi",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-bHbyKi/home",
   "profile": "health-smoke",
   "ok": false,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-05T19:22:51.119Z",
-      "durationMs": 2647,
+      "startedAt": "2026-12-07T14:13:41.516Z",
+      "durationMs": 2226,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-world 0.8.7\n\nPackages: +18\n++++++++++++++++++\nProgress: resolved 18, reused 1, downloaded 17, added 18, done\nDone in 1.5s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-GgOg1d/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-world 0.8.8\n\nPackages: +18\n++++++++++++++++++\nProgress: resolved 18, reused 1, downloaded 17, added 18, done\nDone in 1.3s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-bHbyKi/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-05T19:22:53.771Z",
-      "durationMs": 3263,
+      "startedAt": "2026-12-07T14:13:43.749Z",
+      "durationMs": 3122,
       "ok": false,
       "exitCode": 1,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:34107/?token=LkZgMuzbEZFktLq02ZyDkESJBBur_bOcpaFbxQnNXm4\n",
-      "stderr": "(node:4639) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\ndsh: warning: 1 entry did not activate\ndsh-world (dsh-world): failed to import: file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-GgOg1d/home/profiles/health-smoke/node_modules/dsh-world/lib/compaction.js:4\nimport { appendPluginRecord } from '@deepseek-ai/dsh-session';\n         ^^^^^^^^^^^^^^^^^^\nSyntaxError: The requested module '@deepseek-ai/dsh-session' does not provide an export named 'appendPluginRecord'\n    at ModuleJob._instantiate (node:internal/modules/esm/module_job:226:21)\n    at async ModuleJob.run (node:internal/modules/esm/module_job:335:5)\n    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:681:26)\n    at async file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis-plugin-loader/lib/index.js:573:12\n    at async Entry._init (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis-plugin-loader/lib/index.js:856:22)\n",
+      "stdout": "dsh web: http://127.0.0.1:40923/?token=u17JcQaXGS4VQrwKI0fHGw-HvB4Z-c-Hi6LNdIIfPCE\n",
+      "stderr": "(node:3275) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\ndsh: warning: 1 entry did not activate\ndsh-world (dsh-world): failed to import: file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-bHbyKi/home/profiles/health-smoke/node_modules/dsh-world/lib/compaction.js:4\nimport { appendPluginRecord } from '@deepseek-ai/dsh-session';\n         ^^^^^^^^^^^^^^^^^^\nSyntaxError: The requested module '@deepseek-ai/dsh-session' does not provide an export named 'appendPluginRecord'\n    at ModuleJob._instantiate (node:internal/modules/esm/module_job:226:21)\n    at async ModuleJob.run (node:internal/modules/esm/module_job:335:5)\n    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:681:26)\n    at async file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis-plugin-loader/lib/index.js:573:12\n    at async Entry._init (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis-plugin-loader/lib/index.js:856:22)\n",
       "truncated": false,
       "details": {
         "ok": false,
@@ -1402,7 +1402,7 @@
               "disabled": false
             },
             {
-              "id": "5e601472",
+              "id": "031f5d07",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1433,8 +1433,8 @@
   "subjects": [
     {
       "name": "dsh-world",
-      "version": "0.8.7",
-      "integrity": "sha512-4WxZpp6nyEFRmWuBG5q9UniTOjn83tPdjvMUYmTzDQzuV8DW/tEuUqd1a50sNi8GXzGtTNsQzSQW1NEz/i2vGw==",
+      "version": "0.8.8",
+      "integrity": "sha512-FSEs8uPnbdP8KoZeEm/Jr31QJu2STeXPUswEkoj0qxH82XQQMx4SCNsPWMD9QHKK87ggDuPDQSdbKeCaSfMr8A==",
       "resolution": "registry"
     }
   ],
@@ -1470,7 +1470,7 @@
         "disabled": false
       },
       {
-        "id": "5e601472",
+        "id": "031f5d07",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

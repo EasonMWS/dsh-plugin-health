@@ -1,36 +1,49 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T13:05:09.427Z",
+  "generatedAt": "2026-12-07T14:11:40.865Z",
   "hostVersion": "0.2.2-rc.5",
-  "plugin": "@linxin666/dsh-pet@0.4.22",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-4rglgL",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-4rglgL/home",
+  "plugin": "@linxin666/dsh-pet@0.4.23",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-IKd15T",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-IKd15T/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
-      "name": "install",
-      "startedAt": "2026-11-28T13:05:09.850Z",
-      "durationMs": 1830,
+      "name": "allow-version",
+      "startedAt": "2026-12-07T14:11:41.532Z",
+      "durationMs": 176,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @linxin666/dsh-pet 0.4.22\n\nPackages: +5\n+++++\nProgress: resolved 5, reused 0, downloaded 5, added 5, done\nDone in 884ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-4rglgL/home/profiles/health-smoke\n",
+      "stdout": "dsh: allowed @linxin666/dsh-pet@0.4.23 for DSH 0.2.2-rc.5\n",
+      "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
+      "truncated": false
+    },
+    {
+      "name": "install",
+      "startedAt": "2026-12-07T14:11:41.708Z",
+      "durationMs": 2350,
+      "ok": true,
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "orphaned": false,
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @linxin666/dsh-pet 0.4.23\n\nPackages: +5\n+++++\nProgress: resolved 5, reused 0, downloaded 5, added 5, done\nDone in 1.2s using pnpm v11.7.0\n",
+      "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-11-28T13:05:11.695Z",
-      "durationMs": 3908,
+      "startedAt": "2026-12-07T14:11:44.062Z",
+      "durationMs": 5389,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:41465/?token=-NpkEjFgJcWwhH9adNeJENMrP-aP8lKr0dzjs-FiRko\n",
+      "stdout": "dsh web: http://127.0.0.1:44003/?token=SLilmXZ3cmTqyu8XF7LJ61xH5o81yBepWKRNwujBk_0\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1264,13 +1277,13 @@
               "disabled": false
             },
             {
-              "id": "68d22de2",
+              "id": "9b07de0e",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             },
             {
-              "id": "b3f199a6",
+              "id": "33a31332",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2163,12 +2176,12 @@
               "state": 2
             },
             {
-              "id": "68d22de2",
+              "id": "9b07de0e",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             },
             {
-              "id": "b3f199a6",
+              "id": "33a31332",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2
             }
@@ -2191,8 +2204,8 @@
   "subjects": [
     {
       "name": "@linxin666/dsh-pet",
-      "version": "0.4.22",
-      "integrity": "sha512-g0JIJTIV+CZ0iWd7W34gDrPWWf//NWb0N/uYxfasei/3Lj0IN4D3aMdNF37L4xtbHEXseU/KB8uDM3j0S10xqg==",
+      "version": "0.4.23",
+      "integrity": "sha512-Hz6f8rv81TLAhk8csy7wDqZufte8ty2Ps2v5dOHGGPXHCv/6ZHA+qrKKJz4aztG3uvTdT+0H0QiIWEIW69P3Jg==",
       "resolution": "registry"
     }
   ],
@@ -2212,8 +2225,8 @@
   "hostBundles": [
     "@deepseek-ai/dsh-web-app"
   ],
-  "level": "V3",
-  "declared": true,
+  "level": null,
+  "declared": false,
   "footprintDelta": {
     "entries": [
       {
@@ -2223,13 +2236,13 @@
         "disabled": false
       },
       {
-        "id": "68d22de2",
+        "id": "9b07de0e",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "b3f199a6",
+        "id": "33a31332",
         "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
         "state": 2,
         "disabled": false
@@ -2238,5 +2251,10 @@
     "tools": [],
     "toolsUnavailable": false,
     "baseline": "host"
+  },
+  "bypassed": true,
+  "bypass": {
+    "level": "V3",
+    "failure": null
   }
 }

@@ -1,50 +1,50 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:23:30.215Z",
+  "generatedAt": "2026-12-07T14:14:54.923Z",
   "hostVersion": "0.2.1-rc.5",
-  "plugin": "@wjj865-code/dsh-orchestrator@0.50.1",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-DDsc6y",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-DDsc6y/home",
+  "plugin": "@wjj865-code/dsh-orchestrator@0.53.1",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-t7CIYb",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-t7CIYb/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-12-05T19:23:30.621Z",
-      "durationMs": 125,
+      "startedAt": "2026-12-07T14:14:55.349Z",
+      "durationMs": 332,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed @wjj865-code/dsh-orchestrator@0.50.1 for DSH 0.2.1-rc.5\n",
+      "stdout": "dsh: allowed @wjj865-code/dsh-orchestrator@0.53.1 for DSH 0.2.1-rc.5\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-12-05T19:23:30.747Z",
-      "durationMs": 1637,
+      "startedAt": "2026-12-07T14:14:55.681Z",
+      "durationMs": 2235,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ @wjj865-code/dsh-orchestrator 0.50.1\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 939ms using pnpm v11.7.0\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ @wjj865-code/dsh-orchestrator 0.53.1\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 1.2s using pnpm v11.7.0\n",
       "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-05T19:23:32.420Z",
-      "durationMs": 3800,
+      "startedAt": "2026-12-07T14:14:57.919Z",
+      "durationMs": 3564,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:43123/?token=3LNhdR70rm3KhVZCwqImxMBMzLhaSAaB4EMMJTVZwFw\n",
-      "stderr": "(node:3149) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n",
+      "stdout": "dsh web: http://127.0.0.1:35843/?token=e5lANL9oAtAauMr5VDFW5ooSMKhxHoWGXj0zXZUEeDE\n",
+      "stderr": "(node:2853) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n",
       "truncated": false,
       "details": {
         "ok": true,
@@ -52,6 +52,12 @@
         "hostCordis": "4.0.5",
         "footprint": {
           "entries": [
+            {
+              "id": "58816469",
+              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+              "state": 2,
+              "disabled": false
+            },
             {
               "id": "include",
               "name": "cordis:include",
@@ -1223,13 +1229,7 @@
               "disabled": false
             },
             {
-              "id": "898253da",
-              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-              "state": 2,
-              "disabled": false
-            },
-            {
-              "id": "5fbfb81b",
+              "id": "554ff8e2",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1245,6 +1245,11 @@
         "assertions": {
           "bootOnly": true,
           "activeEntries": [
+            {
+              "id": "58816469",
+              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+              "state": 2
+            },
             {
               "id": "include",
               "name": "cordis:include",
@@ -2081,12 +2086,7 @@
               "state": 2
             },
             {
-              "id": "898253da",
-              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-              "state": 2
-            },
-            {
-              "id": "5fbfb81b",
+              "id": "554ff8e2",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2
             }
@@ -2109,8 +2109,8 @@
   "subjects": [
     {
       "name": "@wjj865-code/dsh-orchestrator",
-      "version": "0.50.1",
-      "integrity": "sha512-+GGj3ZgusFO4Y18WVK2UUP99q5yjXFpvnkJ7hQibAHx7s1CHGwQTtGsuZQ485s0LZHnfeUASoMbzB4l5q/UZMQ==",
+      "version": "0.53.1",
+      "integrity": "sha512-EleoleXvwnsB0JACWpp0s6b1uLu+1vHM53gO9jYkvDkZwQ5g4/8u5IkCbgbnwjhn21jc5Ql/emI4QoEnCUi+7w==",
       "resolution": "registry"
     }
   ],
@@ -2135,6 +2135,12 @@
   "footprintDelta": {
     "entries": [
       {
+        "id": "58816469",
+        "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+        "state": 2,
+        "disabled": false
+      },
+      {
         "id": "orchestrator",
         "name": "@wjj865-code/dsh-orchestrator",
         "state": 2,
@@ -2153,13 +2159,7 @@
         "disabled": false
       },
       {
-        "id": "898253da",
-        "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-        "state": 2,
-        "disabled": false
-      },
-      {
-        "id": "5fbfb81b",
+        "id": "554ff8e2",
         "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
         "state": 2,
         "disabled": false

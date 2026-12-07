@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:20:24.656Z",
+  "generatedAt": "2026-12-07T14:11:38.299Z",
   "hostVersion": "0.2.2-rc.5",
-  "plugin": "dsh-browser-cdp@1.27.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-wsln64",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-wsln64/home",
+  "plugin": "dsh-browser-cdp@1.27.4",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-jpioFC",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-jpioFC/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-05T19:20:25.148Z",
-      "durationMs": 1985,
+      "startedAt": "2026-12-07T14:11:38.620Z",
+      "durationMs": 1445,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-browser-cdp 1.27.0\n\nPackages: +4\n++++\nProgress: resolved 4, reused 3, downloaded 1, added 4, done\nDone in 1s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-wsln64/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-browser-cdp 1.27.4\n\nPackages: +4\n++++\nProgress: resolved 4, reused 0, downloaded 4, added 4, done\nDone in 827ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-jpioFC/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-05T19:20:27.140Z",
-      "durationMs": 5084,
+      "startedAt": "2026-12-07T14:11:40.068Z",
+      "durationMs": 3721,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:40717/?token=AZAb7RksjDuhvLqoA82C2vNLe_Gv-MmGaOK4V8Epxbo\n",
+      "stdout": "dsh web: http://127.0.0.1:46307/?token=fx2-a_euqr7B_1x2vPEydvSrGOACEOkOXD_r66e4ntc\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1270,19 +1270,56 @@
               "disabled": false
             },
             {
-              "id": "7449d2e5",
+              "id": "e4c9b807",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             },
             {
-              "id": "d03e8e1d",
+              "id": "f4291949",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
           "tools": [
+            "bcdp_auth_flush",
+            "bcdp_captcha",
+            "bcdp_cdp",
+            "bcdp_check",
+            "bcdp_click",
+            "bcdp_dialog",
+            "bcdp_doctor",
+            "bcdp_download",
+            "bcdp_drag",
+            "bcdp_fill",
+            "bcdp_help",
+            "bcdp_hover",
+            "bcdp_http",
+            "bcdp_jev_ask",
+            "bcdp_jev_attempt",
+            "bcdp_jev_frame",
+            "bcdp_jev_run",
+            "bcdp_jev_status",
+            "bcdp_js",
+            "bcdp_key",
+            "bcdp_login_import",
+            "bcdp_navigate",
+            "bcdp_page_info",
+            "bcdp_proxy",
+            "bcdp_read_element",
+            "bcdp_screenshot",
+            "bcdp_script",
+            "bcdp_scroll",
+            "bcdp_select",
+            "bcdp_snapshot",
+            "bcdp_space",
+            "bcdp_status",
+            "bcdp_tab",
+            "bcdp_upload",
+            "bcdp_vault",
+            "bcdp_wait",
+            "bcdp_wait_for_human",
             "team_task_create",
             "team_task_get",
             "team_task_list",
@@ -2174,12 +2211,12 @@
               "state": 2
             },
             {
-              "id": "7449d2e5",
+              "id": "e4c9b807",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             },
             {
-              "id": "d03e8e1d",
+              "id": "f4291949",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2
             }
@@ -2202,8 +2239,8 @@
   "subjects": [
     {
       "name": "dsh-browser-cdp",
-      "version": "1.27.0",
-      "integrity": "sha512-PKOniAy8RGzMeIYpawSOcrJkdfQCpQhlIcn8SALRfX/y98XONsxT68qHRmNc/DGfwicmDg/S2GK48vb3HSAXxQ==",
+      "version": "1.27.4",
+      "integrity": "sha512-cqNY6eujUmsLIEITxrDFHibEBn+oIYdlrMke6YPq5nzetGUeu8ABlinlAxEKdakCb9jsz8aOxHfkwp7psY3Ixw==",
       "resolution": "registry"
     }
   ],
@@ -2240,19 +2277,57 @@
         "disabled": false
       },
       {
-        "id": "7449d2e5",
+        "id": "e4c9b807",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "d03e8e1d",
+        "id": "f4291949",
         "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
-    "tools": [],
+    "tools": [
+      "bcdp_auth_flush",
+      "bcdp_captcha",
+      "bcdp_cdp",
+      "bcdp_check",
+      "bcdp_click",
+      "bcdp_dialog",
+      "bcdp_doctor",
+      "bcdp_download",
+      "bcdp_drag",
+      "bcdp_fill",
+      "bcdp_help",
+      "bcdp_hover",
+      "bcdp_http",
+      "bcdp_jev_ask",
+      "bcdp_jev_attempt",
+      "bcdp_jev_frame",
+      "bcdp_jev_run",
+      "bcdp_jev_status",
+      "bcdp_js",
+      "bcdp_key",
+      "bcdp_login_import",
+      "bcdp_navigate",
+      "bcdp_page_info",
+      "bcdp_proxy",
+      "bcdp_read_element",
+      "bcdp_screenshot",
+      "bcdp_script",
+      "bcdp_scroll",
+      "bcdp_select",
+      "bcdp_snapshot",
+      "bcdp_space",
+      "bcdp_status",
+      "bcdp_tab",
+      "bcdp_upload",
+      "bcdp_vault",
+      "bcdp_wait",
+      "bcdp_wait_for_human"
+    ],
     "toolsUnavailable": false,
     "baseline": "host"
   }

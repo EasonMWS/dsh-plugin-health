@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:23:19.154Z",
+  "generatedAt": "2026-12-07T14:14:21.571Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-context-compression-improved@0.20.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-VvHpzs",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-VvHpzs/home",
+  "plugin": "dsh-context-compression-improved@0.22.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-PFpAiH",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-PFpAiH/home",
   "profile": "health-smoke",
   "ok": false,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-05T19:23:19.634Z",
-      "durationMs": 2342,
+      "startedAt": "2026-12-07T14:14:22.105Z",
+      "durationMs": 2463,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-context-compression-improved 0.20.0\n\nPackages: +8\n++++++++\nProgress: resolved 8, reused 1, downloaded 7, added 8, done\nDone in 1.3s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-VvHpzs/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-context-compression-improved 0.22.0\n\nPackages: +7\n+++++++\nProgress: resolved 7, reused 1, downloaded 6, added 7, done\nDone in 1.2s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-PFpAiH/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-05T19:23:21.979Z",
-      "durationMs": 3543,
+      "startedAt": "2026-12-07T14:14:24.576Z",
+      "durationMs": 3712,
       "ok": false,
       "exitCode": 1,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:38495/?token=wZtF9EBO5uQd_HSDh24K8V66zDfCvkEiyPcqjVvOdGM\n",
-      "stderr": "(node:3904) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\ndsh: warning: 2 entries did not activate\ncontext-compression-improved-bundle (dsh-context-compression-improved): failed to import: file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-VvHpzs/home/profiles/health-smoke/node_modules/dsh-context-compression-improved/lib/index.js:13\nimport { applyEntryPatches, entryListSchema } from \"@deepseek-ai/cordis-plugin-include\";\n                            ^^^^^^^^^^^^^^^\nSyntaxError: The requested module '@deepseek-ai/cordis-plugin-include' does not provide an export named 'entryListSchema'\n    at ModuleJob._instantiate (node:internal/modules/esm/module_job:226:21)\ncontext-compression-improved-estimator-catalog (dsh-context-compression-improved): failed to import: file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-VvHpzs/home/profiles/health-smoke/node_modules/dsh-context-compression-improved/lib/index.js:13\nimport { applyEntryPatches, entryListSchema } from \"@deepseek-ai/cordis-plugin-include\";\n                            ^^^^^^^^^^^^^^^\nSyntaxError: The requested module '@deepseek-ai/cordis-plugin-include' does not provide an export named 'entryListSchema'\n    at ModuleJob._instantiate (node:internal/modules/esm/module_job:226:21)\n",
+      "stdout": "dsh web: http://127.0.0.1:42077/?token=ft4tlIsIUfhUQ_sIetynOGJ8DU6YSDnkrdrkI9WuSAA\n",
+      "stderr": "(node:3175) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\ndsh: warning: 2 entries did not activate\ncontext-compression-improved-bundle (dsh-context-compression-improved): failed to import: file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-PFpAiH/home/profiles/health-smoke/node_modules/dsh-context-compression-improved/packages/selector/lib/index.js:13\nimport { applyEntryPatches, entryListSchema } from \"@deepseek-ai/cordis-plugin-include\";\n                            ^^^^^^^^^^^^^^^\nSyntaxError: The requested module '@deepseek-ai/cordis-plugin-include' does not provide an export named 'entryListSchema'\n    at ModuleJob._instantiate (node:internal/modules/esm/module_job:226:21)\ncontext-compression-improved-estimator-catalog (dsh-context-compression-improved): failed to import: file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-PFpAiH/home/profiles/health-smoke/node_modules/dsh-context-compression-improved/packages/selector/lib/index.js:13\nimport { applyEntryPatches, entryListSchema } from \"@deepseek-ai/cordis-plugin-include\";\n                            ^^^^^^^^^^^^^^^\nSyntaxError: The requested module '@deepseek-ai/cordis-plugin-include' does not provide an export named 'entryListSchema'\n    at ModuleJob._instantiate (node:internal/modules/esm/module_job:226:21)\n",
       "truncated": false,
       "details": {
         "ok": false,
@@ -1408,7 +1408,7 @@
               "disabled": false
             },
             {
-              "id": "9e6749a4",
+              "id": "8790966b",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1439,8 +1439,8 @@
   "subjects": [
     {
       "name": "dsh-context-compression-improved",
-      "version": "0.20.0",
-      "integrity": "sha512-K5leC7jgVlJOn9H/V7zI63Ket9WeDwnoToKr3S30DZYnY6jUHDucCNVltMUJTYWNX0TtLBwDueVzA3iauFf5JQ==",
+      "version": "0.22.0",
+      "integrity": "sha512-lBA5DJijXnCshTudstl8THerSJFplKwqNl3ZyllId0E71hzOvA66T4e9OKha6ocgTp8mWhYu5Y9pVx/3k6hleA==",
       "resolution": "registry"
     }
   ],
@@ -1482,7 +1482,7 @@
         "disabled": false
       },
       {
-        "id": "9e6749a4",
+        "id": "8790966b",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

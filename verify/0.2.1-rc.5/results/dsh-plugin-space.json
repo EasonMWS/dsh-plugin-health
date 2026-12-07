@@ -1,50 +1,50 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:23:47.359Z",
+  "generatedAt": "2026-12-07T14:15:08.522Z",
   "hostVersion": "0.2.1-rc.5",
-  "plugin": "dsh-plugin-space@0.2.3",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-a0CWIb",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-a0CWIb/home",
+  "plugin": "dsh-plugin-space@0.2.5",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-ucy9HF",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-ucy9HF/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-12-05T19:23:47.734Z",
-      "durationMs": 147,
+      "startedAt": "2026-12-07T14:15:09.002Z",
+      "durationMs": 173,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed dsh-plugin-space@0.2.3 for DSH 0.2.1-rc.5\n",
+      "stdout": "dsh: allowed dsh-plugin-space@0.2.5 for DSH 0.2.1-rc.5\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-12-05T19:23:47.882Z",
-      "durationMs": 1603,
+      "startedAt": "2026-12-07T14:15:09.175Z",
+      "durationMs": 2305,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-plugin-space 0.2.3\n\nPackages: +5\n+++++\nProgress: resolved 5, reused 2, downloaded 3, added 5, done\nDone in 895ms using pnpm v11.7.0\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-plugin-space 0.2.5\n\nPackages: +5\n+++++\nProgress: resolved 5, reused 2, downloaded 3, added 5, done\nDone in 1.3s using pnpm v11.7.0\n",
       "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-05T19:23:49.488Z",
-      "durationMs": 3012,
+      "startedAt": "2026-12-07T14:15:11.544Z",
+      "durationMs": 3827,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:33309/?token=-4R6PNPUwiDSHWAMV55yi1u11c5eg8dxLGLI_kDBKHI\n",
-      "stderr": "(node:3563) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n",
+      "stdout": "dsh web: http://127.0.0.1:42227/?token=KmrgNd3DtnFZ8WiC5wJ7dJZAHzX3wwkEesVKuO_R7ZY\n",
+      "stderr": "(node:3164) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n",
       "truncated": false,
       "details": {
         "ok": true,
@@ -1211,13 +1211,13 @@
               "disabled": false
             },
             {
-              "id": "43004fe1",
+              "id": "4f7a02b2",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             },
             {
-              "id": "f01bbd1d",
+              "id": "122c04da",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2059,12 +2059,12 @@
               "state": 2
             },
             {
-              "id": "43004fe1",
+              "id": "4f7a02b2",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             },
             {
-              "id": "f01bbd1d",
+              "id": "122c04da",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2
             }
@@ -2087,8 +2087,8 @@
   "subjects": [
     {
       "name": "dsh-plugin-space",
-      "version": "0.2.3",
-      "integrity": "sha512-dQ5rAdroBwR6cbandocaxBw7tC1uV0QTKTEd2YuHPv+MbUGoVH84beu1pCycsqAdQK7rOGCBazaNbsyVUz45Bw==",
+      "version": "0.2.5",
+      "integrity": "sha512-Oa1xk9mtRGjIFX04YfxkM/ZU/KkhCR5HCyTFzTz7aaNewJWZ3R/Jmi5LBkY4GcN6RZ7Y3Y2+kynDWgNkBB0ZAg==",
       "resolution": "registry"
     }
   ],
@@ -2119,13 +2119,13 @@
         "disabled": false
       },
       {
-        "id": "43004fe1",
+        "id": "4f7a02b2",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "f01bbd1d",
+        "id": "122c04da",
         "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
         "state": 2,
         "disabled": false

@@ -1,50 +1,50 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:25:17.311Z",
+  "generatedAt": "2026-12-07T14:15:20.641Z",
   "hostVersion": "0.2.1-rc.5",
-  "plugin": "dsh-awesome-optimizer@4.7.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-APjtxK",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-APjtxK/home",
+  "plugin": "dsh-awesome-optimizer@4.8.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-U3Ibcl",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-U3Ibcl/home",
   "profile": "health-smoke",
   "ok": false,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-12-05T19:25:17.663Z",
-      "durationMs": 109,
+      "startedAt": "2026-12-07T14:15:21.129Z",
+      "durationMs": 177,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed dsh-awesome-optimizer@4.7.0 for DSH 0.2.1-rc.5\n",
+      "stdout": "dsh: allowed dsh-awesome-optimizer@4.8.0 for DSH 0.2.1-rc.5\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-12-05T19:25:17.772Z",
-      "durationMs": 1440,
+      "startedAt": "2026-12-07T14:15:21.306Z",
+      "durationMs": 1983,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-awesome-optimizer 4.7.0\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 774ms using pnpm v11.7.0\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-awesome-optimizer 4.8.0\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 940ms using pnpm v11.7.0\n",
       "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-05T19:25:19.214Z",
-      "durationMs": 2614,
+      "startedAt": "2026-12-07T14:15:23.292Z",
+      "durationMs": 3931,
       "ok": false,
       "exitCode": 1,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:32921/?token=keFy5ddtkdgcsQxXakIi0VEeXo0GOoRFRVN-v8h0m_Q\n",
-      "stderr": "dsh: warning: 1 entry did not activate\nagent-optimizer (dsh-awesome-optimizer): failed to import: Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './pipeline' is not defined by \"exports\" in /home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-tools/package.json imported from /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-APjtxK/home/profiles/health-smoke/node_modules/dsh-awesome-optimizer/src/failure-recovery.js\n    at exportsNotFound (node:internal/modules/esm/resolve:318:10)\n    at packageExportsResolve (node:internal/modules/esm/resolve:665:9)\n    at packageResolve (node:internal/modules/esm/resolve:778:12)\n    at moduleResolve (node:internal/modules/esm/resolve:859:18)\n    at defaultResolve (node:internal/modules/esm/resolve:989:11)\n    at #cachedDefaultResolve (node:internal/modules/esm/loader:747:20)\n    at ModuleLoader.resolve (node:internal/modules/esm/loader:724:38)\n    at file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-app-boot/lib/index.js:1942:77\n    at adapted (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-app-boot/lib/index.js:1889:15)\n    at file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-app-boot/lib/index.js:1914:19\n",
+      "stdout": "dsh web: http://127.0.0.1:43819/?token=R-1mO5f8ZjjFVgyDdf2SKMApWk3Jd1chcEpbQveEDxk\n",
+      "stderr": "dsh: warning: 1 entry did not activate\nagent-optimizer (dsh-awesome-optimizer): failed to import: Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './pipeline' is not defined by \"exports\" in /home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-tools/package.json imported from /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-U3Ibcl/home/profiles/health-smoke/node_modules/dsh-awesome-optimizer/src/failure-recovery.js\n    at exportsNotFound (node:internal/modules/esm/resolve:318:10)\n    at packageExportsResolve (node:internal/modules/esm/resolve:665:9)\n    at packageResolve (node:internal/modules/esm/resolve:778:12)\n    at moduleResolve (node:internal/modules/esm/resolve:859:18)\n    at defaultResolve (node:internal/modules/esm/resolve:989:11)\n    at #cachedDefaultResolve (node:internal/modules/esm/loader:747:20)\n    at ModuleLoader.resolve (node:internal/modules/esm/loader:724:38)\n    at file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-app-boot/lib/index.js:1942:77\n    at adapted (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-app-boot/lib/index.js:1889:15)\n    at file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-app-boot/lib/index.js:1914:19\n",
       "truncated": false,
       "details": {
         "ok": false,
@@ -1211,13 +1211,13 @@
               "disabled": false
             },
             {
-              "id": "b80bf539",
+              "id": "5ec3a2bd",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             },
             {
-              "id": "0cd5d72e",
+              "id": "c31e1c11",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1248,8 +1248,8 @@
   "subjects": [
     {
       "name": "dsh-awesome-optimizer",
-      "version": "4.7.0",
-      "integrity": "sha512-LAnxfzJM0n+vrznTvmK4UZpngoUVks7vHcUhTKUCo/K1xRU3F4x8Xerofxb2FgIU8cQ1nFQp+oCBRZqRt0ZUNA==",
+      "version": "4.8.0",
+      "integrity": "sha512-+zQ+ykiDSLGpLtDbPEeZ6L3qnnd6MGqDWHKbBRyn4oPfycZxkHs+01M6vf37acwgi+KoYpCFM9skMkbtR+DY5A==",
       "resolution": "registry"
     }
   ],
@@ -1285,13 +1285,13 @@
         "disabled": false
       },
       {
-        "id": "b80bf539",
+        "id": "5ec3a2bd",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "0cd5d72e",
+        "id": "c31e1c11",
         "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
         "state": 2,
         "disabled": false

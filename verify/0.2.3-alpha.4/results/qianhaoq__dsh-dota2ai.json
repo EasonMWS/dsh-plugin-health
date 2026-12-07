@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:21:39.582Z",
+  "generatedAt": "2026-12-07T14:13:17.733Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "@qianhaoq/dsh-dota2ai@0.2.142",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-RPKvSh",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-RPKvSh/home",
+  "plugin": "@qianhaoq/dsh-dota2ai@0.2.159",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-OentCf",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-OentCf/home",
   "profile": "health-smoke",
   "ok": false,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-05T19:21:39.875Z",
-      "durationMs": 2003,
+      "startedAt": "2026-12-07T14:13:18.135Z",
+      "durationMs": 1800,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @qianhaoq/dsh-dota2ai 0.2.142\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 1.1s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-RPKvSh/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @qianhaoq/dsh-dota2ai 0.2.159\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 1.1s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-OentCf/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-05T19:21:41.882Z",
-      "durationMs": 2131,
+      "startedAt": "2026-12-07T14:13:19.945Z",
+      "durationMs": 2479,
       "ok": false,
       "exitCode": 1,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:34415/?token=jDPhKQsj8dwo45lAz6gJNDqwQ7bloogCrzhPtr-adPE\n",
-      "stderr": "dsh: fatal load failure: Error: cannot get property \"llm\" without inject\n    at file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-RPKvSh/home/profiles/health-smoke/node_modules/@qianhaoq/dsh-dota2ai/lib/index.js:40098:43\n    at Object.refresh (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-RPKvSh/home/profiles/health-smoke/node_modules/@qianhaoq/dsh-dota2ai/lib/index.js:40130:7)\n    at file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-RPKvSh/home/profiles/health-smoke/node_modules/@qianhaoq/dsh-dota2ai/lib/index.js:42072:28\n    at Object.apply (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:1356:20)\n    at file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:896:19\n    at Proxy.emitAdaptersUpdated (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-llm/lib/index.js:1863:22)\n    at Object.apply (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:124:36)\n    at file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-llm/lib/index.js:1992:11\n",
+      "stdout": "dsh web: http://127.0.0.1:34619/?token=UU6QRg73iADwHMSwWn6HDnvftQ-aoA5Iiv57MLHM0rs\n",
+      "stderr": "dsh: fatal load failure: Error: cannot get property \"llm\" without inject\n    at file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-OentCf/home/profiles/health-smoke/node_modules/@qianhaoq/dsh-dota2ai/lib/index.js:43491:43\n    at Object.refresh (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-OentCf/home/profiles/health-smoke/node_modules/@qianhaoq/dsh-dota2ai/lib/index.js:43523:7)\n    at file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-OentCf/home/profiles/health-smoke/node_modules/@qianhaoq/dsh-dota2ai/lib/index.js:45471:28\n    at Object.apply (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:1356:20)\n    at file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:896:19\n    at Proxy.emitAdaptersUpdated (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-llm/lib/index.js:1863:22)\n    at Object.apply (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:124:36)\n    at file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-llm/lib/index.js:1992:11\n",
       "truncated": false,
       "details": {
         "ok": false,
@@ -1402,7 +1402,7 @@
               "disabled": false
             },
             {
-              "id": "9cb1c700",
+              "id": "d18f718c",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2399,7 +2399,7 @@
               "state": 2
             },
             {
-              "id": "9cb1c700",
+              "id": "d18f718c",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2422,8 +2422,8 @@
   "subjects": [
     {
       "name": "@qianhaoq/dsh-dota2ai",
-      "version": "0.2.142",
-      "integrity": "sha512-N9YhiuuFzNaUfG3HBGpZluNyhcoUnzkTqNrMzs9v7QKWW5a7dd1CkxFENQ67NT2+vEz3AMDpfB2aeQgIJgOvmw==",
+      "version": "0.2.159",
+      "integrity": "sha512-mB8m58qU0VkuOw7NfqrpPVrsSCSudzJB5OmVmHZ//gt8opBpNQuFUOpsbpUcYkbqYm/aeCDVUx8SfIW+gfgkcQ==",
       "resolution": "registry"
     }
   ],
@@ -2459,7 +2459,7 @@
         "disabled": false
       },
       {
-        "id": "9cb1c700",
+        "id": "d18f718c",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

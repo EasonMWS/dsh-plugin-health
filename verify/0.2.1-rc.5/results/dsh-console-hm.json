@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:25:23.778Z",
+  "generatedAt": "2026-12-07T14:15:34.315Z",
   "hostVersion": "0.2.1-rc.5",
-  "plugin": "dsh-console-hm@0.7.6",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-MOIk7H",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-MOIk7H/home",
+  "plugin": "dsh-console-hm@0.8.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-QlfiIT",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-QlfiIT/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-05T19:25:24.166Z",
-      "durationMs": 1653,
+      "startedAt": "2026-12-07T14:15:34.816Z",
+      "durationMs": 1912,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-console-hm 0.7.6\n\nPackages: +30\n++++++++++++++++++++++++++++++\nProgress: resolved 30, reused 29, downloaded 1, added 30, done\nDone in 924ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-MOIk7H/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-console-hm 0.8.0\n\nPackages: +30\n++++++++++++++++++++++++++++++\nProgress: resolved 30, reused 29, downloaded 1, added 30, done\nDone in 1s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-QlfiIT/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-05T19:25:25.827Z",
-      "durationMs": 3435,
+      "startedAt": "2026-12-07T14:15:36.743Z",
+      "durationMs": 5468,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:39077/?token=ekVzHY7z3juIb1q2amcewCwGFQbvcoLd4-foCIN_ASc\n",
+      "stdout": "dsh web: http://127.0.0.1:38475/?token=lRE9_VWs5hHxwcL7n7pnGIkuSZXYEU2KpaR_AXnDSEY\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -39,12 +39,6 @@
         "hostCordis": "4.0.5",
         "footprint": {
           "entries": [
-            {
-              "id": "78320168",
-              "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
-              "state": 2,
-              "disabled": false
-            },
             {
               "id": "include",
               "name": "cordis:include",
@@ -629,7 +623,7 @@
             },
             {
               "id": "dsh-console",
-              "name": "file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-MOIk7H/home/profiles/health-smoke/node_modules/dsh-console-hm/lib/index.js",
+              "name": "file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-QlfiIT/home/profiles/health-smoke/node_modules/dsh-console-hm/lib/index.js",
               "state": 2,
               "disabled": false
             },
@@ -1204,8 +1198,14 @@
               "disabled": false
             },
             {
-              "id": "82e4a858",
+              "id": "c76176e7",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+              "state": 2,
+              "disabled": false
+            },
+            {
+              "id": "14df91ac",
+              "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
@@ -1220,11 +1220,6 @@
         "assertions": {
           "bootOnly": true,
           "activeEntries": [
-            {
-              "id": "78320168",
-              "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
-              "state": 2
-            },
             {
               "id": "include",
               "name": "cordis:include",
@@ -1587,7 +1582,7 @@
             },
             {
               "id": "dsh-console",
-              "name": "file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-MOIk7H/home/profiles/health-smoke/node_modules/dsh-console-hm/lib/index.js",
+              "name": "file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-QlfiIT/home/profiles/health-smoke/node_modules/dsh-console-hm/lib/index.js",
               "state": 2
             },
             {
@@ -2051,8 +2046,13 @@
               "state": 2
             },
             {
-              "id": "82e4a858",
+              "id": "c76176e7",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+              "state": 2
+            },
+            {
+              "id": "14df91ac",
+              "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2
             }
           ]
@@ -2074,8 +2074,8 @@
   "subjects": [
     {
       "name": "dsh-console-hm",
-      "version": "0.7.6",
-      "integrity": "sha512-ILquME95IvrOO3ZtZ8CVqNJ0LR1P4IY+UG9MkisK3EevAToYD9aUNj9DFR2vAVRx+sN70mE77q6/w2QK7hqh2w==",
+      "version": "0.8.0",
+      "integrity": "sha512-ek+3QzkdwM0aCPOC4H/FQNruhc69GTLt+R33pCIXQ8rIhfie1qK+PoSpN+iFrQuyXbXJ412WaUzVb8HrChxkUg==",
       "resolution": "registry"
     }
   ],
@@ -2100,20 +2100,20 @@
   "footprintDelta": {
     "entries": [
       {
-        "id": "78320168",
-        "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
-        "state": 2,
-        "disabled": false
-      },
-      {
         "id": "dsh-console",
-        "name": "file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-MOIk7H/home/profiles/health-smoke/node_modules/dsh-console-hm/lib/index.js",
+        "name": "file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-QlfiIT/home/profiles/health-smoke/node_modules/dsh-console-hm/lib/index.js",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "82e4a858",
+        "id": "c76176e7",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+        "state": 2,
+        "disabled": false
+      },
+      {
+        "id": "14df91ac",
+        "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
         "state": 2,
         "disabled": false
       }

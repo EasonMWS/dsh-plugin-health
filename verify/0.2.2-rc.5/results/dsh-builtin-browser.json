@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:19:53.431Z",
+  "generatedAt": "2026-12-07T14:11:54.872Z",
   "hostVersion": "0.2.2-rc.5",
-  "plugin": "dsh-builtin-browser@1.2.1",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-6jX6j3",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-6jX6j3/home",
+  "plugin": "dsh-builtin-browser@1.2.2",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-WvBu9v",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-WvBu9v/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-05T19:19:53.718Z",
-      "durationMs": 1321,
+      "startedAt": "2026-12-07T14:11:55.287Z",
+      "durationMs": 1746,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-builtin-browser 1.2.1\n\nPackages: +3\n+++\nProgress: resolved 3, reused 0, downloaded 3, added 3, done\nDone in 784ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-6jX6j3/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-builtin-browser 1.2.2\n\nPackages: +3\n+++\nProgress: resolved 3, reused 0, downloaded 3, added 3, done\nDone in 1s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-WvBu9v/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-05T19:19:55.048Z",
-      "durationMs": 2661,
+      "startedAt": "2026-12-07T14:11:57.037Z",
+      "durationMs": 4311,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "[tool-browser] registered, surface=panel\ndsh web: http://127.0.0.1:41739/?token=0qUwuXVSb89cVqkcc9Fp2mO-m0JhbmsdRqkkbTPafo4\n",
+      "stdout": "[tool-browser] registered, surface=panel\ndsh web: http://127.0.0.1:42903/?token=q_MzIhN9d5fXxKrzwf6XlXXMo3-3wuoU_cwm8WZVNt4\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1288,13 +1288,13 @@
               "disabled": false
             },
             {
-              "id": "539f2f83",
+              "id": "b5f1f969",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             },
             {
-              "id": "9f076098",
+              "id": "1259f144",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1309,13 +1309,14 @@
             "dsh_browser_code",
             "dsh_browser_content",
             "dsh_browser_do",
-            "dsh_browser_execute",
             "dsh_browser_fill",
             "dsh_browser_find",
             "dsh_browser_help",
             "dsh_browser_key",
             "dsh_browser_list_tabs",
             "dsh_browser_load_tools",
+            "dsh_browser_locate",
+            "dsh_browser_login_status",
             "dsh_browser_open",
             "dsh_browser_reference_capture",
             "dsh_browser_reference_list",
@@ -1328,6 +1329,11 @@
             "dsh_browser_snapshot",
             "dsh_browser_state",
             "dsh_browser_switch_tab",
+            "dsh_browser_task_answer",
+            "dsh_browser_task_start",
+            "dsh_browser_task_status",
+            "dsh_browser_task_steer",
+            "dsh_browser_task_stop",
             "dsh_browser_type",
             "dsh_browser_wait",
             "team_task_create",
@@ -2236,12 +2242,12 @@
               "state": 2
             },
             {
-              "id": "539f2f83",
+              "id": "b5f1f969",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             },
             {
-              "id": "9f076098",
+              "id": "1259f144",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2
             }
@@ -2264,8 +2270,8 @@
   "subjects": [
     {
       "name": "dsh-builtin-browser",
-      "version": "1.2.1",
-      "integrity": "sha512-x0si1kfA/04VYKSS4LluoirGQwLvd2W0ZoBh8z/ih3o5kryGkLcAO4v+yYrvVYVYqUZq5ghf4Tvechbo+PGwUQ==",
+      "version": "1.2.2",
+      "integrity": "sha512-ERXd9ZYjVcm7UohRZuMWKPQ5Jmrn8Gi0mfFAWgdejnPqDQb8s+NJ4+Ap1nup0IWXbwrxYoOtCT7TvDqs8OTE2w==",
       "resolution": "registry"
     }
   ],
@@ -2320,13 +2326,13 @@
         "disabled": false
       },
       {
-        "id": "539f2f83",
+        "id": "b5f1f969",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "9f076098",
+        "id": "1259f144",
         "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
         "state": 2,
         "disabled": false
@@ -2341,13 +2347,14 @@
       "dsh_browser_code",
       "dsh_browser_content",
       "dsh_browser_do",
-      "dsh_browser_execute",
       "dsh_browser_fill",
       "dsh_browser_find",
       "dsh_browser_help",
       "dsh_browser_key",
       "dsh_browser_list_tabs",
       "dsh_browser_load_tools",
+      "dsh_browser_locate",
+      "dsh_browser_login_status",
       "dsh_browser_open",
       "dsh_browser_reference_capture",
       "dsh_browser_reference_list",
@@ -2360,6 +2367,11 @@
       "dsh_browser_snapshot",
       "dsh_browser_state",
       "dsh_browser_switch_tab",
+      "dsh_browser_task_answer",
+      "dsh_browser_task_start",
+      "dsh_browser_task_status",
+      "dsh_browser_task_steer",
+      "dsh_browser_task_stop",
       "dsh_browser_type",
       "dsh_browser_wait"
     ],
