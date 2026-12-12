@@ -1,55 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T04:20:37.620Z",
+  "generatedAt": "2026-12-12T19:54:12.822Z",
   "hostVersion": "0.3.0-alpha.1",
-  "plugin": "dshmarket@1.88.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-bgGfWb",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-bgGfWb/home",
+  "plugin": "dshmarket@1.88.1",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-aAxd3X",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-aAxd3X/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
-      "name": "allow-version",
-      "startedAt": "2026-12-12T04:20:38.228Z",
-      "durationMs": 200,
-      "ok": true,
-      "exitCode": 0,
-      "signal": null,
-      "timedOut": false,
-      "orphaned": false,
-      "stdout": "dsh: allowed dshmarket@1.88.0 for DSH 0.3.0-alpha.1\n",
-      "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
-      "truncated": false
-    },
-    {
       "name": "install",
-      "startedAt": "2026-12-12T04:20:38.429Z",
-      "durationMs": 2050,
+      "startedAt": "2026-12-12T19:54:13.262Z",
+      "durationMs": 2389,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dshmarket 1.88.0\n\nPackages: +4\n++++\nProgress: resolved 4, reused 1, downloaded 3, added 4, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dshmarket@1.88.0\nDone in 1s using pnpm v11.7.0\n",
-      "stderr": "",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dshmarket 1.88.1\n\nPackages: +4\n++++\nProgress: resolved 4, reused 0, downloaded 4, added 4, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dshmarket@1.88.1\nDone in 1.4s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-aAxd3X/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-12T04:20:40.482Z",
-      "durationMs": 3537,
+      "startedAt": "2026-12-12T19:54:15.665Z",
+      "durationMs": 3147,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:45385/?token=iRH1_AsLRRsBaOmP9Ll_v_IjtMFtVItqpTsM1WIrmVg\n",
+      "stdout": "dsh web: http://127.0.0.1:43997/?token=mU6KcwgNFdtuZlkS_GFJP1WQSeQokjB-_unZdKlF44w\n",
       "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0-alpha.4",
+        "hostCordis": "4.2.0",
         "footprint": {
           "entries": [
             {
@@ -1445,7 +1432,7 @@
               "disabled": false
             },
             {
-              "id": "b66d9fd6",
+              "id": "c6f02b77",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2467,7 +2454,7 @@
               "state": 2
             },
             {
-              "id": "b66d9fd6",
+              "id": "c6f02b77",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2485,13 +2472,13 @@
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0-alpha.4"
+    "cordis": "4.2.0"
   },
   "subjects": [
     {
       "name": "dshmarket",
-      "version": "1.88.0",
-      "integrity": "sha512-jBkZjn8RSrChyF7V/NOphru8uiaYXg85vhj+fG0LiUkoaWiCqs6p7WWhyzmFd7Quloo9NBZt5xaRcJh8TPoLLA==",
+      "version": "1.88.1",
+      "integrity": "sha512-OFog5T8jn+Nf8WjiLTBHBfR2QuIgLSOe1Opn3ywA8IeiquKKjNixdESzt9g6kxo5JD7MVYvD0efK9SdPpfUBsQ==",
       "resolution": "registry"
     }
   ],
@@ -2511,8 +2498,8 @@
   "hostBundles": [
     "@deepseek-ai/dsh-web-app"
   ],
-  "level": null,
-  "declared": false,
+  "level": "V3",
+  "declared": true,
   "footprintDelta": {
     "entries": [
       {
@@ -2522,7 +2509,7 @@
         "disabled": false
       },
       {
-        "id": "b66d9fd6",
+        "id": "c6f02b77",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
@@ -2531,10 +2518,5 @@
     "tools": [],
     "toolsUnavailable": true,
     "baseline": "host"
-  },
-  "bypassed": true,
-  "bypass": {
-    "level": "V3",
-    "failure": null
   }
 }

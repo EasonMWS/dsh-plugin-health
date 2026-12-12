@@ -1,49 +1,49 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T04:17:09.156Z",
+  "generatedAt": "2026-12-12T19:50:29.170Z",
   "hostVersion": "0.2.2-rc.5",
-  "plugin": "dsh-session-fee@1.0.3",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-x0K2ez",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-x0K2ez/home",
+  "plugin": "dsh-session-fee@1.0.4",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-rI1N7r",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-rI1N7r/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-12-12T04:17:09.483Z",
-      "durationMs": 112,
+      "startedAt": "2026-12-12T19:50:29.706Z",
+      "durationMs": 148,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed dsh-session-fee@1.0.3 for DSH 0.2.2-rc.5\n",
+      "stdout": "dsh: allowed dsh-session-fee@1.0.4 for DSH 0.2.2-rc.5\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-12-12T04:17:09.596Z",
-      "durationMs": 1221,
+      "startedAt": "2026-12-12T19:50:29.854Z",
+      "durationMs": 1434,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-session-fee 1.0.3\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 599ms using pnpm v11.7.0\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-session-fee 1.0.4\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-session-fee@1.0.4\nDone in 730ms using pnpm v11.7.0\n",
       "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-12T04:17:10.819Z",
-      "durationMs": 3498,
+      "startedAt": "2026-12-12T19:50:31.298Z",
+      "durationMs": 4381,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:35501/?token=WpNUqg3XJMhFEp7o_tTO7tvPkW1IblLBWTxRyT1eh7A\n",
+      "stdout": "dsh web: http://127.0.0.1:34783/?token=Taoozpe9PaFxcwLVRk3pCZZGKNAXSw2cJiTQkWtMHQ0\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -52,6 +52,12 @@
         "hostCordis": "4.1.0",
         "footprint": {
           "entries": [
+            {
+              "id": "39934046",
+              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+              "state": 2,
+              "disabled": false
+            },
             {
               "id": "include",
               "name": "cordis:include",
@@ -1277,13 +1283,7 @@
               "disabled": false
             },
             {
-              "id": "0aeefb7f",
-              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-              "state": 2,
-              "disabled": false
-            },
-            {
-              "id": "ddb3bdcf",
+              "id": "bc78afdc",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1305,6 +1305,11 @@
         "assertions": {
           "bootOnly": true,
           "activeEntries": [
+            {
+              "id": "39934046",
+              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+              "state": 2
+            },
             {
               "id": "include",
               "name": "cordis:include",
@@ -2176,12 +2181,7 @@
               "state": 2
             },
             {
-              "id": "0aeefb7f",
-              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-              "state": 2
-            },
-            {
-              "id": "ddb3bdcf",
+              "id": "bc78afdc",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2
             }
@@ -2204,8 +2204,8 @@
   "subjects": [
     {
       "name": "dsh-session-fee",
-      "version": "1.0.3",
-      "integrity": "sha512-FgSf62NntuKJIRf7GqPDq8PBsyuFIeyU4mvQKTrMBdIV/wTuxN9xaAskT/AFCTRzODMG/0Bmu6N0DsYQCQeJPg==",
+      "version": "1.0.4",
+      "integrity": "sha512-OHME+qLto4ZuERCuIiZiEUAjtHnhRYVaAhGYXCZDNX1Z8k0JhAKr7BxEJ1eXPFd4zVybAjbGf6LjzBl4sSQ8Pw==",
       "resolution": "registry"
     }
   ],
@@ -2230,19 +2230,19 @@
   "footprintDelta": {
     "entries": [
       {
+        "id": "39934046",
+        "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+        "state": 2,
+        "disabled": false
+      },
+      {
         "id": "session-fee",
         "name": "dsh-session-fee",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "0aeefb7f",
-        "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-        "state": 2,
-        "disabled": false
-      },
-      {
-        "id": "ddb3bdcf",
+        "id": "bc78afdc",
         "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
         "state": 2,
         "disabled": false

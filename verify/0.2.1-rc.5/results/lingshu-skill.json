@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T04:22:23.686Z",
+  "generatedAt": "2026-12-12T19:55:58.463Z",
   "hostVersion": "0.2.1-rc.5",
-  "plugin": "lingshu-skill@6.32.13",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-zt9N8i",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-zt9N8i/home",
+  "plugin": "lingshu-skill@6.33.7",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-UGV0Oo",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-UGV0Oo/home",
   "profile": "health-smoke",
   "ok": false,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-12T04:22:24.289Z",
-      "durationMs": 1891,
+      "startedAt": "2026-12-12T19:55:58.782Z",
+      "durationMs": 1299,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ lingshu-skill 6.32.13\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  lingshu-skill@6.32.13\nDone in 953ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-zt9N8i/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ lingshu-skill 6.33.7\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  lingshu-skill@6.33.7\nDone in 652ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-UGV0Oo/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-12T04:22:26.182Z",
-      "durationMs": 61007,
+      "startedAt": "2026-12-12T19:56:00.096Z",
+      "durationMs": 61060,
       "ok": false,
       "exitCode": 0,
       "signal": null,
       "timedOut": true,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:43755/?token=Qtb7k4diael3KVWUuqAUNROq-2XrWgmbV_gMck8wYw8\n",
+      "stdout": "dsh web: http://127.0.0.1:39615/?token=nVclbfp7B3wmgvj1Pdhkx63UWv0764YZwHQ-2XGXtEk\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1198,13 +1198,13 @@
               "disabled": false
             },
             {
-              "id": "ef76ce76",
+              "id": "4efa628d",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             },
             {
-              "id": "84149cc0",
+              "id": "5e59c621",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2046,12 +2046,12 @@
               "state": 2
             },
             {
-              "id": "ef76ce76",
+              "id": "4efa628d",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             },
             {
-              "id": "84149cc0",
+              "id": "5e59c621",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2
             }
@@ -2074,8 +2074,8 @@
   "subjects": [
     {
       "name": "lingshu-skill",
-      "version": "6.32.13",
-      "integrity": "sha512-l8Ia51D1V3ViD4FU5wp88WRFkmtcCgDvsOgx7x/vAbKQxIu66RaaviDm2yKGOXv6bl7d/YFR9ZlqU6h9bkIHWQ==",
+      "version": "6.33.7",
+      "integrity": "sha512-1F3tICI03zwpPFErhEwCf+e3BIOEkkUwrRgdt2mEEL95Xjn2HS5uvNmI+6g1pOCAba9OEuNmOqRozgVxG68PHQ==",
       "resolution": "registry"
     }
   ],
@@ -2098,7 +2098,7 @@
   "failure": {
     "stage": "runtime",
     "kind": "shutdown-hang",
-    "detail": "dsh web: http://127.0.0.1:43755/?token=Qtb7k4diael3KVWUuqAUNROq-2XrWgmbV_gMck8wYw8"
+    "detail": "dsh web: http://127.0.0.1:39615/?token=nVclbfp7B3wmgvj1Pdhkx63UWv0764YZwHQ-2XGXtEk"
   },
   "level": "V2",
   "declared": true,
@@ -2111,13 +2111,13 @@
         "disabled": false
       },
       {
-        "id": "ef76ce76",
+        "id": "4efa628d",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "84149cc0",
+        "id": "5e59c621",
         "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
         "state": 2,
         "disabled": false

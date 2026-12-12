@@ -1,55 +1,55 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T04:20:07.347Z",
+  "generatedAt": "2026-12-12T19:55:14.567Z",
   "hostVersion": "0.3.0-alpha.1",
-  "plugin": "dsh-design-studio@2.8.5",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-fyeBtx",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-fyeBtx/home",
+  "plugin": "dsh-design-studio@2.8.7",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-x8YfKU",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-x8YfKU/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-12-12T04:20:07.876Z",
-      "durationMs": 214,
+      "startedAt": "2026-12-12T19:55:14.918Z",
+      "durationMs": 158,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed dsh-design-studio@2.8.5 for DSH 0.3.0-alpha.1\n",
+      "stdout": "dsh: allowed dsh-design-studio@2.8.7 for DSH 0.3.0-alpha.1\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-12-12T04:20:08.090Z",
-      "durationMs": 2419,
+      "startedAt": "2026-12-12T19:55:15.076Z",
+      "durationMs": 1840,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-design-studio 2.8.5\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-design-studio@2.8.5\nDone in 1.2s using pnpm v11.7.0\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-design-studio 2.8.7\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-design-studio@2.8.7\nDone in 827ms using pnpm v11.7.0\n",
       "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-12T04:20:10.511Z",
-      "durationMs": 3926,
+      "startedAt": "2026-12-12T19:55:16.918Z",
+      "durationMs": 2716,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:38601/?token=Bc3MuZQTbOS9iOjkgZnU6hnY7aEgiP3YANWsLrh5FQM\n",
+      "stdout": "dsh web: http://127.0.0.1:33209/?token=ZarAtgGunxcuzWZx8GhRxKprhcqntYX-voUBOPRG0co\n",
       "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0-alpha.4",
+        "hostCordis": "4.2.0",
         "footprint": {
           "entries": [
             {
@@ -693,6 +693,12 @@
               "name": "dsh-design-studio/auto",
               "state": 2,
               "disabled": false
+            },
+            {
+              "id": "dsh-design-studio-default-on",
+              "name": "dsh-design-studio/default-on",
+              "state": null,
+              "disabled": true
             },
             {
               "id": "dsh-design-studio-offline",
@@ -1481,7 +1487,7 @@
               "disabled": false
             },
             {
-              "id": "7bb67092",
+              "id": "825ccb8b",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2523,7 +2529,7 @@
               "state": 2
             },
             {
-              "id": "7bb67092",
+              "id": "825ccb8b",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2541,13 +2547,13 @@
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0-alpha.4"
+    "cordis": "4.2.0"
   },
   "subjects": [
     {
       "name": "dsh-design-studio",
-      "version": "2.8.5",
-      "integrity": "sha512-CfePl/ebBtrP9Noi/y/W2KnFSxwMgS2XKHBYTLguJ68M51MiFrYyalip5ddLieF4oFfoAG8AZqUEAc2uB5NcsQ==",
+      "version": "2.8.7",
+      "integrity": "sha512-1KCDPtVdq1ZWRDR54i5ziqRC2tKVb3Dt6y61KK4s5TPSUZZRPCficDKUmwNmIK9WKpR8ydGrJ3TVStQUV9Hu/g==",
       "resolution": "registry"
     }
   ],
@@ -2584,6 +2590,12 @@
         "disabled": false
       },
       {
+        "id": "dsh-design-studio-default-on",
+        "name": "dsh-design-studio/default-on",
+        "state": null,
+        "disabled": true
+      },
+      {
         "id": "dsh-design-studio-offline",
         "name": "dsh-design-studio/offline",
         "state": null,
@@ -2614,7 +2626,7 @@
         "disabled": false
       },
       {
-        "id": "7bb67092",
+        "id": "825ccb8b",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
