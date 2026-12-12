@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:25:46.903Z",
+  "generatedAt": "2026-12-12T04:22:16.992Z",
   "hostVersion": "0.2.1-rc.5",
-  "plugin": "dsh-vscode-mode@0.52.1",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Y9kh6Q",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Y9kh6Q/home",
+  "plugin": "dsh-vscode-mode@0.53.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-llrGMp",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-llrGMp/home",
   "profile": "health-smoke",
   "ok": false,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-12-05T19:25:47.290Z",
-      "durationMs": 140,
+      "startedAt": "2026-12-12T04:22:17.477Z",
+      "durationMs": 189,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed dsh-vscode-mode@0.52.1 for DSH 0.2.1-rc.5\n",
+      "stdout": "dsh: allowed dsh-vscode-mode@0.53.0 for DSH 0.2.1-rc.5\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-12-05T19:25:47.430Z",
-      "durationMs": 5871,
+      "startedAt": "2026-12-12T04:22:17.666Z",
+      "durationMs": 5816,
       "ok": false,
       "exitCode": 1,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\nProgress: resolved 44, reused 0, downloaded 0, added 0\nProgress: resolved 184, reused 0, downloaded 0, added 0\n[WARN] 6 deprecated subdependencies found: fstream@1.0.12, glob@7.2.3, inflight@1.0.6, lodash.isequal@4.5.0, rimraf@2.7.1, uuid@8.3.2\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-vscode-mode 0.52.1\n\nPackages: +311\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 314, reused 35, downloaded 51, added 2\nProgress: resolved 314, reused 35, downloaded 267, added 187\nProgress: resolved 314, reused 35, downloaded 268, added 311, done\n[ERR_PNPM_IGNORED_BUILDS] Ignored build scripts: protobufjs@7.6.6\n\nRun \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.\n",
-      "stderr": "dsh: plugin command failed; diagnostics: /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Y9kh6Q/home/profiles/health-smoke/.plugin-manager/logs/operation-KOqQjz/pnpm.log\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\nProgress: resolved 158, reused 0, downloaded 0, added 0\n[WARN] 6 deprecated subdependencies found: fstream@1.0.12, glob@7.2.3, inflight@1.0.6, lodash.isequal@4.5.0, rimraf@2.7.1, uuid@8.3.2\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-vscode-mode 0.53.0\n\nPackages: +308\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 311, reused 1, downloaded 0, added 0\nProgress: resolved 311, reused 33, downloaded 78, added 5\nProgress: resolved 311, reused 33, downloaded 267, added 308, done\n[ERR_PNPM_IGNORED_BUILDS] Ignored build scripts: protobufjs@7.6.6\n\nRun \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.\n",
+      "stderr": "dsh: plugin command failed; diagnostics: /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-llrGMp/home/profiles/health-smoke/.plugin-manager/logs/operation-ArI1vW/pnpm.log\n",
       "truncated": false
     }
   ],
@@ -49,8 +49,8 @@
   "subjects": [
     {
       "name": "dsh-vscode-mode",
-      "version": "0.52.1",
-      "integrity": "sha512-BQNeObW22DVJNFNbdIbuDZROp2DWqhmUotsKMsRJr2yF/nnmYXWZoDHor7vLOgCRclTfaSVGS0vUua1wrMWrvQ==",
+      "version": "0.53.0",
+      "integrity": "sha512-Jh5MUiP+r6SjJjqUQFayOIqQcAlnqfdVNRnKS34MFGDDV4wYyLeYm329vjA5852aXAEBagjxATNWMlGRfqdbEQ==",
       "resolution": "registry"
     }
   ],

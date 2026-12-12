@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T14:29:01.523Z",
+  "generatedAt": "2026-12-12T04:22:05.302Z",
   "hostVersion": "0.2.1-rc.5",
-  "plugin": "@michengai/dsh-im-connect@1.0.58",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-7X4v3Q",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-7X4v3Q/home",
+  "plugin": "@michengai/dsh-im-connect@1.0.60",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-nkP9ai",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-nkP9ai/home",
   "profile": "health-smoke",
   "ok": false,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-11-30T14:29:01.937Z",
-      "durationMs": 122,
+      "startedAt": "2026-12-12T04:22:05.671Z",
+      "durationMs": 116,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed @michengai/dsh-im-connect@1.0.58 for DSH 0.2.1-rc.5\n",
+      "stdout": "dsh: allowed @michengai/dsh-im-connect@1.0.60 for DSH 0.2.1-rc.5\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-11-30T14:29:02.059Z",
-      "durationMs": 2695,
+      "startedAt": "2026-12-12T04:22:05.788Z",
+      "durationMs": 2124,
       "ok": false,
       "exitCode": 1,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @michengai/dsh-im-connect 1.0.58\n\nPackages: +88\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 88, reused 0, downloaded 88, added 87\nProgress: resolved 88, reused 0, downloaded 88, added 88, done\n[ERR_PNPM_IGNORED_BUILDS] Ignored build scripts: protobufjs@7.6.6\n\nRun \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.\n",
-      "stderr": "dsh: plugin command failed; diagnostics: /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-7X4v3Q/home/profiles/health-smoke/.plugin-manager/logs/operation-qJpZed/pnpm.log\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @michengai/dsh-im-connect 1.0.60\n\nPackages: +87\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 87, reused 16, downloaded 71, added 87, done\n[ERR_PNPM_IGNORED_BUILDS] Ignored build scripts: protobufjs@7.6.6\n\nRun \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.\n",
+      "stderr": "dsh: plugin command failed; diagnostics: /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-nkP9ai/home/profiles/health-smoke/.plugin-manager/logs/operation-rK6c4p/pnpm.log\n",
       "truncated": false
     }
   ],
@@ -49,8 +49,8 @@
   "subjects": [
     {
       "name": "@michengai/dsh-im-connect",
-      "version": "1.0.58",
-      "integrity": "sha512-dxrdsusinMk47DBVNAPRo1PsWKOY80lJJdBJ3xB0ZmSo1r4u5XEpVjibUUeMuYt6L5aCdfB6mQIWyBfotYs09A==",
+      "version": "1.0.60",
+      "integrity": "sha512-dkiaNeMCafwWK95jTzswANKa2rABVeGvUkLbKwX3/0qLveh7SYjLiOkesXn7EYL96gljRLxI1G2lVwhFYRn4AA==",
       "resolution": "registry"
     }
   ],

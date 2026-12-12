@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:20:19.747Z",
+  "generatedAt": "2026-12-12T04:18:14.289Z",
   "hostVersion": "0.2.2-rc.5",
-  "plugin": "dsh-vscode-mode@0.52.1",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-lclp3p",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-lclp3p/home",
+  "plugin": "dsh-vscode-mode@0.53.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-pTUit2",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-pTUit2/home",
   "profile": "health-smoke",
   "ok": false,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-12-05T19:20:20.012Z",
-      "durationMs": 118,
+      "startedAt": "2026-12-12T04:18:14.773Z",
+      "durationMs": 161,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed dsh-vscode-mode@0.52.1 for DSH 0.2.2-rc.5\n",
+      "stdout": "dsh: allowed dsh-vscode-mode@0.53.0 for DSH 0.2.2-rc.5\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-12-05T19:20:20.131Z",
-      "durationMs": 4666,
+      "startedAt": "2026-12-12T04:18:14.934Z",
+      "durationMs": 6098,
       "ok": false,
       "exitCode": 1,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\nProgress: resolved 97, reused 0, downloaded 0, added 0\nProgress: resolved 296, reused 0, downloaded 0, added 0\n[WARN] 6 deprecated subdependencies found: fstream@1.0.12, glob@7.2.3, inflight@1.0.6, lodash.isequal@4.5.0, rimraf@2.7.1, uuid@8.3.2\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-vscode-mode 0.52.1\n\nPackages: +311\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 314, reused 35, downloaded 212, added 18\nProgress: resolved 314, reused 35, downloaded 268, added 311, done\n[ERR_PNPM_IGNORED_BUILDS] Ignored build scripts: protobufjs@7.6.6\n\nRun \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.\n",
-      "stderr": "Command failed with exit code 1: pnpm add 'dsh-vscode-mode@0.52.1'dsh: plugin command failed; diagnostics: /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-lclp3p/home/profiles/health-smoke/.plugin-manager/logs/operation-hHlDSg/pnpm.log\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\nProgress: resolved 52, reused 0, downloaded 0, added 0\nProgress: resolved 236, reused 0, downloaded 0, added 0\n[WARN] 6 deprecated subdependencies found: fstream@1.0.12, glob@7.2.3, inflight@1.0.6, lodash.isequal@4.5.0, rimraf@2.7.1, uuid@8.3.2\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-vscode-mode 0.53.0\n\nPackages: +308\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 311, reused 33, downloaded 50, added 4\nProgress: resolved 311, reused 33, downloaded 267, added 77\nProgress: resolved 311, reused 33, downloaded 267, added 308, done\n[ERR_PNPM_IGNORED_BUILDS] Ignored build scripts: protobufjs@7.6.6\n\nRun \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.\n",
+      "stderr": "Command failed with exit code 1: pnpm add 'dsh-vscode-mode@0.53.0'dsh: plugin command failed; diagnostics: /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-pTUit2/home/profiles/health-smoke/.plugin-manager/logs/operation-eNTFoi/pnpm.log\n",
       "truncated": false
     }
   ],
@@ -49,8 +49,8 @@
   "subjects": [
     {
       "name": "dsh-vscode-mode",
-      "version": "0.52.1",
-      "integrity": "sha512-BQNeObW22DVJNFNbdIbuDZROp2DWqhmUotsKMsRJr2yF/nnmYXWZoDHor7vLOgCRclTfaSVGS0vUua1wrMWrvQ==",
+      "version": "0.53.0",
+      "integrity": "sha512-Jh5MUiP+r6SjJjqUQFayOIqQcAlnqfdVNRnKS34MFGDDV4wYyLeYm329vjA5852aXAEBagjxATNWMlGRfqdbEQ==",
       "resolution": "registry"
     }
   ],

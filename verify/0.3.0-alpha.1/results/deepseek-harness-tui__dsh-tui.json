@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-12T04:19:11.070Z",
+  "hostVersion": "0.3.0-alpha.1",
+  "plugin": "@deepseek-harness-tui/dsh-tui@0.20.2",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-hDskeO",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-hDskeO/home",
+  "profile": "health-smoke",
+  "ok": false,
+  "stages": [
+    {
+      "name": "allow-version",
+      "startedAt": "2026-12-12T04:19:11.533Z",
+      "durationMs": 175,
+      "ok": true,
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "orphaned": false,
+      "stdout": "dsh: allowed @deepseek-harness-tui/dsh-tui@0.20.2 for DSH 0.3.0-alpha.1\n",
+      "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
+      "truncated": false
+    },
+    {
+      "name": "install",
+      "startedAt": "2026-12-12T04:19:11.708Z",
+      "durationMs": 4219,
+      "ok": true,
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "orphaned": false,
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\nProgress: resolved 104, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @deepseek-harness-tui/dsh-tui 0.20.2\n\nPackages: +80\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 104, reused 0, downloaded 77, added 78\nProgress: resolved 104, reused 0, downloaded 78, added 80, done\nDone in 3.1s using pnpm v11.7.0\n",
+      "stderr": "",
+      "truncated": false
+    },
+    {
+      "name": "runtime",
+      "startedAt": "2026-12-12T04:19:15.989Z",
+      "durationMs": 3861,
+      "ok": false,
+      "exitCode": 1,
+      "signal": null,
+      "timedOut": false,
+      "orphaned": false,
+      "stdout": "",
+      "stderr": "",
+      "truncated": false,
+      "details": {
+        "ok": false,
+        "stage": "boot",
+        "hostCordis": "4.2.0-alpha.4",
+        "error": "Error: dsh: startup failed: 2 required plugins did not activate\n\nFailed plugins (6):\n  agent-loop (required)\n    Package: @deepseek-ai/dsh-agent-loop\n    ValidationError: invalid config:\n      - $.agents expected nullable but got  (at agents)\n        at resolveConfig (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:279:27)\n        at file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:864:27\n        at Object.apply (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:1356:20)\n        at dispatch (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:986:19)\n        at next (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:984:12)\n        at Loader.ctx.on.prepend (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis-plugin-loader/lib/index.js:1017:12)\n        at Object.apply (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:1356:20)\n        at dispatch (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:986:19)\n        at Proxy.waterfall (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:988:10)\n        at Fiber.resolveConfig (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:690:24)\n  dsh-tui\n    Package: @deepseek-harness-tui/dsh-tui\n    file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-hDskeO/home/profiles/health-smoke/node_modules/@deepseek-harness-tui/dsh-tui/lib/types/dsh-adapter/migrate/sessionize.js:52\n    import { SESSION_FORMAT_VERSION, Session, } from '@deepseek-ai/dsh-session';\n                                     ^^^^^^^\n    SyntaxError: The requested module '@deepseek-ai/dsh-session' does not provide an export named 'Session'\n        at ModuleJob._instantiate (node:internal/modules/esm/module_job:226:21)\n        at async ModuleJob.run (node:internal/modules/esm/module_job:335:5)\n        at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:681:26)\n        at async Object.apply [as callback] (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-hDskeO/home/profiles/health-smoke/node_modules/@deepseek-harness-tui/dsh-tui/lib/types/dsh-adapter/index.js:190:53)\n        at async Fiber._reload (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:701:41)\n  subagent-model-selection-settings\n    Package: @deepseek-ai/dsh-tool-subagent/model-selection-settings\n    Error: service \"subagentModelSelection\" has been registered at <SubagentModelSelectionConfig>\n        at Fiber.<anonymous> (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:1248:31)\n        at file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:460:34\n        at Proxy.provide (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:1233:25)\n        at new Service (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:1414:20)\n        at new SubagentModelSelectionConfig (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-tool-subagent/lib/model-selection-settings.js:52:3)\n        at Fiber.execute (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:385:24)\n        at file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-hDskeO/home/profiles/health-smoke/node_modules/@deepseek-harness-tui/dsh-tui/lib/types/dsh-adapter/host-access.js:254:28\n        at AsyncLocalStorage.run (node:internal/async_local_storage/async_hooks:91:14)\n        at runActivation (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-hDskeO/home/profiles/health-smoke/node_modules/@deepseek-harness-tui/dsh-tui/lib/types/dsh-adapter/host-access.js:252:30)\n        at Fiber.value (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-hDskeO/home/profiles/health-smoke/node_modules/@deepseek-harness-tui/dsh-tui/lib/types/dsh-adapter/host-access.js:303:32)\n  workspace\n    Package: @deepseek-ai/dsh-workspace\n    Error: service \"workspaceRegistry\" has been registered at <WorkspaceRegistry>\n        at Fiber.<anonymous> (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:1248:31)\n        at file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:460:34\n        at Proxy.provide (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:1233:25)\n        at new Service (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:1414:20)\n        at new WorkspaceRegistry (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-workspace/lib/index.js:446:3)\n        at Fiber.execute (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:385:24)\n        at file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-hDskeO/home/profiles/health-smoke/node_modules/@deepseek-harness-tui/dsh-tui/lib/types/dsh-adapter/host-access.js:254:28\n        at AsyncLocalStorage.run (node:internal/async_local_storage/async_hooks:91:14)\n        at runActivation (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-hDskeO/home/profiles/health-smoke/node_modules/@deepseek-harness-tui/dsh-tui/lib/types/dsh-adapter/host-access.js:252:30)\n        at Fiber.value (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-hDskeO/home/profiles/health-smoke/node_modules/@deepseek-harness-tui/dsh-tui/lib/types/dsh-adapter/host-access.js:97:28)\n  cordis-host-runner\n    Package: @deepseek-ai/dsh-cordis-host-runner\n    Error: service \"dynamicCordisRunner\" has been registered at <DynamicCordisRunnerService>\n        at Fiber.<anonymous> (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:1248:31)\n        at file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:460:34\n        at Proxy.provide (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:1233:25)\n        at new Service (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:1414:20)\n        at new TypertRemoteService (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-typert-protocol/lib/index.js:352:3)\n        at new DynamicCordisRunnerService (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-cordis-host-runner/lib/index.js:21568:4)\n        at Fiber.execute (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:385:24)\n        at file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-hDskeO/home/profiles/health-smoke/node_modules/@deepseek-harness-tui/dsh-tui/lib/types/dsh-adapter/host-access.js:254:28\n        at AsyncLocalStorage.run (node:internal/async_local_storage/async_hooks:91:14)\n        at runActivation (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-hDskeO/home/profiles/health-smoke/node_modules/@deepseek-harness-tui/dsh-tui/lib/types/dsh-adapter/host-access.js:252:30)\n  webserver (required)\n    Package: @deepseek-ai/dsh-host-webserver\n    Error: service \"webServer\" has been registered at <WebServer>\n        at Fiber.<anonymous> (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:1248:31)\n        at file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:460:34\n        at Proxy.provide (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:1233:25)\n        at new Service (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:1414:20)\n        at new WebServer (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-host-webserver/lib/index.js:338:3)\n        at Fiber.execute (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:385:24)\n        at file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-hDskeO/home/profiles/health-smoke/node_modules/@deepseek-harness-tui/dsh-tui/lib/types/dsh-adapter/host-access.js:254:28\n        at AsyncLocalStorage.run (node:internal/async_local_storage/async_hooks:91:14)\n        at runActivation (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-hDskeO/home/profiles/health-smoke/node_modules/@deepseek-harness-tui/dsh-tui/lib/types/dsh-adapter/host-access.js:252:30)\n        at Fiber.value (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-hDskeO/home/profiles/health-smoke/node_modules/@deepseek-harness-tui/dsh-tui/lib/types/dsh-adapter/host-access.js:303:32)\n    at auditStartupEntries (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-app-boot/lib/index.js:12394:31)\n    at runNextTicks (node:internal/process/task_queues:64:5)\n    at process.processImmediate (node:internal/timers:452:9)\n    at process.callbackTrampoline (node:internal/async_hooks:130:17)\n    at async boot (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-app-boot/lib/index.js:12461:3)\n    at async runProfile (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh/lib/profile-boot-CNviJeja.js:315:15)\n    at async main (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/src/runtime/worker.js:245:27)"
+      }
+    }
+  ],
+  "tool": {
+    "name": "dsh-plugin-health",
+    "version": "3.3.0"
+  },
+  "runtimeEnv": {
+    "node": "v22.23.5",
+    "platform": "linux",
+    "arch": "x64",
+    "pnpm": "11.7.0",
+    "cordis": "4.2.0-alpha.4"
+  },
+  "subjects": [
+    {
+      "name": "@deepseek-harness-tui/dsh-tui",
+      "version": "0.20.2",
+      "integrity": "sha512-IREY2vEdz5cdRriiSHjCysOf55u/eRcnrXEarQIn32t+P4fxDZRfixhIbxydij1tUDIZ03A/2Su59xFW3j6IDA==",
+      "resolution": "registry"
+    }
+  ],
+  "env": {
+    "mode": "clean",
+    "passed": [
+      "XDG_CONFIG_HOME",
+      "PNPM_HOME",
+      "HOME",
+      "LANG",
+      "PATH",
+      "CI",
+      "DSH_HOME",
+      "DSH_TELEMETRY_DISABLED"
+    ]
+  },
+  "hostBundles": [
+    "@deepseek-ai/dsh-web-app"
+  ],
+  "failure": {
+    "stage": "runtime",
+    "kind": "boot-import-error",
+    "detail": "SyntaxError: The requested module '@deepseek-ai/dsh-session' does not provide an export named 'Session'"
+  },
+  "level": null,
+  "declared": false,
+  "footprintDelta": null,
+  "bypassed": true,
+  "bypass": {
+    "level": "V2",
+    "failure": {
+      "stage": "runtime",
+      "kind": "boot-import-error",
+      "detail": "SyntaxError: The requested module '@deepseek-ai/dsh-session' does not provide an export named 'Session'"
+    }
+  }
+}

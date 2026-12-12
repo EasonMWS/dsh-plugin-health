@@ -1,50 +1,50 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T13:09:45.617Z",
+  "generatedAt": "2026-12-12T04:21:08.523Z",
   "hostVersion": "0.2.1-rc.5",
-  "plugin": "dsh-prompt-setting@0.3.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-RsJzny",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-RsJzny/home",
+  "plugin": "dsh-prompt-setting@0.3.1",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-ZeASZ8",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-ZeASZ8/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-11-28T13:09:46.070Z",
-      "durationMs": 178,
+      "startedAt": "2026-12-12T04:21:08.895Z",
+      "durationMs": 121,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed dsh-prompt-setting@0.3.0 for DSH 0.2.1-rc.5\n",
+      "stdout": "dsh: allowed dsh-prompt-setting@0.3.1 for DSH 0.2.1-rc.5\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-11-28T13:09:46.248Z",
-      "durationMs": 1810,
+      "startedAt": "2026-12-12T04:21:09.016Z",
+      "durationMs": 1336,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-prompt-setting 0.3.0\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 921ms using pnpm v11.7.0\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-prompt-setting 0.3.1\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-prompt-setting@0.3.1\nDone in 716ms using pnpm v11.7.0\n",
       "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-11-28T13:09:48.061Z",
-      "durationMs": 4366,
+      "startedAt": "2026-12-12T04:21:10.354Z",
+      "durationMs": 2225,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:33691/?token=1HjWJ7zwBGBeKST3KRbr_MzjUHPXUwcWsEi8peNdgtc\n",
-      "stderr": "[dsh-prompt-setting] 本插件 0.3.0 检测到 DSH 0.2.1-rc.5，超出已测试范围 >=0.2.3-0 <0.3.0-0：本插件可能加载失败或行为异常，DSH 启动与其余功能不受影响。排查与救援见 README「出问题时」（或 npm run check-compat）。\n",
+      "stdout": "dsh web: http://127.0.0.1:42011/?token=CcjYqHx1QivsCCU0uhUYfoJt0RXrtOt8_WyniJrf-sM\n",
+      "stderr": "[dsh-prompt-setting] 本插件 0.3.1 检测到 DSH 0.2.1-rc.5，超出已测试范围 >=0.2.3-0 <0.4.0-0：本插件可能加载失败或行为异常，DSH 启动与其余功能不受影响。排查与救援见 README「出问题时」（或 npm run check-compat）。\n",
       "truncated": false,
       "details": {
         "ok": true,
@@ -1211,13 +1211,13 @@
               "disabled": false
             },
             {
-              "id": "01c13d70",
+              "id": "27c684f2",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             },
             {
-              "id": "775f1dd9",
+              "id": "b13f64cf",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2059,12 +2059,12 @@
               "state": 2
             },
             {
-              "id": "01c13d70",
+              "id": "27c684f2",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             },
             {
-              "id": "775f1dd9",
+              "id": "b13f64cf",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2
             }
@@ -2087,8 +2087,8 @@
   "subjects": [
     {
       "name": "dsh-prompt-setting",
-      "version": "0.3.0",
-      "integrity": "sha512-WmhDCdc2AK78NTW+Bjk666iuNNV82/b7wGLOWJyfUvS6yDkyJvh2C9pK0Ii8KYxK/vUUUp58PDBemkBDa9c1iA==",
+      "version": "0.3.1",
+      "integrity": "sha512-kLyL3RS4L4bsRfo9yxjHnkaODiLjLtlnK+ie6ZvTHqAL9CtiD+IRHal7LG1tfXPNgcnGjar9KDDznKeBUiIp+w==",
       "resolution": "registry"
     }
   ],
@@ -2119,13 +2119,13 @@
         "disabled": false
       },
       {
-        "id": "01c13d70",
+        "id": "27c684f2",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "775f1dd9",
+        "id": "b13f64cf",
         "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
         "state": 2,
         "disabled": false

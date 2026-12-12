@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T14:11:49.764Z",
+  "generatedAt": "2026-12-12T04:16:52.483Z",
   "hostVersion": "0.2.2-rc.5",
-  "plugin": "dsh-aiyayi@1.29.1",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-2x4CDd",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-2x4CDd/home",
+  "plugin": "dsh-aiyayi@1.30.11",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-IbEg7b",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-IbEg7b/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-07T14:11:50.255Z",
-      "durationMs": 1784,
+      "startedAt": "2026-12-12T04:16:52.835Z",
+      "durationMs": 1674,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-aiyayi 1.29.1\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 827ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-2x4CDd/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-aiyayi 1.30.11\n\nPackages: +11\n+++++++++++\nProgress: resolved 11, reused 3, downloaded 8, added 11, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-aiyayi@1.30.11\nDone in 1s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-IbEg7b/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-07T14:11:52.042Z",
-      "durationMs": 5296,
+      "startedAt": "2026-12-12T04:16:54.519Z",
+      "durationMs": 3568,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:40569/?token=7PiBZlwxpepOT1LlV5lOfB0opmOlTED1rQgvuvVaLvk\n",
+      "stdout": "[aiyayi-dashboard] 未找到面板 server.cjs，跳过自启\n[aiyayi-dashboard] 未找到面板 server.cjs，跳过自启\ndsh web: http://127.0.0.1:39399/?token=v4TrzT8FyM54HBPPqRIe6flfni6dBkBAdC4b-30mPyk\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -39,6 +39,12 @@
         "hostCordis": "4.1.0",
         "footprint": {
           "entries": [
+            {
+              "id": "33652954",
+              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+              "state": 2,
+              "disabled": false
+            },
             {
               "id": "include",
               "name": "cordis:include",
@@ -1288,13 +1294,7 @@
               "disabled": false
             },
             {
-              "id": "d023163b",
-              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-              "state": 2,
-              "disabled": false
-            },
-            {
-              "id": "3940b748",
+              "id": "f9cc31d0",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1322,6 +1322,11 @@
         "assertions": {
           "bootOnly": true,
           "activeEntries": [
+            {
+              "id": "33652954",
+              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+              "state": 2
+            },
             {
               "id": "include",
               "name": "cordis:include",
@@ -2213,12 +2218,7 @@
               "state": 2
             },
             {
-              "id": "d023163b",
-              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-              "state": 2
-            },
-            {
-              "id": "3940b748",
+              "id": "f9cc31d0",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2
             }
@@ -2241,8 +2241,8 @@
   "subjects": [
     {
       "name": "dsh-aiyayi",
-      "version": "1.29.1",
-      "integrity": "sha512-ja9MLi5UPn8NEfLX8+qigUtqXn/8dRoUPRebNroYS3NA9pdoMrgyuaqX4d632+NPObVrs9t0BfQmyKarAQpTmA==",
+      "version": "1.30.11",
+      "integrity": "sha512-KtqqRYzFzHtU57uS5hNWJwPhdj+rD3ItpW+uGSZdnWxEGEXHSoAQH81hpftuI1ITzCQtJLqTaNH8MrDEeWB0yw==",
       "resolution": "registry"
     }
   ],
@@ -2266,6 +2266,12 @@
   "declared": true,
   "footprintDelta": {
     "entries": [
+      {
+        "id": "33652954",
+        "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+        "state": 2,
+        "disabled": false
+      },
       {
         "id": "preset-aiyayi",
         "name": "@deepseek-ai/dsh-agent-preset",
@@ -2297,13 +2303,7 @@
         "disabled": false
       },
       {
-        "id": "d023163b",
-        "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-        "state": 2,
-        "disabled": false
-      },
-      {
-        "id": "3940b748",
+        "id": "f9cc31d0",
         "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
         "state": 2,
         "disabled": false

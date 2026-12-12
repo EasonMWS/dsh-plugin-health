@@ -1,50 +1,50 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:20:26.884Z",
+  "generatedAt": "2026-12-12T04:17:00.032Z",
   "hostVersion": "0.2.2-rc.5",
-  "plugin": "dsh-gpt-adapter@0.2.26",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-6ijzIk",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-6ijzIk/home",
+  "plugin": "dsh-gpt-adapter@0.2.27",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Z3oPqu",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Z3oPqu/home",
   "profile": "health-smoke",
   "ok": false,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-12-05T19:20:27.378Z",
-      "durationMs": 248,
+      "startedAt": "2026-12-12T04:17:00.403Z",
+      "durationMs": 128,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed dsh-gpt-adapter@0.2.26 for DSH 0.2.2-rc.5\n",
+      "stdout": "dsh: allowed dsh-gpt-adapter@0.2.27 for DSH 0.2.2-rc.5\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-12-05T19:20:27.626Z",
-      "durationMs": 1904,
+      "startedAt": "2026-12-12T04:17:00.531Z",
+      "durationMs": 1448,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-gpt-adapter 0.2.26\n\nPackages: +2\n++\nProgress: resolved 2, reused 0, downloaded 2, added 2, done\nDone in 982ms using pnpm v11.7.0\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-gpt-adapter 0.2.27\n\nPackages: +2\n++\nProgress: resolved 2, reused 0, downloaded 2, added 2, done\nDone in 737ms using pnpm v11.7.0\n",
       "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-05T19:20:29.533Z",
-      "durationMs": 5172,
+      "startedAt": "2026-12-12T04:17:01.982Z",
+      "durationMs": 4240,
       "ok": false,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:34587/?token=KQkXYEK48J9o3dU0LmJQ1lXfMah6wv3zHnYsdBqJgKI\n",
-      "stderr": "dsh: warning: 1 entry did not activate\ngpt-adapter (dsh-gpt-adapter): Error: Unsupported DSH Pi AI adapter 0.2.2-rc.5; expected 0.2.3-alpha.3, 0.2.3-alpha.2\n    at Object.apply2 [as callback] (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-6ijzIk/home/profiles/health-smoke/node_modules/dsh-gpt-adapter/lib/index.js:5885:11)\n    at Fiber.execute (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:365:28)\n    at file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:436:34\n    at file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-6ijzIk/home/profiles/health-smoke/#gpt-adapter\n    at file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-6ijzIk/home/profiles/health-smoke/#include\n",
+      "stdout": "dsh web: http://127.0.0.1:44041/?token=BR3Oh9tOebbKXiUSNgrVpzRu5zttlOHbD5zRIe-8YPM\n",
+      "stderr": "dsh: warning: 1 entry did not activate\ngpt-adapter (dsh-gpt-adapter): Error: Unsupported DSH Pi AI adapter 0.2.2-rc.5; expected 0.2.3-alpha.4, 0.2.3-alpha.3, 0.2.3-alpha.2\n    at Object.apply2 [as callback] (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Z3oPqu/home/profiles/health-smoke/node_modules/dsh-gpt-adapter/lib/index.js:5895:11)\n    at Fiber.execute (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:365:28)\n    at file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:436:34\n    at file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Z3oPqu/home/profiles/health-smoke/#gpt-adapter\n    at file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Z3oPqu/home/profiles/health-smoke/#include\n",
       "truncated": false,
       "details": {
         "ok": false,
@@ -1277,13 +1277,13 @@
               "disabled": false
             },
             {
-              "id": "762ac458",
+              "id": "6dd7a783",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             },
             {
-              "id": "047a1b81",
+              "id": "bbb2c936",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1315,8 +1315,8 @@
   "subjects": [
     {
       "name": "dsh-gpt-adapter",
-      "version": "0.2.26",
-      "integrity": "sha512-/Nv2mepOXPGCJxB0xvyBmqY3L/rsF4A+FVqMIEX81v72hZw46cw2zKiB7Sv1oPEZAHQ8EPmgZP9URZ18mhu1EA==",
+      "version": "0.2.27",
+      "integrity": "sha512-HwIXf6IAXnBN89lOdiUBQQ00OMD/GjArg/b7e5ESgFgemrmcwJMml4Dt0S/Itsq2PlFaNyIdwuV8hI1GLQrwqA==",
       "resolution": "registry"
     }
   ],
@@ -1352,13 +1352,13 @@
         "disabled": false
       },
       {
-        "id": "762ac458",
+        "id": "6dd7a783",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "047a1b81",
+        "id": "bbb2c936",
         "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
         "state": 2,
         "disabled": false

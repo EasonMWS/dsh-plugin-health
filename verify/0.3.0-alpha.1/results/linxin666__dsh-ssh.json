@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-12T04:18:56.179Z",
+  "hostVersion": "0.3.0-alpha.1",
+  "plugin": "@linxin666/dsh-ssh@0.4.25",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-54qpez",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-54qpez/home",
+  "profile": "health-smoke",
+  "ok": false,
+  "stages": [
+    {
+      "name": "install",
+      "startedAt": "2026-12-12T04:18:56.539Z",
+      "durationMs": 1745,
+      "ok": false,
+      "exitCode": 1,
+      "signal": null,
+      "timedOut": false,
+      "orphaned": false,
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @linxin666/dsh-ssh 0.4.25\n\nPackages: +17\n+++++++++++++++++\nProgress: resolved 28, reused 0, downloaded 17, added 17, done\nAdded 3 entries to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  @deepseek-ai/cosmokit@1.10.0-alpha.4\n  @deepseek-ai/schemastery@3.20.0-alpha.4\n  @linxin666/dsh-ssh@0.4.25\n[ERR_PNPM_IGNORED_BUILDS] Ignored build scripts: cpu-features@0.0.10, ssh2@1.17.0\n\nRun \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-54qpez/home/profiles/health-smoke\nCommand failed with exit code 1: pnpm add '@linxin666/dsh-ssh@0.4.25'dsh: plugin command failed; diagnostics: /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-54qpez/home/profiles/health-smoke/.plugin-manager/logs/operation-RbWUdT/pnpm.log\n",
+      "truncated": false
+    }
+  ],
+  "tool": {
+    "name": "dsh-plugin-health",
+    "version": "3.3.0"
+  },
+  "runtimeEnv": {
+    "node": "v22.23.5",
+    "platform": "linux",
+    "arch": "x64",
+    "pnpm": "11.7.0",
+    "cordis": null
+  },
+  "subjects": [
+    {
+      "name": "@linxin666/dsh-ssh",
+      "version": "0.4.25",
+      "integrity": "sha512-GDXX7w2dPDxBKDZQAvFWXrt1dkHGFTf7d2kRTCfchRktx0qufpwANA3YK46HPdOI/Mj5Ch9uU30MR88IE3DEHg==",
+      "resolution": "registry"
+    }
+  ],
+  "env": {
+    "mode": "clean",
+    "passed": [
+      "XDG_CONFIG_HOME",
+      "PNPM_HOME",
+      "HOME",
+      "LANG",
+      "PATH",
+      "CI",
+      "DSH_HOME",
+      "DSH_TELEMETRY_DISABLED"
+    ]
+  },
+  "failure": {
+    "stage": "install",
+    "kind": "build-scripts-blocked",
+    "detail": "[ERR_PNPM_IGNORED_BUILDS] Ignored build scripts: cpu-features@0.0.10, ssh2@1.17.0"
+  },
+  "level": "V1",
+  "declared": true,
+  "footprintDelta": null
+}

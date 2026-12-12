@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T14:11:44.527Z",
+  "generatedAt": "2026-12-12T04:17:10.059Z",
   "hostVersion": "0.2.2-rc.5",
-  "plugin": "dsh-context-compression-improved@0.22.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-iVJ0Aj",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-iVJ0Aj/home",
+  "plugin": "dsh-context-compression-improved@0.24.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-fn4ZLU",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-fn4ZLU/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-07T14:11:44.862Z",
-      "durationMs": 1840,
+      "startedAt": "2026-12-12T04:17:10.417Z",
+      "durationMs": 1589,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-context-compression-improved 0.22.0\n\nPackages: +7\n+++++++\nProgress: resolved 7, reused 1, downloaded 6, added 7, done\nDone in 985ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-iVJ0Aj/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-context-compression-improved 0.24.0\n\nPackages: +8\n++++++++\nProgress: resolved 8, reused 1, downloaded 7, added 8, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-context-compression-improved@0.24.0\nDone in 907ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-fn4ZLU/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-07T14:11:46.704Z",
-      "durationMs": 3540,
+      "startedAt": "2026-12-12T04:17:12.010Z",
+      "durationMs": 3541,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "context-compression estimator catalog route registered (direct): /endpoint/dsh-context-compression-improved/estimator-catalog, /api/dsh-context-compression-improved/estimator-catalog\ncontext-compression savings route registered (direct): /endpoint/dsh-context-compression-improved/savings, /api/dsh-context-compression-improved/savings\ncontext-compression monitor route registered (direct): /endpoint/dsh-context-compression-improved/monitor, /api/dsh-context-compression-improved/monitor\ncontext-compression savings sessions route registered (direct): /endpoint/dsh-context-compression-improved/savings/sessions, /api/dsh-context-compression-improved/savings/sessions\ncontext-compression cuts route registered (direct): /endpoint/dsh-context-compression-improved/cuts, /api/dsh-context-compression-improved/cuts\ncontext-compression turn-tail route registered (direct): /endpoint/dsh-context-compression-improved/turn-tail, /api/dsh-context-compression-improved/turn-tail\ncontext-compression savings route already registered by another mount (inject)\ncontext-compression monitor route already registered by another mount (inject)\ncontext-compression savings sessions route already registered by another mount (inject)\ncontext-compression cuts route already registered by another mount (inject)\ncontext-compression turn-tail route already registered by another mount (inject)\ndsh web: http://127.0.0.1:39331/?token=PtW66PsBP7gERqcjb7XQnM4K_X2vRJDlveC0zYPpNlo\n",
-      "stderr": "(node:3123) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n",
+      "stdout": "context-compression estimator catalog route registered (direct): /endpoint/dsh-context-compression-improved/estimator-catalog, /api/dsh-context-compression-improved/estimator-catalog\ncontext-compression savings route registered (direct): /endpoint/dsh-context-compression-improved/savings, /api/dsh-context-compression-improved/savings\ncontext-compression monitor route registered (direct): /endpoint/dsh-context-compression-improved/monitor, /api/dsh-context-compression-improved/monitor\ncontext-compression savings sessions route registered (direct): /endpoint/dsh-context-compression-improved/savings/sessions, /api/dsh-context-compression-improved/savings/sessions\ncontext-compression cuts route registered (direct): /endpoint/dsh-context-compression-improved/cuts, /api/dsh-context-compression-improved/cuts\ncontext-compression turn-tail route registered (direct): /endpoint/dsh-context-compression-improved/turn-tail, /api/dsh-context-compression-improved/turn-tail\ncontext-compression savings route already registered by another mount (inject)\ncontext-compression monitor route already registered by another mount (inject)\ncontext-compression savings sessions route already registered by another mount (inject)\ncontext-compression cuts route already registered by another mount (inject)\ncontext-compression turn-tail route already registered by another mount (inject)\ndsh web: http://127.0.0.1:40105/?token=w3OoQa_z3RpZyYynRtdcmAPbiRuhTeA9vEBKsHdRU_c\n",
+      "stderr": "(node:3593) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n",
       "truncated": false,
       "details": {
         "ok": true,
@@ -1270,13 +1270,13 @@
               "disabled": false
             },
             {
-              "id": "e2ce7582",
+              "id": "365fd84c",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             },
             {
-              "id": "fb39b2b5",
+              "id": "4b792913",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2174,12 +2174,12 @@
               "state": 2
             },
             {
-              "id": "e2ce7582",
+              "id": "365fd84c",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             },
             {
-              "id": "fb39b2b5",
+              "id": "4b792913",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2
             }
@@ -2202,8 +2202,8 @@
   "subjects": [
     {
       "name": "dsh-context-compression-improved",
-      "version": "0.22.0",
-      "integrity": "sha512-lBA5DJijXnCshTudstl8THerSJFplKwqNl3ZyllId0E71hzOvA66T4e9OKha6ocgTp8mWhYu5Y9pVx/3k6hleA==",
+      "version": "0.24.0",
+      "integrity": "sha512-KIeNvaPvf+b2HacnF0XT270fYIqZFkVtRb25c/YR5cBRKQTIpNogYNYhLbvkCujqplYtUpm45hkg/kUjsLpXdg==",
       "resolution": "registry"
     }
   ],
@@ -2240,13 +2240,13 @@
         "disabled": false
       },
       {
-        "id": "e2ce7582",
+        "id": "365fd84c",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "fb39b2b5",
+        "id": "4b792913",
         "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
         "state": 2,
         "disabled": false

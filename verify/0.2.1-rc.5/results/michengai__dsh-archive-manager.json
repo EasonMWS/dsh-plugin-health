@@ -1,49 +1,49 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T14:15:23.267Z",
+  "generatedAt": "2026-12-12T04:21:43.126Z",
   "hostVersion": "0.2.1-rc.5",
-  "plugin": "@michengai/dsh-archive-manager@1.5.3",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-i3MFar",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-i3MFar/home",
+  "plugin": "@michengai/dsh-archive-manager@1.7.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-do2NvC",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-do2NvC/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-12-07T14:15:23.671Z",
-      "durationMs": 150,
+      "startedAt": "2026-12-12T04:21:43.442Z",
+      "durationMs": 109,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed @michengai/dsh-archive-manager@1.5.3 for DSH 0.2.1-rc.5\n",
+      "stdout": "dsh: allowed @michengai/dsh-archive-manager@1.7.0 for DSH 0.2.1-rc.5\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-12-07T14:15:23.821Z",
-      "durationMs": 1617,
+      "startedAt": "2026-12-12T04:21:43.551Z",
+      "durationMs": 1248,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @michengai/dsh-archive-manager 1.5.3\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 815ms using pnpm v11.7.0\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @michengai/dsh-archive-manager 1.7.0\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  @michengai/dsh-archive-manager@1.7.0\nDone in 658ms using pnpm v11.7.0\n",
       "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-07T14:15:25.441Z",
-      "durationMs": 3485,
+      "startedAt": "2026-12-12T04:21:44.802Z",
+      "durationMs": 2859,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:42315/?token=Xqzr2o-mOA_F9pu2qFAHpRltO3_BnwogJivdsQAFWMM\n",
+      "stdout": "dsh web: http://127.0.0.1:39067/?token=MZ00RzAC1sZr0vqEnIFcWOC1TQeSsoD2RGnncmr-wTk\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1211,13 +1211,13 @@
               "disabled": false
             },
             {
-              "id": "1406bda8",
+              "id": "aef47d1f",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             },
             {
-              "id": "c630775d",
+              "id": "db6ded02",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2059,12 +2059,12 @@
               "state": 2
             },
             {
-              "id": "1406bda8",
+              "id": "aef47d1f",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             },
             {
-              "id": "c630775d",
+              "id": "db6ded02",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2
             }
@@ -2087,8 +2087,8 @@
   "subjects": [
     {
       "name": "@michengai/dsh-archive-manager",
-      "version": "1.5.3",
-      "integrity": "sha512-vqKZYXBe9xv5KWIJnJzPqR5B9OkYmgF1T2+Y1kQDZe16vYycrgtWb9HpKEEC4MwTba8e6v1YFOWwOuCdOYNIBQ==",
+      "version": "1.7.0",
+      "integrity": "sha512-tKb6qsIR4MuD1EUymroJGwDdFSjhEWILrXHgawcl8ZN0U+EaFliILzULRmsZcy9Xvu37vJDZ96xi4pqT/kCI2A==",
       "resolution": "registry"
     }
   ],
@@ -2119,13 +2119,13 @@
         "disabled": false
       },
       {
-        "id": "1406bda8",
+        "id": "aef47d1f",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "c630775d",
+        "id": "db6ded02",
         "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
         "state": 2,
         "disabled": false

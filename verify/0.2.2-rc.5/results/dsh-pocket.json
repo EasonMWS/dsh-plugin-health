@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-22T15:23:49.562Z",
+  "generatedAt": "2026-12-12T04:16:55.514Z",
   "hostVersion": "0.2.2-rc.5",
-  "plugin": "dsh-pocket@2.13.2",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-D3S8fs",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-D3S8fs/home",
+  "plugin": "dsh-pocket@2.13.3",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-kjbE20",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-kjbE20/home",
   "profile": "health-smoke",
-  "ok": false,
+  "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-11-22T15:23:49.869Z",
-      "durationMs": 1529,
+      "startedAt": "2026-12-12T04:16:55.848Z",
+      "durationMs": 1419,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-pocket 2.13.2\n\nPackages: +31\n+++++++++++++++++++++++++++++++\nProgress: resolved 31, reused 29, downloaded 2, added 31, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-pocket@2.13.2\nDone in 879ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-D3S8fs/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-pocket 2.13.3\n\nPackages: +30\n++++++++++++++++++++++++++++++\nProgress: resolved 30, reused 29, downloaded 1, added 30, done\nDone in 765ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-kjbE20/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-11-22T15:23:51.410Z",
-      "durationMs": 61008,
-      "ok": false,
+      "startedAt": "2026-12-12T04:16:57.276Z",
+      "durationMs": 3436,
+      "ok": true,
       "exitCode": 0,
       "signal": null,
-      "timedOut": true,
+      "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:43031/?token=z2lVrdAAeLaEhP9a5PqLLjTgXsqDYxyFTSz4Uc1Vq5U\ndsh-pocket: auto-restore check | 自动恢复检查：读取上次隧道状态\n",
+      "stdout": "dsh web: http://127.0.0.1:38649/?token=m7W-3VdsEwWgOQuBtGSKt9AX9J0Vt1o7vOexvZUHeSs\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1264,13 +1264,13 @@
               "disabled": false
             },
             {
-              "id": "f311b057",
+              "id": "8b278769",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             },
             {
-              "id": "38d8be59",
+              "id": "5d8ff4e9",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2163,12 +2163,12 @@
               "state": 2
             },
             {
-              "id": "f311b057",
+              "id": "8b278769",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             },
             {
-              "id": "38d8be59",
+              "id": "5d8ff4e9",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2
             }
@@ -2191,8 +2191,8 @@
   "subjects": [
     {
       "name": "dsh-pocket",
-      "version": "2.13.2",
-      "integrity": "sha512-ZxIvV30EFsZIKN8wjmd+yqRqiCvKsEkOzJNi2D2D0qZyaPLPibwrYUmzwgZYCN40irlp1K+KNVrB6ZXd7oP+wA==",
+      "version": "2.13.3",
+      "integrity": "sha512-GY/NoT5jzoRiaKmgjHI367dB+YcAryZKtkqJULPl2qxbVa3a4mI+rUV3WEJHySW8Z9hzQBRAq4ME8EZ9S8yJsQ==",
       "resolution": "registry"
     }
   ],
@@ -2212,12 +2212,7 @@
   "hostBundles": [
     "@deepseek-ai/dsh-web-app"
   ],
-  "failure": {
-    "stage": "runtime",
-    "kind": "shutdown-hang",
-    "detail": "dsh web: http://127.0.0.1:43031/?token=z2lVrdAAeLaEhP9a5PqLLjTgXsqDYxyFTSz4Uc1Vq5U"
-  },
-  "level": "V2",
+  "level": "V3",
   "declared": true,
   "footprintDelta": {
     "entries": [
@@ -2228,13 +2223,13 @@
         "disabled": false
       },
       {
-        "id": "f311b057",
+        "id": "8b278769",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "38d8be59",
+        "id": "5d8ff4e9",
         "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
         "state": 2,
         "disabled": false

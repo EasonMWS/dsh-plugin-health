@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T14:11:42.645Z",
+  "generatedAt": "2026-12-12T04:16:35.401Z",
   "hostVersion": "0.2.2-rc.5",
-  "plugin": "@dsh-workbench/core@1.6.4",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-RLeRDi",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-RLeRDi/home",
+  "plugin": "@dsh-workbench/core@1.6.9",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-sGN13J",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-sGN13J/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-07T14:11:43.063Z",
-      "durationMs": 2185,
+      "startedAt": "2026-12-12T04:16:35.882Z",
+      "durationMs": 3283,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @dsh-workbench/core 1.6.4\n\nPackages: +46\n++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 46, reused 1, downloaded 45, added 46, done\nDone in 1.5s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-RLeRDi/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\nProgress: resolved 46, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @dsh-workbench/core 1.6.9\n\nPackages: +46\n++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 46, reused 3, downloaded 43, added 46, done\nAdded 7 entries to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  @dsh-workbench/adapter-probe@1.6.9\n  @dsh-workbench/adapter-profile@1.6.9\n  @dsh-workbench/adapter-runtime@1.6.9\n  @dsh-workbench/adapter-supply@1.6.9\n  @dsh-workbench/adapters-default@1.6.9\n  @dsh-workbench/core@1.6.9\n  @dsh-workbench/shared@1.6.9\nDone in 2.4s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-sGN13J/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-07T14:11:45.264Z",
-      "durationMs": 4262,
+      "startedAt": "2026-12-12T04:16:39.188Z",
+      "durationMs": 5421,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:40709/?token=3-cIHjXOgusOEpO_0KqbkDa7UbAivEmzHMo1YUxOh2I\n",
+      "stdout": "dsh web: http://127.0.0.1:43367/?token=nLtO1niMsZruiJ-N2S-xPk47CoY05fSAszK19xjDMVY\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1264,13 +1264,13 @@
               "disabled": false
             },
             {
-              "id": "5706299b",
+              "id": "c5ed9d7b",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             },
             {
-              "id": "45ed982a",
+              "id": "072b56a7",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1282,6 +1282,7 @@
             "team_task_list",
             "team_task_update",
             "workbench_diag",
+            "workbench_diy_build",
             "workbench_diy_click",
             "workbench_diy_debug_pause",
             "workbench_diy_debug_resume",
@@ -2223,12 +2224,12 @@
               "state": 2
             },
             {
-              "id": "5706299b",
+              "id": "c5ed9d7b",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             },
             {
-              "id": "45ed982a",
+              "id": "072b56a7",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2
             }
@@ -2251,8 +2252,8 @@
   "subjects": [
     {
       "name": "@dsh-workbench/core",
-      "version": "1.6.4",
-      "integrity": "sha512-+zd4su0EhFPDRu5lVe/DRzMLL6tZX/KJRsWdcjznceMuykUgqIL9xtzBBTlZ+mHB3fVZIBv3ZlOrkQoOSP/Rcg==",
+      "version": "1.6.9",
+      "integrity": "sha512-pCXcitwLH+uGcw1WkXmUBq4NMYfbZwEln5PUxDekacm+UQ0M/yJFQx/Emeh7UCMiZ+rN3acsT9dK4JZsUJxH8A==",
       "resolution": "registry"
     }
   ],
@@ -2283,13 +2284,13 @@
         "disabled": false
       },
       {
-        "id": "5706299b",
+        "id": "c5ed9d7b",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "45ed982a",
+        "id": "072b56a7",
         "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
         "state": 2,
         "disabled": false
@@ -2297,6 +2298,7 @@
     ],
     "tools": [
       "workbench_diag",
+      "workbench_diy_build",
       "workbench_diy_click",
       "workbench_diy_debug_pause",
       "workbench_diy_debug_resume",

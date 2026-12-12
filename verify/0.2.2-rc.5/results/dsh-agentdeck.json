@@ -1,50 +1,50 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:19:33.005Z",
+  "generatedAt": "2026-12-12T04:16:56.586Z",
   "hostVersion": "0.2.2-rc.5",
-  "plugin": "dsh-agentdeck@0.3.4",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-mKjZNZ",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-mKjZNZ/home",
+  "plugin": "dsh-agentdeck@0.3.5",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-ineI2G",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-ineI2G/home",
   "profile": "health-smoke",
   "ok": false,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-12-05T19:19:33.381Z",
-      "durationMs": 133,
+      "startedAt": "2026-12-12T04:16:56.954Z",
+      "durationMs": 123,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed dsh-agentdeck@0.3.4 for DSH 0.2.2-rc.5\n",
+      "stdout": "dsh: allowed dsh-agentdeck@0.3.5 for DSH 0.2.2-rc.5\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-12-05T19:19:33.518Z",
-      "durationMs": 1936,
+      "startedAt": "2026-12-12T04:16:57.077Z",
+      "durationMs": 1530,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-agentdeck 0.3.4\n\nPackages: +3\n+++\nProgress: resolved 3, reused 1, downloaded 2, added 3, done\nDone in 1.2s using pnpm v11.7.0\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-agentdeck 0.3.5\n\nPackages: +3\n+++\nProgress: resolved 3, reused 1, downloaded 2, added 3, done\nDone in 780ms using pnpm v11.7.0\n",
       "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-05T19:19:35.488Z",
-      "durationMs": 4167,
+      "startedAt": "2026-12-12T04:16:58.611Z",
+      "durationMs": 4091,
       "ok": false,
       "exitCode": 1,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:46515/?token=HTE10uPIetmZrK-XpHUWx734bDO8LYAO5c1M6hglum4\n",
-      "stderr": "dsh: warning: 1 entry did not activate\nagentdeck (dsh-agentdeck): failed to import: file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-mKjZNZ/home/profiles/health-smoke/node_modules/dsh-agentdeck/lib/host/native.js:3\nimport { NativeToolRegistry, ToolExecutionPipeline } from '@deepseek-ai/dsh-tools/pipeline';\n         ^^^^^^^^^^^^^^^^^^\nSyntaxError: The requested module '@deepseek-ai/dsh-tools/pipeline' does not provide an export named 'NativeToolRegistry'\n    at ModuleJob._instantiate (node:internal/modules/esm/module_job:226:21)\n    at async ModuleJob.run (node:internal/modules/esm/module_job:335:5)\n    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:681:26)\n    at async file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis-plugin-loader/lib/index.js:342:41\n    at async Entry._init (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis-plugin-loader/lib/index.js:583:22)\n",
+      "stdout": "dsh web: http://127.0.0.1:43311/?token=hCdvxKYGmnz9S6dPbTDvTqOsgagoOqk8EhystqTGU3c\n",
+      "stderr": "dsh: warning: 1 entry did not activate\nagentdeck (dsh-agentdeck): failed to import: file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-ineI2G/home/profiles/health-smoke/node_modules/dsh-agentdeck/lib/host/native.js:3\nimport { NativeToolRegistry, ToolExecutionPipeline } from '@deepseek-ai/dsh-tools/pipeline';\n         ^^^^^^^^^^^^^^^^^^\nSyntaxError: The requested module '@deepseek-ai/dsh-tools/pipeline' does not provide an export named 'NativeToolRegistry'\n    at ModuleJob._instantiate (node:internal/modules/esm/module_job:226:21)\n    at async ModuleJob.run (node:internal/modules/esm/module_job:335:5)\n    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:681:26)\n    at async file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis-plugin-loader/lib/index.js:342:41\n    at async Entry._init (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis-plugin-loader/lib/index.js:583:22)\n",
       "truncated": false,
       "details": {
         "ok": false,
@@ -1277,13 +1277,13 @@
               "disabled": false
             },
             {
-              "id": "42a118db",
+              "id": "932fa736",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             },
             {
-              "id": "eb0bd5ba",
+              "id": "0a74b4bc",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1320,8 +1320,8 @@
   "subjects": [
     {
       "name": "dsh-agentdeck",
-      "version": "0.3.4",
-      "integrity": "sha512-FZSkpot4bwF6pr51R+Z9CU8RjveGE4jXkkxCuMnHdE6zseh3vV3RZsVHlDwz9yrDIoJcDrN1rYIOWgk5GTh3eQ==",
+      "version": "0.3.5",
+      "integrity": "sha512-GcsjuZvNIRMKMZYpbQl0fErS1NLpIREC+9ZxIeHP8dgOPMhzwb0MmG8uwkniFOrzyI7/mmukvD+FFcONYGOYBw==",
       "resolution": "registry"
     }
   ],
@@ -1357,13 +1357,13 @@
         "disabled": false
       },
       {
-        "id": "42a118db",
+        "id": "932fa736",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "eb0bd5ba",
+        "id": "0a74b4bc",
         "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
         "state": 2,
         "disabled": false

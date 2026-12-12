@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:20:21.098Z",
+  "generatedAt": "2026-12-12T04:16:59.795Z",
   "hostVersion": "0.2.2-rc.5",
-  "plugin": "dsh-computer-use-win@0.6.7",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-tkZR8A",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-tkZR8A/home",
+  "plugin": "dsh-computer-use-win@0.6.10",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-xzN7WJ",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-xzN7WJ/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-05T19:20:21.624Z",
-      "durationMs": 1877,
+      "startedAt": "2026-12-12T04:17:00.154Z",
+      "durationMs": 1396,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-computer-use-win 0.6.7\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 938ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-tkZR8A/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-computer-use-win 0.6.10\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-computer-use-win@0.6.10\nDone in 705ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-xzN7WJ/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-05T19:20:23.504Z",
-      "durationMs": 4746,
+      "startedAt": "2026-12-12T04:17:01.553Z",
+      "durationMs": 4268,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:41503/?token=Vyp1PmMpgUurXsgKHFgroJ-rRT5XoMbYmFyQN-WT820\n",
-      "stderr": "windows-computer-use MCP server 0.6.7 ready\n",
+      "stdout": "dsh web: http://127.0.0.1:43111/?token=XaBIJ6avlb5nTHxhwEarUEiv_xVtGPbIsnHJubvkzCE\n",
+      "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
@@ -1264,48 +1264,19 @@
               "disabled": false
             },
             {
-              "id": "e0c6e524",
+              "id": "77b6510b",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             },
             {
-              "id": "242ffc52",
+              "id": "1ecabd83",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
           "tools": [
-            "list_mcp_resource_templates",
-            "list_mcp_resources",
-            "mcp__wincu__windows_computer_use_accessibility_tree",
-            "mcp__wincu__windows_computer_use_activate_window",
-            "mcp__wincu__windows_computer_use_batch",
-            "mcp__wincu__windows_computer_use_click",
-            "mcp__wincu__windows_computer_use_close_window",
-            "mcp__wincu__windows_computer_use_double_click",
-            "mcp__wincu__windows_computer_use_drag",
-            "mcp__wincu__windows_computer_use_element_info",
-            "mcp__wincu__windows_computer_use_find",
-            "mcp__wincu__windows_computer_use_focus",
-            "mcp__wincu__windows_computer_use_health",
-            "mcp__wincu__windows_computer_use_invoke",
-            "mcp__wincu__windows_computer_use_keypress",
-            "mcp__wincu__windows_computer_use_launch_app",
-            "mcp__wincu__windows_computer_use_list_windows",
-            "mcp__wincu__windows_computer_use_move",
-            "mcp__wincu__windows_computer_use_move_window",
-            "mcp__wincu__windows_computer_use_ocr",
-            "mcp__wincu__windows_computer_use_screenshot",
-            "mcp__wincu__windows_computer_use_scroll",
-            "mcp__wincu__windows_computer_use_set_value",
-            "mcp__wincu__windows_computer_use_snapshot",
-            "mcp__wincu__windows_computer_use_tools",
-            "mcp__wincu__windows_computer_use_type_text",
-            "mcp__wincu__windows_computer_use_wait",
-            "mcp__wincu__windows_computer_use_wait_for",
-            "read_mcp_resource",
             "team_task_create",
             "team_task_get",
             "team_task_list",
@@ -2192,12 +2163,12 @@
               "state": 2
             },
             {
-              "id": "e0c6e524",
+              "id": "77b6510b",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             },
             {
-              "id": "242ffc52",
+              "id": "1ecabd83",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2
             }
@@ -2220,8 +2191,8 @@
   "subjects": [
     {
       "name": "dsh-computer-use-win",
-      "version": "0.6.7",
-      "integrity": "sha512-fzElyeDV9uDKmmcIg0uOi7d+unTVS2vXd/mwdA9fbyEAVPDKsKhaj8BAhUVmDZ8v/RbP3SuOs7eNgeGIJ503tw==",
+      "version": "0.6.10",
+      "integrity": "sha512-fGJEsJOHFjYpi3aF8p5EuDRLafLIMJS6qkJNIgpeTBFQhqHJqqoRqeRdmZ6nKIaoIvxfecAoj082iJ/Cy4dwIQ==",
       "resolution": "registry"
     }
   ],
@@ -2252,49 +2223,19 @@
         "disabled": false
       },
       {
-        "id": "e0c6e524",
+        "id": "77b6510b",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "242ffc52",
+        "id": "1ecabd83",
         "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
-    "tools": [
-      "list_mcp_resource_templates",
-      "list_mcp_resources",
-      "mcp__wincu__windows_computer_use_accessibility_tree",
-      "mcp__wincu__windows_computer_use_activate_window",
-      "mcp__wincu__windows_computer_use_batch",
-      "mcp__wincu__windows_computer_use_click",
-      "mcp__wincu__windows_computer_use_close_window",
-      "mcp__wincu__windows_computer_use_double_click",
-      "mcp__wincu__windows_computer_use_drag",
-      "mcp__wincu__windows_computer_use_element_info",
-      "mcp__wincu__windows_computer_use_find",
-      "mcp__wincu__windows_computer_use_focus",
-      "mcp__wincu__windows_computer_use_health",
-      "mcp__wincu__windows_computer_use_invoke",
-      "mcp__wincu__windows_computer_use_keypress",
-      "mcp__wincu__windows_computer_use_launch_app",
-      "mcp__wincu__windows_computer_use_list_windows",
-      "mcp__wincu__windows_computer_use_move",
-      "mcp__wincu__windows_computer_use_move_window",
-      "mcp__wincu__windows_computer_use_ocr",
-      "mcp__wincu__windows_computer_use_screenshot",
-      "mcp__wincu__windows_computer_use_scroll",
-      "mcp__wincu__windows_computer_use_set_value",
-      "mcp__wincu__windows_computer_use_snapshot",
-      "mcp__wincu__windows_computer_use_tools",
-      "mcp__wincu__windows_computer_use_type_text",
-      "mcp__wincu__windows_computer_use_wait",
-      "mcp__wincu__windows_computer_use_wait_for",
-      "read_mcp_resource"
-    ],
+    "tools": [],
     "toolsUnavailable": false,
     "baseline": "host"
   }

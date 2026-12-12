@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T14:11:59.137Z",
+  "generatedAt": "2026-12-12T04:17:12.044Z",
   "hostVersion": "0.2.2-rc.5",
-  "plugin": "dsh-deep-ptc-mode@2.7.8",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-HkzdQr",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-HkzdQr/home",
+  "plugin": "dsh-deep-ptc-mode@2.8.7",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-6AB9je",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-6AB9je/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-07T14:11:59.465Z",
-      "durationMs": 1588,
+      "startedAt": "2026-12-12T04:17:12.433Z",
+      "durationMs": 1621,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-deep-ptc-mode 2.7.8\n\nPackages: +3\n+++\nProgress: resolved 3, reused 0, downloaded 3, added 3, done\nDone in 903ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-HkzdQr/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-deep-ptc-mode 2.8.7\n\nPackages: +3\n+++\nProgress: resolved 3, reused 0, downloaded 3, added 3, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-deep-ptc-mode@2.8.7\nDone in 851ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-6AB9je/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-07T14:12:01.056Z",
-      "durationMs": 3683,
+      "startedAt": "2026-12-12T04:17:14.058Z",
+      "durationMs": 4522,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:33359/?token=8y5NEuPuuL9pgVvsPrHyPPriypxTH2YQaLS8R-_u6ds\n",
+      "stdout": "dsh web: http://127.0.0.1:37743/?token=QpLwO4wbGdS17SV_TrUljuJBNI5oY6X7Go6eaXKLge0\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1264,19 +1264,20 @@
               "disabled": false
             },
             {
-              "id": "8d7c3ff8",
+              "id": "2afdf326",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             },
             {
-              "id": "dd1d12d4",
+              "id": "fac3c7d6",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
           "tools": [
+            "deep_group",
             "team_task_create",
             "team_task_get",
             "team_task_list",
@@ -2165,12 +2166,12 @@
               "state": 2
             },
             {
-              "id": "8d7c3ff8",
+              "id": "2afdf326",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             },
             {
-              "id": "dd1d12d4",
+              "id": "fac3c7d6",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2
             }
@@ -2193,8 +2194,8 @@
   "subjects": [
     {
       "name": "dsh-deep-ptc-mode",
-      "version": "2.7.8",
-      "integrity": "sha512-pkAt8y30LnRG2hFRlzAf2/fv2GChbo1ZXo6S4weW2RBKuZScWrsVPWAzPeo2s9fzFvDR6n9hAsZjk+xeWb5Oqg==",
+      "version": "2.8.7",
+      "integrity": "sha512-fLLAVNjePxRug+P+F57gb9du2/7rbGvw5EmJcxffpWB8ZrTUl6MB2ktOr0NOjMz3Urh8Pq7kecFnRRWdfjqHGg==",
       "resolution": "registry"
     }
   ],
@@ -2225,19 +2226,20 @@
         "disabled": false
       },
       {
-        "id": "8d7c3ff8",
+        "id": "2afdf326",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "dd1d12d4",
+        "id": "fac3c7d6",
         "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
     "tools": [
+      "deep_group",
       "ui_card",
       "virtual_dsh"
     ],

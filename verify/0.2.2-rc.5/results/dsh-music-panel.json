@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T14:11:52.583Z",
+  "generatedAt": "2026-12-12T04:16:51.328Z",
   "hostVersion": "0.2.2-rc.5",
-  "plugin": "dsh-music-panel@0.50.7",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-SJaUV1",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-SJaUV1/home",
+  "plugin": "dsh-music-panel@0.50.9",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-u0Nma9",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-u0Nma9/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-07T14:11:53.132Z",
-      "durationMs": 4860,
+      "startedAt": "2026-12-12T04:16:51.728Z",
+      "durationMs": 4243,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\nProgress: resolved 197, reused 0, downloaded 0, added 0\n[WARN] 3 deprecated subdependencies found: crypto-js@4.2.0, koa-router@7.4.0, whatwg-encoding@3.1.1\n\ndependencies:\n+ dsh-music-panel 0.50.7\n\nPackages: +361\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 340, reused 1, downloaded 41, added 0\nProgress: resolved 340, reused 1, downloaded 339, added 176\nProgress: resolved 340, reused 1, downloaded 339, added 361, done\nDone in 3.9s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-SJaUV1/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\nProgress: resolved 197, reused 0, downloaded 0, added 0\n[WARN] 4 deprecated subdependencies found: @neteasecloudmusicapienhanced/api@4.41.1, crypto-js@4.2.0, koa-router@7.4.0, whatwg-encoding@3.1.1\n\ndependencies:\n+ dsh-music-panel 0.50.9\n\nPackages: +361\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 340, reused 68, downloaded 61, added 4\nProgress: resolved 340, reused 68, downloaded 272, added 361, done\nDone in 3.4s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-u0Nma9/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-07T14:11:58.113Z",
-      "durationMs": 5446,
+      "startedAt": "2026-12-12T04:16:56.059Z",
+      "durationMs": 4193,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "[Netease API] upstream address order set to ipv4first (was verbatim), attempt timeout 1000ms (was 250ms)\ndsh web: http://127.0.0.1:41981/?token=E-dE3f0sXl_CiqB7_3sIlRhbEBpO_UAWMl9n-W4-KL4\n[Netease API] worker thread stopped\n",
+      "stdout": "[Netease API] upstream address order set to ipv4first (was verbatim), attempt timeout 1000ms (was 250ms)\ndsh web: http://127.0.0.1:33431/?token=-empfK-U6vWpocw-sFlNucEIYx9S2Jlr2Q3TMdhv9jc\n[Netease API] worker thread stopped\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1264,13 +1264,13 @@
               "disabled": false
             },
             {
-              "id": "8b9aa414",
+              "id": "56f4e4c8",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             },
             {
-              "id": "cdde87a7",
+              "id": "5914a241",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1278,6 +1278,7 @@
           ],
           "tools": [
             "music_control",
+            "music_diagnostics",
             "team_task_create",
             "team_task_get",
             "team_task_list",
@@ -2164,12 +2165,12 @@
               "state": 2
             },
             {
-              "id": "8b9aa414",
+              "id": "56f4e4c8",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             },
             {
-              "id": "cdde87a7",
+              "id": "5914a241",
               "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
               "state": 2
             }
@@ -2192,8 +2193,8 @@
   "subjects": [
     {
       "name": "dsh-music-panel",
-      "version": "0.50.7",
-      "integrity": "sha512-FDAEOnLN7ZGAMi/ZRRGUJ44ZuczOA454qktwOCLxIVC1Vz7JJ3jftim5saVVBnPt1l59PSYK3IuDhOgsM9K4uw==",
+      "version": "0.50.9",
+      "integrity": "sha512-PRG3rGwSItcaH4M6iVIWzsPlwejACKP36B6llT4IebeM7IXKoT7B76BjnlPFjCyaMWoA9uZ4yGD1GcID19245g==",
       "resolution": "registry"
     }
   ],
@@ -2224,20 +2225,21 @@
         "disabled": false
       },
       {
-        "id": "8b9aa414",
+        "id": "56f4e4c8",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "cdde87a7",
+        "id": "5914a241",
         "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
     "tools": [
-      "music_control"
+      "music_control",
+      "music_diagnostics"
     ],
     "toolsUnavailable": false,
     "baseline": "host"
