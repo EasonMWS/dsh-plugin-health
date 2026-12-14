@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T14:14:28.324Z",
+  "generatedAt": "2026-12-14T20:04:33.400Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-design-studio@2.6.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-ODMtNe",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-ODMtNe/home",
+  "plugin": "dsh-design-studio@2.8.11",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-7bcYR9",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-7bcYR9/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-07T14:14:28.869Z",
-      "durationMs": 2478,
+      "startedAt": "2026-12-14T20:04:33.865Z",
+      "durationMs": 1910,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-design-studio 2.6.0\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 1.2s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-ODMtNe/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-design-studio 2.8.11\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-design-studio@2.8.11\nDone in 935ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-7bcYR9/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-07T14:14:31.352Z",
-      "durationMs": 3923,
+      "startedAt": "2026-12-14T20:04:35.776Z",
+      "durationMs": 2930,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:41621/?token=EGXh1qYrqX_Ea-nIO2OPxFhU6Y6fHcryACp_DnbPxfo\n",
+      "stdout": "dsh web: http://127.0.0.1:41637/?token=BgvYc-HRK1HUpG4h_8ZAXDO7RbT3wmgA9OA7-2Nw9PY\n",
       "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0-alpha.3",
+        "hostCordis": "4.2.0",
         "footprint": {
           "entries": [
             {
@@ -674,6 +674,12 @@
               "name": "dsh-design-studio/auto",
               "state": 2,
               "disabled": false
+            },
+            {
+              "id": "dsh-design-studio-default-on",
+              "name": "dsh-design-studio/default-on",
+              "state": null,
+              "disabled": true
             },
             {
               "id": "dsh-design-studio-offline",
@@ -1438,14 +1444,32 @@
               "disabled": false
             },
             {
-              "id": "0040c905",
+              "id": "13e713d9",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
-          "tools": [],
-          "toolsUnavailable": true
+          "tools": [
+            "check_design",
+            "compare_design",
+            "extract_design_system",
+            "find_icons",
+            "find_photos",
+            "handoff_design",
+            "look_design",
+            "pick_style",
+            "preview_page",
+            "read_design_changes",
+            "save_frame",
+            "team_task_create",
+            "team_task_get",
+            "team_task_list",
+            "team_task_update",
+            "use_fonts",
+            "use_icons"
+          ],
+          "toolsUnavailable": false
         },
         "hostContract": {
           "checked": 195,
@@ -2455,7 +2479,7 @@
               "state": 2
             },
             {
-              "id": "0040c905",
+              "id": "13e713d9",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2466,20 +2490,20 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.3.0"
+    "version": "3.4.0"
   },
   "runtimeEnv": {
     "node": "v22.23.5",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0-alpha.3"
+    "cordis": "4.2.0"
   },
   "subjects": [
     {
       "name": "dsh-design-studio",
-      "version": "2.6.0",
-      "integrity": "sha512-IrwPjSv10+60s4EnriR2YBIsu2NLoxplelyGK/Mhi10poBp/CCKbeOgBxp3foXezyAis/m1KskUJaFNkw2/eoQ==",
+      "version": "2.8.11",
+      "integrity": "sha512-PSYC+y3JlrWWEAnN7Xuw2/cu8CHaBIDrh17DdTIjIugjpMSFLhKJiIE84uXpijrYZx4FZngH6KrgmEuG6rrCdQ==",
       "resolution": "registry"
     }
   ],
@@ -2516,6 +2540,12 @@
         "disabled": false
       },
       {
+        "id": "dsh-design-studio-default-on",
+        "name": "dsh-design-studio/default-on",
+        "state": null,
+        "disabled": true
+      },
+      {
         "id": "dsh-design-studio-offline",
         "name": "dsh-design-studio/offline",
         "state": null,
@@ -2546,14 +2576,28 @@
         "disabled": false
       },
       {
-        "id": "0040c905",
+        "id": "13e713d9",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
-    "tools": [],
-    "toolsUnavailable": true,
+    "tools": [
+      "check_design",
+      "compare_design",
+      "extract_design_system",
+      "find_icons",
+      "find_photos",
+      "handoff_design",
+      "look_design",
+      "pick_style",
+      "preview_page",
+      "read_design_changes",
+      "save_frame",
+      "use_fonts",
+      "use_icons"
+    ],
+    "toolsUnavailable": false,
     "baseline": "host"
   }
 }

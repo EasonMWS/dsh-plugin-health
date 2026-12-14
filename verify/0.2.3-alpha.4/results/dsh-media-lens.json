@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:23:39.891Z",
+  "generatedAt": "2026-12-14T20:04:47.102Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-media-lens@0.3.12",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-U4F2dY",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-U4F2dY/home",
+  "plugin": "dsh-media-lens@0.3.14",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-nfpyPt",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-nfpyPt/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-05T19:23:40.448Z",
-      "durationMs": 1837,
+      "startedAt": "2026-12-14T20:04:47.513Z",
+      "durationMs": 1470,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-media-lens 0.3.12\n\nPackages: +4\n++++\nProgress: resolved 4, reused 3, downloaded 1, added 4, done\nDone in 883ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-U4F2dY/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-media-lens 0.3.14\n\nPackages: +4\n++++\nProgress: resolved 4, reused 3, downloaded 1, added 4, done\nDone in 813ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-nfpyPt/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-05T19:23:42.288Z",
-      "durationMs": 3427,
+      "startedAt": "2026-12-14T20:04:48.986Z",
+      "durationMs": 2735,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:34303/?token=W7JrSmiHBSdgE9qF4Nf6GTLRTuSxo93sawoTWdcWNFs\n",
+      "stdout": "dsh web: http://127.0.0.1:39261/?token=d0LQc5sNAuXQlASQYZ3m-fp50kPOyq-M4c8T7i5cC98\n",
       "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0-alpha.3",
+        "hostCordis": "4.2.0",
         "footprint": {
           "entries": [
             {
@@ -1402,14 +1402,19 @@
               "disabled": false
             },
             {
-              "id": "520213a8",
+              "id": "6a92b33b",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
-          "tools": [],
-          "toolsUnavailable": true
+          "tools": [
+            "team_task_create",
+            "team_task_get",
+            "team_task_list",
+            "team_task_update"
+          ],
+          "toolsUnavailable": false
         },
         "hostContract": {
           "checked": 195,
@@ -2399,7 +2404,7 @@
               "state": 2
             },
             {
-              "id": "520213a8",
+              "id": "6a92b33b",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2410,20 +2415,20 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.3.0"
+    "version": "3.4.0"
   },
   "runtimeEnv": {
     "node": "v22.23.5",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0-alpha.3"
+    "cordis": "4.2.0"
   },
   "subjects": [
     {
       "name": "dsh-media-lens",
-      "version": "0.3.12",
-      "integrity": "sha512-4TyVPTHLObe1lBb8C3KooB74K6wsnL2aHkmHWp3MHdM6hLOFJINELxL7Wlj82BguIqI03PidRkY/dsYt5Fw2wA==",
+      "version": "0.3.14",
+      "integrity": "sha512-rx6owCKAmHU9/+ZRnGKJmurIAxJ1h3CbZhnHTQhyrLRRqCXz8HEVAt3jrImJcK8kwW5auYFuH1U2JeljKzwDLA==",
       "resolution": "registry"
     }
   ],
@@ -2454,14 +2459,14 @@
         "disabled": false
       },
       {
-        "id": "520213a8",
+        "id": "6a92b33b",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
     "tools": [],
-    "toolsUnavailable": true,
+    "toolsUnavailable": false,
     "baseline": "host"
   }
 }

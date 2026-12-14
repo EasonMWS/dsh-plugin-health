@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:22:53.925Z",
+  "generatedAt": "2026-12-14T20:04:50.547Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-douyin-browser-local@1.5.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-BJEtc3",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-BJEtc3/home",
+  "plugin": "dsh-douyin-browser-local@1.5.1",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-OChOj8",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-OChOj8/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-05T19:22:54.410Z",
-      "durationMs": 2708,
+      "startedAt": "2026-12-14T20:04:51.041Z",
+      "durationMs": 2818,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-douyin-browser-local 1.5.0\n\nPackages: +3\n+++\nProgress: resolved 3, reused 0, downloaded 2, added 1\nProgress: resolved 3, reused 0, downloaded 3, added 3, done\nDone in 1.7s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-BJEtc3/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-douyin-browser-local 1.5.1\n\nPackages: +3\n+++\nProgress: resolved 3, reused 0, downloaded 0, added 0\nProgress: resolved 3, reused 0, downloaded 3, added 3, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-douyin-browser-local@1.5.1\nDone in 1.9s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-OChOj8/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-05T19:22:57.120Z",
-      "durationMs": 3242,
+      "startedAt": "2026-12-14T20:04:53.861Z",
+      "durationMs": 4197,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:40875/?token=TCGJ-iDkISRHnxVzCo6VQEhrTkmoALd7nroxWyO9-tI\n",
-      "stderr": "(node:4163) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n",
+      "stdout": "dsh web: http://127.0.0.1:38357/?token=_Q4l2ErAPlTuPMJF30WhN9wK7fhDWGBwlTSUnpLvRHQ\n",
+      "stderr": "(node:3986) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0-alpha.3",
+        "hostCordis": "4.2.0",
         "footprint": {
           "entries": [
             {
@@ -1402,14 +1402,55 @@
               "disabled": false
             },
             {
-              "id": "edda8080",
+              "id": "9870dd7a",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
-          "tools": [],
-          "toolsUnavailable": true
+          "tools": [
+            "douyin_chat_contacts",
+            "douyin_chat_observe",
+            "douyin_chat_read",
+            "douyin_chat_start",
+            "douyin_chat_status",
+            "douyin_chat_stop",
+            "douyin_diagnostics",
+            "douyin_diagnostics_repair",
+            "douyin_forward_video",
+            "douyin_interest_record",
+            "douyin_listen",
+            "douyin_media_status",
+            "douyin_next",
+            "douyin_observe",
+            "douyin_open",
+            "douyin_open_video",
+            "douyin_pause",
+            "douyin_persona_status",
+            "douyin_play",
+            "douyin_previous",
+            "douyin_read_comments",
+            "douyin_recall",
+            "douyin_remember",
+            "douyin_report_generate",
+            "douyin_report_status",
+            "douyin_screenshot",
+            "douyin_search",
+            "douyin_spark_start",
+            "douyin_spark_status",
+            "douyin_spark_stop",
+            "douyin_status",
+            "douyin_video_limits_status",
+            "douyin_video_zoom",
+            "douyin_watch_start",
+            "douyin_watch_status",
+            "douyin_watch_stop",
+            "team_task_create",
+            "team_task_get",
+            "team_task_list",
+            "team_task_update"
+          ],
+          "toolsUnavailable": false
         },
         "hostContract": {
           "checked": 195,
@@ -2399,7 +2440,7 @@
               "state": 2
             },
             {
-              "id": "edda8080",
+              "id": "9870dd7a",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2410,20 +2451,20 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.3.0"
+    "version": "3.4.0"
   },
   "runtimeEnv": {
     "node": "v22.23.5",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0-alpha.3"
+    "cordis": "4.2.0"
   },
   "subjects": [
     {
       "name": "dsh-douyin-browser-local",
-      "version": "1.5.0",
-      "integrity": "sha512-bspDeTEj29t0OFu3ApYeQ0+31Ecv7AFbvfD+ma0c2NStxcbv213yUUjCBzPrC5YPiQOVaiD43G4IXI8VnSyaOg==",
+      "version": "1.5.1",
+      "integrity": "sha512-XGTfRPO7UQxjLU3URgtCmm7y0VYkBXHUay4QnOskVshzagus7sedKpkuWXHaXA939jgrrcM4SE+DKBEzihb/6A==",
       "resolution": "registry"
     }
   ],
@@ -2454,14 +2495,51 @@
         "disabled": false
       },
       {
-        "id": "edda8080",
+        "id": "9870dd7a",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
-    "tools": [],
-    "toolsUnavailable": true,
+    "tools": [
+      "douyin_chat_contacts",
+      "douyin_chat_observe",
+      "douyin_chat_read",
+      "douyin_chat_start",
+      "douyin_chat_status",
+      "douyin_chat_stop",
+      "douyin_diagnostics",
+      "douyin_diagnostics_repair",
+      "douyin_forward_video",
+      "douyin_interest_record",
+      "douyin_listen",
+      "douyin_media_status",
+      "douyin_next",
+      "douyin_observe",
+      "douyin_open",
+      "douyin_open_video",
+      "douyin_pause",
+      "douyin_persona_status",
+      "douyin_play",
+      "douyin_previous",
+      "douyin_read_comments",
+      "douyin_recall",
+      "douyin_remember",
+      "douyin_report_generate",
+      "douyin_report_status",
+      "douyin_screenshot",
+      "douyin_search",
+      "douyin_spark_start",
+      "douyin_spark_status",
+      "douyin_spark_stop",
+      "douyin_status",
+      "douyin_video_limits_status",
+      "douyin_video_zoom",
+      "douyin_watch_start",
+      "douyin_watch_status",
+      "douyin_watch_stop"
+    ],
+    "toolsUnavailable": false,
     "baseline": "host"
   }
 }

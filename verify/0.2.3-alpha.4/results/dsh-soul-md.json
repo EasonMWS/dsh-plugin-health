@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:23:16.534Z",
+  "generatedAt": "2026-12-14T20:04:28.213Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-soul-md@0.14.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-m4ahE9",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-m4ahE9/home",
+  "plugin": "dsh-soul-md@0.16.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-SwBTIq",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-SwBTIq/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-05T19:23:16.850Z",
-      "durationMs": 1186,
+      "startedAt": "2026-12-14T20:04:28.621Z",
+      "durationMs": 1477,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-soul-md 0.14.0\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 595ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-m4ahE9/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-soul-md 0.16.0\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 748ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-SwBTIq/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-05T19:23:18.038Z",
-      "durationMs": 2344,
+      "startedAt": "2026-12-14T20:04:30.100Z",
+      "durationMs": 1984,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:34385/?token=oZ65XXmHy3BmIrUzfdZU9KqWHPwqUH33BYBdccF9NKY\n",
+      "stdout": "dsh web: http://127.0.0.1:42277/?token=l4XCZmlX7amWyLKXxXG_RYlt6oUUMRSk3xiusDu6rt8\n",
       "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0-alpha.3",
+        "hostCordis": "4.2.0",
         "footprint": {
           "entries": [
             {
@@ -1402,14 +1402,26 @@
               "disabled": false
             },
             {
-              "id": "974a2243",
+              "id": "af35cc1d",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
-          "tools": [],
-          "toolsUnavailable": true
+          "tools": [
+            "memory_append",
+            "memory_digest",
+            "memory_read",
+            "memory_rewrite",
+            "memory_search",
+            "soul_read",
+            "soul_update",
+            "team_task_create",
+            "team_task_get",
+            "team_task_list",
+            "team_task_update"
+          ],
+          "toolsUnavailable": false
         },
         "hostContract": {
           "checked": 195,
@@ -2399,7 +2411,7 @@
               "state": 2
             },
             {
-              "id": "974a2243",
+              "id": "af35cc1d",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2410,20 +2422,20 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.3.0"
+    "version": "3.4.0"
   },
   "runtimeEnv": {
     "node": "v22.23.5",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0-alpha.3"
+    "cordis": "4.2.0"
   },
   "subjects": [
     {
       "name": "dsh-soul-md",
-      "version": "0.14.0",
-      "integrity": "sha512-Qv1YpxHLIO1IlvueHvIpSNDBb5JDlDOQm+J5tb1t94gUYG6AhWSon5tBTUBUStN5hnJTq+Afo6+8kQ1yGM/GUQ==",
+      "version": "0.16.0",
+      "integrity": "sha512-3HOS5CHsvKqYQ3REdcpUKmNJp+uT20ghtPBR6Nt20Ghqd+gHMy+KMqLbs3M6jC6daG4U4Hhnv36qFGIvYOxPBQ==",
       "resolution": "registry"
     }
   ],
@@ -2454,14 +2466,22 @@
         "disabled": false
       },
       {
-        "id": "974a2243",
+        "id": "af35cc1d",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
-    "tools": [],
-    "toolsUnavailable": true,
+    "tools": [
+      "memory_append",
+      "memory_digest",
+      "memory_read",
+      "memory_rewrite",
+      "memory_search",
+      "soul_read",
+      "soul_update"
+    ],
+    "toolsUnavailable": false,
     "baseline": "host"
   }
 }

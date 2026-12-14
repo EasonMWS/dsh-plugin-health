@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T14:13:37.888Z",
+  "generatedAt": "2026-12-14T20:03:56.443Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-agy-link@0.6.138",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-jCIDyp",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-jCIDyp/home",
+  "plugin": "dsh-agy-link@0.6.169",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-03VmLR",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-03VmLR/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-07T14:13:38.229Z",
-      "durationMs": 2173,
+      "startedAt": "2026-12-14T20:03:56.858Z",
+      "durationMs": 2006,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-agy-link 0.6.138\n\nPackages: +30\n++++++++++++++++++++++++++++++\nProgress: resolved 30, reused 0, downloaded 30, added 30, done\nDone in 1.4s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-jCIDyp/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-agy-link 0.6.169\n\nPackages: +30\n++++++++++++++++++++++++++++++\nProgress: resolved 30, reused 10, downloaded 20, added 30, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-agy-link@0.6.169\nDone in 1.1s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-03VmLR/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-07T14:13:40.412Z",
-      "durationMs": 3284,
+      "startedAt": "2026-12-14T20:03:58.875Z",
+      "durationMs": 3069,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:41223/?token=qGlEhTo7zdLJasY-vIycIWl7YhoG__d1060EVJtGq6Q\n",
+      "stdout": "dsh web: http://127.0.0.1:34885/?token=ftCfGL_aEJQre7e62fqOJ2JTuae3J8ZrUiyxeg39Aqs\n",
       "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0-alpha.3",
+        "hostCordis": "4.2.0",
         "footprint": {
           "entries": [
             {
@@ -1402,14 +1402,19 @@
               "disabled": false
             },
             {
-              "id": "d08bbe1c",
+              "id": "ae9e1090",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
-          "tools": [],
-          "toolsUnavailable": true
+          "tools": [
+            "team_task_create",
+            "team_task_get",
+            "team_task_list",
+            "team_task_update"
+          ],
+          "toolsUnavailable": false
         },
         "hostContract": {
           "checked": 195,
@@ -2399,7 +2404,7 @@
               "state": 2
             },
             {
-              "id": "d08bbe1c",
+              "id": "ae9e1090",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2410,20 +2415,20 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.3.0"
+    "version": "3.4.0"
   },
   "runtimeEnv": {
     "node": "v22.23.5",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0-alpha.3"
+    "cordis": "4.2.0"
   },
   "subjects": [
     {
       "name": "dsh-agy-link",
-      "version": "0.6.138",
-      "integrity": "sha512-UiCqLRrqcz+Z/BP6zvQLVsf0XV+vGOy//uRF2SRb6mRDZHRvJ9G87Mt0T1Mfa+HtrvCxudtve6Sat3Z/Vc2W3g==",
+      "version": "0.6.169",
+      "integrity": "sha512-ZMrewwyCOL0Yc+y7TcHs6FdJaTlk6eRWa2JPxRK/58oFuCbIPkdomoxiHR4FyjCW5YPdRvxjwBDp2Tg3HwoK+w==",
       "resolution": "registry"
     }
   ],
@@ -2454,14 +2459,14 @@
         "disabled": false
       },
       {
-        "id": "d08bbe1c",
+        "id": "ae9e1090",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
     "tools": [],
-    "toolsUnavailable": true,
+    "toolsUnavailable": false,
     "baseline": "host"
   }
 }

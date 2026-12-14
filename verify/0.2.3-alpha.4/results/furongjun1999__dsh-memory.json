@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:21:29.315Z",
+  "generatedAt": "2026-12-14T20:03:25.576Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "@furongjun1999/dsh-memory@0.11.4",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-4Gpb6W",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-4Gpb6W/home",
+  "plugin": "@furongjun1999/dsh-memory@0.12.1",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-BDU1qb",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-BDU1qb/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-05T19:21:29.822Z",
-      "durationMs": 3323,
+      "startedAt": "2026-12-14T20:03:26.026Z",
+      "durationMs": 2184,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ @furongjun1999/dsh-memory 0.11.4\n\nPackages: +4\n++++\nProgress: resolved 4, reused 3, downloaded 0, added 3\nProgress: resolved 4, reused 3, downloaded 1, added 4, done\nDone in 2.2s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-4Gpb6W/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ @furongjun1999/dsh-memory 0.12.1\n\nPackages: +4\n++++\nProgress: resolved 4, reused 0, downloaded 4, added 4, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  @furongjun1999/dsh-memory@0.12.1\nDone in 1.2s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-BDU1qb/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-05T19:21:33.231Z",
-      "durationMs": 6208,
+      "startedAt": "2026-12-14T20:03:28.228Z",
+      "durationMs": 6935,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:41449/?token=MqhgS1u95-T0x7p0o9sO4lU_hSNKQfVUbzBsS0_TfQk\n",
-      "stderr": "[lingshu-bridge] [mdcg-mcp] 路径：记忆真源 root=/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-4Gpb6W/home/.dsh-memory/data/mdcg · 身份/凭据根 aux=/home/runner/.mdcg（aux 可用 MDCG_AUX_ROOT 覆盖）\n[mdcg-mcp] 写入策略：来源=package_default path=/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-4Gpb6W/home/profiles/health-smoke/node_modules/@furongjun1999/dsh-memory/data/policy.json（forbidden=13 required=6）\n[lingshu-bridge] [mdcg-mcp] 自报: source=/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-4Gpb6W/home/profiles/health-smoke/node_modules/@furongjun1999/dsh-memory/md_cg render_version=2\n[mdcg-mcp] 自报文件: /tmp/md_cg_servers/2935.json\n[lingshu-bridge] [mdcg-mcp] 代校验：延迟导入 626 项 / 目标模块 58 个 / 已解析 224 项 / 可选缺失 26 项 · 代 5e7d919e1613\n[lingshu-bridge] 灵枢进程退出 code=0 signal=null（存活 4s）\n",
+      "stdout": "dsh web: http://127.0.0.1:34257/?token=TEJUa3lV1dHOsb8512gLFTjJLZBmG4FJOCP2TBEucqs\n",
+      "stderr": "[lingshu-bridge] [mdcg-mcp] 路径：记忆真源 root=/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-BDU1qb/home/.dsh-memory/data/mdcg · 身份/凭据根 aux=/home/runner/.mdcg（aux 可用 MDCG_AUX_ROOT 覆盖）\n[mdcg-mcp] 写入策略：来源=package_default path=/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-BDU1qb/home/profiles/health-smoke/node_modules/@furongjun1999/dsh-memory/data/policy.json（forbidden=13 required=6）\n[mdcg-mcp] 自报: source=/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-BDU1qb/home/profiles/health-smoke/node_modules/@furongjun1999/dsh-memory/md_cg render_version=2\n[mdcg-mcp] 自报文件: /tmp/md_cg_servers/2900.json\n[lingshu-bridge] [mdcg-mcp] 代校验：延迟导入 633 项 / 目标模块 59 个 / 已解析 229 项 / 可选缺失 26 项 · 代 d4c0d5788c89\n[lingshu-bridge] 灵枢进程退出 code=0 signal=null（存活 5s）\n",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0-alpha.3",
+        "hostCordis": "4.2.0",
         "footprint": {
           "entries": [
             {
@@ -1402,14 +1402,23 @@
               "disabled": false
             },
             {
-              "id": "6463d749",
+              "id": "c7ed9f41",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
-          "tools": [],
-          "toolsUnavailable": true
+          "tools": [
+            "cg",
+            "lingshu_cg",
+            "lingshu_stg",
+            "stg",
+            "team_task_create",
+            "team_task_get",
+            "team_task_list",
+            "team_task_update"
+          ],
+          "toolsUnavailable": false
         },
         "hostContract": {
           "checked": 195,
@@ -2399,7 +2408,7 @@
               "state": 2
             },
             {
-              "id": "6463d749",
+              "id": "c7ed9f41",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2410,20 +2419,20 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.3.0"
+    "version": "3.4.0"
   },
   "runtimeEnv": {
     "node": "v22.23.5",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0-alpha.3"
+    "cordis": "4.2.0"
   },
   "subjects": [
     {
       "name": "@furongjun1999/dsh-memory",
-      "version": "0.11.4",
-      "integrity": "sha512-i29Fn1V9kFn/U5rruOGh35FTSNSybHu9cuPYYMRliuMXfE0rTPfHd+88XnKlbEcrix9gJijEDvZf9/G+YeBnow==",
+      "version": "0.12.1",
+      "integrity": "sha512-58abpHzTefjk0ZxTomy92T4/gh2pB1v1SHCjttcQrBfIiiyCS7RYDJf5PhPOLrs4M/5FF51f3eQWFRu4/w9BSw==",
       "resolution": "registry"
     }
   ],
@@ -2454,14 +2463,19 @@
         "disabled": false
       },
       {
-        "id": "6463d749",
+        "id": "c7ed9f41",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
-    "tools": [],
-    "toolsUnavailable": true,
+    "tools": [
+      "cg",
+      "lingshu_cg",
+      "lingshu_stg",
+      "stg"
+    ],
+    "toolsUnavailable": false,
     "baseline": "host"
   }
 }

@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T14:14:33.786Z",
+  "generatedAt": "2026-12-14T20:04:34.924Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-ffmpeg@0.7.23",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-zXLdDB",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-zXLdDB/home",
+  "plugin": "dsh-ffmpeg@0.7.24",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-63xu5U",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-63xu5U/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-07T14:14:34.433Z",
-      "durationMs": 1933,
+      "startedAt": "2026-12-14T20:04:35.300Z",
+      "durationMs": 1760,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-ffmpeg 0.7.23\n\nPackages: +8\n++++++++\nProgress: resolved 8, reused 0, downloaded 8, added 8, done\nDone in 1s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-zXLdDB/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-ffmpeg 0.7.24\n\nPackages: +8\n++++++++\nProgress: resolved 8, reused 0, downloaded 8, added 8, done\nDone in 1s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-63xu5U/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-07T14:14:36.372Z",
-      "durationMs": 3485,
+      "startedAt": "2026-12-14T20:04:37.063Z",
+      "durationMs": 2120,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:43647/?token=XNDP88hr1FeEkbUDOJzYnjENB_W8qp0-Bg5skrRY_g8\n",
+      "stdout": "dsh web: http://127.0.0.1:35223/?token=svwKVOhYukq1UmErLtStrvOFlQqzLvIticMTVuS_nDI\n",
       "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0-alpha.3",
+        "hostCordis": "4.2.0",
         "footprint": {
           "entries": [
             {
@@ -1402,14 +1402,30 @@
               "disabled": false
             },
             {
-              "id": "9b7ae60e",
+              "id": "6f9fadcc",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
-          "tools": [],
-          "toolsUnavailable": true
+          "tools": [
+            "ffmpeg_adjust",
+            "ffmpeg_concat",
+            "ffmpeg_cut",
+            "ffmpeg_encode",
+            "ffmpeg_extract",
+            "ffmpeg_frames",
+            "ffmpeg_gif",
+            "ffmpeg_health",
+            "ffmpeg_probe",
+            "ffmpeg_storyboard",
+            "ffmpeg_subtitle",
+            "team_task_create",
+            "team_task_get",
+            "team_task_list",
+            "team_task_update"
+          ],
+          "toolsUnavailable": false
         },
         "hostContract": {
           "checked": 195,
@@ -2399,7 +2415,7 @@
               "state": 2
             },
             {
-              "id": "9b7ae60e",
+              "id": "6f9fadcc",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2410,20 +2426,20 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.3.0"
+    "version": "3.4.0"
   },
   "runtimeEnv": {
     "node": "v22.23.5",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0-alpha.3"
+    "cordis": "4.2.0"
   },
   "subjects": [
     {
       "name": "dsh-ffmpeg",
-      "version": "0.7.23",
-      "integrity": "sha512-mCXOe2jkx12O8PSn768t8/rk5IOHA6BR61gMPkPSdgVkUVw5UM1H4U2D3zZS+9p6sF5HHkH9+h7EahiXTmy7QA==",
+      "version": "0.7.24",
+      "integrity": "sha512-xxgcgKEbRSdVIBTfOhK9X8tCjTAFQm9Hcao1zg6FAJAwWg1Zu2r92aDd0+3IoFsNfNhGt4Lm0yr45w28t9uikQ==",
       "resolution": "registry"
     }
   ],
@@ -2454,14 +2470,26 @@
         "disabled": false
       },
       {
-        "id": "9b7ae60e",
+        "id": "6f9fadcc",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
-    "tools": [],
-    "toolsUnavailable": true,
+    "tools": [
+      "ffmpeg_adjust",
+      "ffmpeg_concat",
+      "ffmpeg_cut",
+      "ffmpeg_encode",
+      "ffmpeg_extract",
+      "ffmpeg_frames",
+      "ffmpeg_gif",
+      "ffmpeg_health",
+      "ffmpeg_probe",
+      "ffmpeg_storyboard",
+      "ffmpeg_subtitle"
+    ],
+    "toolsUnavailable": false,
     "baseline": "host"
   }
 }

@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:22:06.550Z",
+  "generatedAt": "2026-12-14T20:03:59.765Z",
   "hostVersion": "0.2.3-alpha.4",
   "plugin": "dsh-blender-plugin@3.0.6",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-kAb4jG",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-kAb4jG/home",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Z5N5B1",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Z5N5B1/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-05T19:22:06.948Z",
-      "durationMs": 1812,
+      "startedAt": "2026-12-14T20:04:00.252Z",
+      "durationMs": 2064,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-blender-plugin 3.0.6\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 904ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-kAb4jG/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-blender-plugin 3.0.6\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 1.1s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Z5N5B1/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-05T19:22:08.769Z",
-      "durationMs": 9731,
+      "startedAt": "2026-12-14T20:04:02.319Z",
+      "durationMs": 9968,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:46221/?token=ewO3SpQL6AnSBV5vm0LM-IZdCwRYdsA6e1X4PbfZMik\n",
+      "stdout": "dsh web: http://127.0.0.1:36893/?token=i7Q9Ry32dHunX9DTMhzRc7tPqmFD2Dlq6VmsAARkKL0\n",
       "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0-alpha.3",
+        "hostCordis": "4.2.0",
         "footprint": {
           "entries": [
             {
@@ -1402,14 +1402,34 @@
               "disabled": false
             },
             {
-              "id": "de9d9057",
+              "id": "a5263e25",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
-          "tools": [],
-          "toolsUnavailable": true
+          "tools": [
+            "blender_rt_cmd",
+            "blender_rt_commands",
+            "blender_rt_do",
+            "blender_rt_headless",
+            "blender_rt_job",
+            "blender_rt_loop",
+            "blender_rt_opt",
+            "blender_rt_perf",
+            "blender_rt_plan",
+            "blender_rt_preset",
+            "blender_rt_see",
+            "blender_rt_txn",
+            "blender_rt_watch",
+            "blender_rt_worker",
+            "blender_viewport",
+            "team_task_create",
+            "team_task_get",
+            "team_task_list",
+            "team_task_update"
+          ],
+          "toolsUnavailable": false
         },
         "hostContract": {
           "checked": 195,
@@ -2399,7 +2419,7 @@
               "state": 2
             },
             {
-              "id": "de9d9057",
+              "id": "a5263e25",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2410,14 +2430,14 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.3.0"
+    "version": "3.4.0"
   },
   "runtimeEnv": {
     "node": "v22.23.5",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0-alpha.3"
+    "cordis": "4.2.0"
   },
   "subjects": [
     {
@@ -2454,14 +2474,30 @@
         "disabled": false
       },
       {
-        "id": "de9d9057",
+        "id": "a5263e25",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
-    "tools": [],
-    "toolsUnavailable": true,
+    "tools": [
+      "blender_rt_cmd",
+      "blender_rt_commands",
+      "blender_rt_do",
+      "blender_rt_headless",
+      "blender_rt_job",
+      "blender_rt_loop",
+      "blender_rt_opt",
+      "blender_rt_perf",
+      "blender_rt_plan",
+      "blender_rt_preset",
+      "blender_rt_see",
+      "blender_rt_txn",
+      "blender_rt_watch",
+      "blender_rt_worker",
+      "blender_viewport"
+    ],
+    "toolsUnavailable": false,
     "baseline": "host"
   }
 }

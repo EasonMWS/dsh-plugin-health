@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:22:12.742Z",
+  "generatedAt": "2026-12-14T20:03:48.594Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "@openviking/dsh-memory-plugin@1.0.1",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-iVT60s",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-iVT60s/home",
+  "plugin": "@openviking/dsh-memory-plugin@1.0.5",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-60W7nT",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-60W7nT/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-05T19:22:13.225Z",
-      "durationMs": 1961,
+      "startedAt": "2026-12-14T20:03:49.045Z",
+      "durationMs": 1585,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @openviking/dsh-memory-plugin 1.0.1\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 971ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-iVT60s/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @openviking/dsh-memory-plugin 1.0.5\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 726ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-60W7nT/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-05T19:22:15.188Z",
-      "durationMs": 3455,
+      "startedAt": "2026-12-14T20:03:50.646Z",
+      "durationMs": 3146,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:36555/?token=AxVmssOiJkqWQl8MI1WzErLGXSGlcjbzUAF3LmT1wkU\n",
+      "stdout": "dsh web: http://127.0.0.1:33267/?token=PCed4M5GhfTm8O2ueQAYtV_frm-W_lOxw9VJrkRhm-o\n",
       "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0-alpha.3",
+        "hostCordis": "4.2.0",
         "footprint": {
           "entries": [
             {
@@ -1402,14 +1402,22 @@
               "disabled": false
             },
             {
-              "id": "215aad50",
+              "id": "d136ccc2",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
-          "tools": [],
-          "toolsUnavailable": true
+          "tools": [
+            "list_mcp_resource_templates",
+            "list_mcp_resources",
+            "read_mcp_resource",
+            "team_task_create",
+            "team_task_get",
+            "team_task_list",
+            "team_task_update"
+          ],
+          "toolsUnavailable": false
         },
         "hostContract": {
           "checked": 195,
@@ -2399,7 +2407,7 @@
               "state": 2
             },
             {
-              "id": "215aad50",
+              "id": "d136ccc2",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2410,20 +2418,20 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.3.0"
+    "version": "3.4.0"
   },
   "runtimeEnv": {
     "node": "v22.23.5",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0-alpha.3"
+    "cordis": "4.2.0"
   },
   "subjects": [
     {
       "name": "@openviking/dsh-memory-plugin",
-      "version": "1.0.1",
-      "integrity": "sha512-cp/RxdabhLJzBV8m9bRpkfJuFmzvZ2J2X3pS12TWZCKtGuvb1uTYeZKKQ7GXhLtEqUJ8hjWNrpk6CoXmIq0ryA==",
+      "version": "1.0.5",
+      "integrity": "sha512-Wc8qZvBpluBJTYtqoHiHou/nV/JHj2RESqLjUw/nNwF7bg8QQv1awSGaGFW6CZSBn9nZCKfWAHd8M8QTPDofhw==",
       "resolution": "registry"
     }
   ],
@@ -2454,14 +2462,18 @@
         "disabled": false
       },
       {
-        "id": "215aad50",
+        "id": "d136ccc2",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
-    "tools": [],
-    "toolsUnavailable": true,
+    "tools": [
+      "list_mcp_resource_templates",
+      "list_mcp_resources",
+      "read_mcp_resource"
+    ],
+    "toolsUnavailable": false,
     "baseline": "host"
   }
 }

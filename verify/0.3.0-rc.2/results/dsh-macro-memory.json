@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-14T20:01:34.266Z",
+  "hostVersion": "0.3.0-rc.2",
+  "plugin": "dsh-macro-memory@0.69.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-maVCRo",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-maVCRo/home",
+  "profile": "health-smoke",
+  "ok": false,
+  "stages": [
+    {
+      "name": "install",
+      "startedAt": "2026-12-14T20:01:34.782Z",
+      "durationMs": 7509,
+      "ok": false,
+      "exitCode": 1,
+      "signal": null,
+      "timedOut": false,
+      "orphaned": false,
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-macro-memory 0.69.0\n\nPackages: +46\n++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 72, reused 8, downloaded 12, added 11\nProgress: resolved 72, reused 8, downloaded 35, added 42\nProgress: resolved 72, reused 8, downloaded 36, added 44\nProgress: resolved 72, reused 8, downloaded 37, added 44\nProgress: resolved 72, reused 8, downloaded 38, added 45\nProgress: resolved 72, reused 8, downloaded 38, added 46, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-macro-memory@0.69.0\n[ERR_PNPM_IGNORED_BUILDS] Ignored build scripts: onnxruntime-node@1.30.0, onnxruntime-node@1.31.1, protobufjs@7.6.6\n\nRun \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-maVCRo/home/profiles/health-smoke\nCommand failed with exit code 1: pnpm add 'dsh-macro-memory@0.69.0'dsh: plugin command failed; diagnostics: /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-maVCRo/home/profiles/health-smoke/.plugin-manager/logs/operation-HnuBEn/pnpm.log\n",
+      "truncated": false
+    }
+  ],
+  "tool": {
+    "name": "dsh-plugin-health",
+    "version": "3.4.0"
+  },
+  "runtimeEnv": {
+    "node": "v22.23.5",
+    "platform": "linux",
+    "arch": "x64",
+    "pnpm": "11.7.0",
+    "cordis": null
+  },
+  "subjects": [
+    {
+      "name": "dsh-macro-memory",
+      "version": "0.69.0",
+      "integrity": "sha512-ia5cA+ckz12CTHLSY7IMeBs+0uEyXMgL4rLoVYMxarcPIFKO5dHpQUgooGjBVT23sA0+clePG8q6T11WlBYDVg==",
+      "resolution": "registry"
+    }
+  ],
+  "env": {
+    "mode": "clean",
+    "passed": [
+      "XDG_CONFIG_HOME",
+      "PNPM_HOME",
+      "HOME",
+      "LANG",
+      "PATH",
+      "CI",
+      "DSH_HOME",
+      "DSH_TELEMETRY_DISABLED"
+    ]
+  },
+  "failure": {
+    "stage": "install",
+    "kind": "build-scripts-blocked",
+    "detail": "[ERR_PNPM_IGNORED_BUILDS] Ignored build scripts: onnxruntime-node@1.30.0, onnxruntime-node@1.31.1, protobufjs@7.6.6"
+  },
+  "level": "V1",
+  "declared": true,
+  "footprintDelta": null
+}

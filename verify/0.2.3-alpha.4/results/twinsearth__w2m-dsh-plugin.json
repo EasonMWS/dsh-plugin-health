@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T14:13:30.986Z",
+  "generatedAt": "2026-12-14T20:03:43.354Z",
   "hostVersion": "0.2.3-alpha.4",
   "plugin": "@twinsearth/w2m-dsh-plugin@3.10.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-bz9eLl",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-bz9eLl/home",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-5GWkWI",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-5GWkWI/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-07T14:13:31.621Z",
-      "durationMs": 3421,
+      "startedAt": "2026-12-14T20:03:43.829Z",
+      "durationMs": 1965,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ @twinsearth/w2m-dsh-plugin 3.10.0\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 1.8s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-bz9eLl/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ @twinsearth/w2m-dsh-plugin 3.10.0\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 1s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-5GWkWI/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-07T14:13:35.044Z",
-      "durationMs": 12110,
+      "startedAt": "2026-12-14T20:03:45.797Z",
+      "durationMs": 10984,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:40039/?token=YrEE864xqYbONBLW4C6yMiRhueMf7rKysykSPJVfI2Y\n",
+      "stdout": "dsh web: http://127.0.0.1:45081/?token=Gs557RHVR3bGtRewyE_3_3EWPiRbLA-rSQzu92lqnIc\n",
       "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0-alpha.3",
+        "hostCordis": "4.2.0",
         "footprint": {
           "entries": [
             {
@@ -1462,14 +1462,41 @@
               "disabled": false
             },
             {
-              "id": "2a91e4e8",
+              "id": "f00008db",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
-          "tools": [],
-          "toolsUnavailable": true
+          "tools": [
+            "ask_user_choice",
+            "request_human_decision",
+            "team_task_create",
+            "team_task_get",
+            "team_task_list",
+            "team_task_update",
+            "w2m_approvals",
+            "w2m_cancel",
+            "w2m_chat",
+            "w2m_council",
+            "w2m_devices",
+            "w2m_history",
+            "w2m_intent",
+            "w2m_joint_plan",
+            "w2m_joint_status",
+            "w2m_memory",
+            "w2m_reduce",
+            "w2m_report",
+            "w2m_run",
+            "w2m_show_me",
+            "w2m_skills",
+            "w2m_stats",
+            "w2m_status",
+            "w2m_tasks",
+            "w2m_update",
+            "w2m_wait"
+          ],
+          "toolsUnavailable": false
         },
         "hostContract": {
           "checked": 195,
@@ -2479,7 +2506,7 @@
               "state": 2
             },
             {
-              "id": "2a91e4e8",
+              "id": "f00008db",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2490,14 +2517,14 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.3.0"
+    "version": "3.4.0"
   },
   "runtimeEnv": {
     "node": "v22.23.5",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0-alpha.3"
+    "cordis": "4.2.0"
   },
   "subjects": [
     {
@@ -2594,14 +2621,37 @@
         "disabled": true
       },
       {
-        "id": "2a91e4e8",
+        "id": "f00008db",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
-    "tools": [],
-    "toolsUnavailable": true,
+    "tools": [
+      "ask_user_choice",
+      "request_human_decision",
+      "w2m_approvals",
+      "w2m_cancel",
+      "w2m_chat",
+      "w2m_council",
+      "w2m_devices",
+      "w2m_history",
+      "w2m_intent",
+      "w2m_joint_plan",
+      "w2m_joint_status",
+      "w2m_memory",
+      "w2m_reduce",
+      "w2m_report",
+      "w2m_run",
+      "w2m_show_me",
+      "w2m_skills",
+      "w2m_stats",
+      "w2m_status",
+      "w2m_tasks",
+      "w2m_update",
+      "w2m_wait"
+    ],
+    "toolsUnavailable": false,
     "baseline": "host"
   }
 }

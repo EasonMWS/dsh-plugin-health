@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:22:46.384Z",
+  "generatedAt": "2026-12-14T20:04:22.656Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-vision-router@3.5.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-6MkefK",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-6MkefK/home",
+  "plugin": "dsh-vision-router@3.6.2",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-3mhRAL",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-3mhRAL/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-05T19:22:46.899Z",
-      "durationMs": 2491,
+      "startedAt": "2026-12-14T20:04:23.043Z",
+      "durationMs": 2064,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-vision-router 3.5.0\n\nPackages: +31\n+++++++++++++++++++++++++++++++\nProgress: resolved 31, reused 28, downloaded 3, added 31, done\nDone in 1.3s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-6MkefK/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-vision-router 3.6.2\n\nPackages: +31\n+++++++++++++++++++++++++++++++\nProgress: resolved 31, reused 28, downloaded 3, added 31, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-vision-router@3.6.2\nDone in 1.3s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-3mhRAL/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-05T19:22:49.401Z",
-      "durationMs": 3981,
+      "startedAt": "2026-12-14T20:04:25.119Z",
+      "durationMs": 3124,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:43083/?token=1ymddASqIxOE7n8NoWCa3mNHiNzPJto0aX4Qd_t9ly8\n",
+      "stdout": "dsh web: http://127.0.0.1:34223/?token=82wEy-1taavi8QKkej2Wr11WYEUshLxdj79RJJ-Aj8E\n",
       "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0-alpha.3",
+        "hostCordis": "4.2.0",
         "footprint": {
           "entries": [
             {
@@ -1402,14 +1402,33 @@
               "disabled": false
             },
             {
-              "id": "66ff80ab",
+              "id": "a3ffb3af",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
-          "tools": [],
-          "toolsUnavailable": true
+          "tools": [
+            "team_task_create",
+            "team_task_get",
+            "team_task_list",
+            "team_task_update",
+            "vision_bootstrap",
+            "vision_colors",
+            "vision_crop",
+            "vision_describe",
+            "vision_detect",
+            "vision_extract_foreground",
+            "vision_ground",
+            "vision_html_screenshot",
+            "vision_long_screenshot_ocr",
+            "vision_materialize",
+            "vision_ocr",
+            "vision_pixel_diff",
+            "vision_present",
+            "vision_trace"
+          ],
+          "toolsUnavailable": false
         },
         "hostContract": {
           "checked": 195,
@@ -2399,7 +2418,7 @@
               "state": 2
             },
             {
-              "id": "66ff80ab",
+              "id": "a3ffb3af",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2410,20 +2429,20 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.3.0"
+    "version": "3.4.0"
   },
   "runtimeEnv": {
     "node": "v22.23.5",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0-alpha.3"
+    "cordis": "4.2.0"
   },
   "subjects": [
     {
       "name": "dsh-vision-router",
-      "version": "3.5.0",
-      "integrity": "sha512-sabySUIppwZg8whFsA5Tc2l8PRtHS7Vwyl5ncBidWNM8qxUAdGjV6Z4LGrqoeB+YwR0/8XHxDbSasxyaKcUiQA==",
+      "version": "3.6.2",
+      "integrity": "sha512-dTX7xM/CijGMudieaoirL0SngTt97uahc9hKH21y4phbQBbCGd+mDXnclvDsmKiwQI16kYbrjOMfZsRIGhMzUA==",
       "resolution": "registry"
     }
   ],
@@ -2454,14 +2473,29 @@
         "disabled": false
       },
       {
-        "id": "66ff80ab",
+        "id": "a3ffb3af",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
-    "tools": [],
-    "toolsUnavailable": true,
+    "tools": [
+      "vision_bootstrap",
+      "vision_colors",
+      "vision_crop",
+      "vision_describe",
+      "vision_detect",
+      "vision_extract_foreground",
+      "vision_ground",
+      "vision_html_screenshot",
+      "vision_long_screenshot_ocr",
+      "vision_materialize",
+      "vision_ocr",
+      "vision_pixel_diff",
+      "vision_present",
+      "vision_trace"
+    ],
+    "toolsUnavailable": false,
     "baseline": "host"
   }
 }

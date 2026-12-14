@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T14:14:40.178Z",
+  "generatedAt": "2026-12-14T20:04:51.752Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-progress-union@0.10.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-A25DSh",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-A25DSh/home",
+  "plugin": "dsh-progress-union@0.26.1",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Q49TC1",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Q49TC1/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-07T14:14:40.770Z",
-      "durationMs": 2088,
+      "startedAt": "2026-12-14T20:04:52.175Z",
+      "durationMs": 1621,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-progress-union 0.10.0\n\nPackages: +4\n++++\nProgress: resolved 4, reused 3, downloaded 1, added 4, done\nDone in 958ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-A25DSh/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-progress-union 0.26.1\n\nPackages: +4\n++++\nProgress: resolved 4, reused 3, downloaded 1, added 4, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-progress-union@0.26.1\nDone in 933ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Q49TC1/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-07T14:14:42.861Z",
-      "durationMs": 3271,
+      "startedAt": "2026-12-14T20:04:53.798Z",
+      "durationMs": 2745,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:38087/?token=FAs39YqearLSo5ydZZnBome6exqkwfXPSV0mmK19BcA\n",
+      "stdout": "dsh web: http://127.0.0.1:39513/?token=MxA-YuR0NU9Ag3CYpZ2_BS4khJVJ1bdxfBlqmHCWxe8\n",
       "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0-alpha.3",
+        "hostCordis": "4.2.0",
         "footprint": {
           "entries": [
             {
@@ -1402,14 +1402,21 @@
               "disabled": false
             },
             {
-              "id": "015b07ce",
+              "id": "1269e700",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
-          "tools": [],
-          "toolsUnavailable": true
+          "tools": [
+            "progress_goal_report",
+            "progress_update",
+            "team_task_create",
+            "team_task_get",
+            "team_task_list",
+            "team_task_update"
+          ],
+          "toolsUnavailable": false
         },
         "hostContract": {
           "checked": 195,
@@ -2399,7 +2406,7 @@
               "state": 2
             },
             {
-              "id": "015b07ce",
+              "id": "1269e700",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2410,20 +2417,20 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.3.0"
+    "version": "3.4.0"
   },
   "runtimeEnv": {
     "node": "v22.23.5",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0-alpha.3"
+    "cordis": "4.2.0"
   },
   "subjects": [
     {
       "name": "dsh-progress-union",
-      "version": "0.10.0",
-      "integrity": "sha512-EY61Ae5XXVuZM7lKEqO8iPltE/voKAHwhm61X3z5GmsJ5ffD0xZ+dHM3JZ/6Atzx3Z8cVVTyu+oRgkYayzHNMg==",
+      "version": "0.26.1",
+      "integrity": "sha512-PvAPfJd8eNtDxdnHiyPAvjdY5zbsTS9SFh6xeVp8gIzS7WiwunYriN8b9q+FCGJu3vG0ZJAtxgH1y8H7eSjRPw==",
       "resolution": "registry"
     }
   ],
@@ -2454,14 +2461,17 @@
         "disabled": false
       },
       {
-        "id": "015b07ce",
+        "id": "1269e700",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
-    "tools": [],
-    "toolsUnavailable": true,
+    "tools": [
+      "progress_goal_report",
+      "progress_update"
+    ],
+    "toolsUnavailable": false,
     "baseline": "host"
   }
 }

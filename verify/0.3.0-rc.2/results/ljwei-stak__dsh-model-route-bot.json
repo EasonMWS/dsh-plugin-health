@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-14T20:00:37.809Z",
+  "hostVersion": "0.3.0-rc.2",
+  "plugin": "@ljwei-stak/dsh-model-route-bot@0.87.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-D2EYji",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-D2EYji/home",
+  "profile": "health-smoke",
+  "ok": false,
+  "stages": [
+    {
+      "name": "allow-version",
+      "startedAt": "2026-12-14T20:00:38.197Z",
+      "durationMs": 159,
+      "ok": true,
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "orphaned": false,
+      "stdout": "dsh: allowed @ljwei-stak/dsh-model-route-bot@0.87.0 for DSH 0.3.0-rc.2\n",
+      "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
+      "truncated": false
+    },
+    {
+      "name": "install",
+      "startedAt": "2026-12-14T20:00:38.358Z",
+      "durationMs": 5273,
+      "ok": false,
+      "exitCode": 1,
+      "signal": null,
+      "timedOut": false,
+      "orphaned": false,
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\nProgress: resolved 34, reused 0, downloaded 0, added 0\nProgress: resolved 124, reused 0, downloaded 0, added 0\n[WARN] 1 deprecated subdependencies found: node-domexception@1.0.0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @ljwei-stak/dsh-model-route-bot 0.87.0\n\nPackages: +128\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 132, reused 0, downloaded 59, added 4\nProgress: resolved 132, reused 0, downloaded 127, added 128, done\n[ERR_PNPM_IGNORED_BUILDS] Ignored build scripts: @google/genai@2.21.0, better-sqlite3@13.0.3, protobufjs@7.6.6\n\nRun \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.\n",
+      "stderr": "Command failed with exit code 1: pnpm add '@ljwei-stak/dsh-model-route-bot@0.87.0'dsh: plugin command failed; diagnostics: /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-D2EYji/home/profiles/health-smoke/.plugin-manager/logs/operation-WRnNdk/pnpm.log\n",
+      "truncated": false
+    }
+  ],
+  "tool": {
+    "name": "dsh-plugin-health",
+    "version": "3.4.0"
+  },
+  "runtimeEnv": {
+    "node": "v22.23.5",
+    "platform": "linux",
+    "arch": "x64",
+    "pnpm": "11.7.0",
+    "cordis": null
+  },
+  "subjects": [
+    {
+      "name": "@ljwei-stak/dsh-model-route-bot",
+      "version": "0.87.0",
+      "integrity": "sha512-GqlSrs6GqL/JxJuqCaDQzEVq62XgDsPQAdRxpTAOCc/ber/mnMrxA4ZQasvLP4bZy5l3Y82NSy4JeY5Bkhf79w==",
+      "resolution": "registry"
+    }
+  ],
+  "env": {
+    "mode": "clean",
+    "passed": [
+      "XDG_CONFIG_HOME",
+      "PNPM_HOME",
+      "HOME",
+      "LANG",
+      "PATH",
+      "CI",
+      "DSH_HOME",
+      "DSH_TELEMETRY_DISABLED"
+    ]
+  },
+  "failure": {
+    "stage": "install",
+    "kind": "build-scripts-blocked",
+    "detail": "[ERR_PNPM_IGNORED_BUILDS] Ignored build scripts: @google/genai@2.21.0, better-sqlite3@13.0.3, protobufjs@7.6.6"
+  },
+  "level": null,
+  "declared": false,
+  "footprintDelta": null,
+  "bypassed": true,
+  "bypass": {
+    "level": "V1",
+    "failure": {
+      "stage": "install",
+      "kind": "build-scripts-blocked",
+      "detail": "[ERR_PNPM_IGNORED_BUILDS] Ignored build scripts: @google/genai@2.21.0, better-sqlite3@13.0.3, protobufjs@7.6.6"
+    }
+  }
+}

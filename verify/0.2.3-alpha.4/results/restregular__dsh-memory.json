@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T14:12:56.171Z",
+  "generatedAt": "2026-12-14T20:03:06.878Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "@restregular/dsh-memory@0.55.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-QdEU2Z",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-QdEU2Z/home",
+  "plugin": "@restregular/dsh-memory@0.60.2",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-t5wUDf",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-t5wUDf/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-07T14:12:56.469Z",
-      "durationMs": 1379,
+      "startedAt": "2026-12-14T20:03:07.280Z",
+      "durationMs": 1734,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ @restregular/dsh-memory 0.55.0\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 704ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-QdEU2Z/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ @restregular/dsh-memory 0.60.2\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 941ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-t5wUDf/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-07T14:12:57.851Z",
-      "durationMs": 2130,
+      "startedAt": "2026-12-14T20:03:09.016Z",
+      "durationMs": 3004,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "[dsh-memory-panel] 路由已注册 /memory/api\ndsh web: http://127.0.0.1:40133/?token=L3yvyEqNUBc3s_B-87phjh7Z7_eYG6-B47AEd4YSApM\n",
+      "stdout": "[dsh-memory-panel] 路由已注册 /memory/api\ndsh web: http://127.0.0.1:44153/?token=EMlwNaSF3WXPNrJRfH1W3hmR6uBEzqgEPiH5qtNCeaM\n",
       "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0-alpha.3",
+        "hostCordis": "4.2.0",
         "footprint": {
           "entries": [
             {
@@ -1402,14 +1402,28 @@
               "disabled": false
             },
             {
-              "id": "8bf0007e",
+              "id": "8c412fe8",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
-          "tools": [],
-          "toolsUnavailable": true
+          "tools": [
+            "memory_block",
+            "memory_forget",
+            "memory_get",
+            "memory_hooks",
+            "memory_list",
+            "memory_move",
+            "memory_save",
+            "memory_scopes",
+            "memory_search",
+            "team_task_create",
+            "team_task_get",
+            "team_task_list",
+            "team_task_update"
+          ],
+          "toolsUnavailable": false
         },
         "hostContract": {
           "checked": 195,
@@ -2399,7 +2413,7 @@
               "state": 2
             },
             {
-              "id": "8bf0007e",
+              "id": "8c412fe8",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2410,20 +2424,20 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.3.0"
+    "version": "3.4.0"
   },
   "runtimeEnv": {
     "node": "v22.23.5",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0-alpha.3"
+    "cordis": "4.2.0"
   },
   "subjects": [
     {
       "name": "@restregular/dsh-memory",
-      "version": "0.55.0",
-      "integrity": "sha512-dB1J8nC+koHuEn8LvHTL5OV/rUFvPMa9McYwLfporBClng7YJlFiVJHgteVthjnloRWHpwQjC8KULeSWzUPfsA==",
+      "version": "0.60.2",
+      "integrity": "sha512-d5BjwjzlxCv5We1DzCgL0BIrCU35UGWo3T6v59eZJ+p0JGb7tMIAmNZ4E7dH6Gh5cMK/2Pwq/8ef7huLeMlI/A==",
       "resolution": "registry"
     }
   ],
@@ -2454,14 +2468,24 @@
         "disabled": false
       },
       {
-        "id": "8bf0007e",
+        "id": "8c412fe8",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
-    "tools": [],
-    "toolsUnavailable": true,
+    "tools": [
+      "memory_block",
+      "memory_forget",
+      "memory_get",
+      "memory_hooks",
+      "memory_list",
+      "memory_move",
+      "memory_save",
+      "memory_scopes",
+      "memory_search"
+    ],
+    "toolsUnavailable": false,
     "baseline": "host"
   }
 }

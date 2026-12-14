@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:21:25.375Z",
+  "generatedAt": "2026-12-14T20:03:16.877Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "@zilliz/memsearch-dsh@0.1.12",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-gLpbZA",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-gLpbZA/home",
+  "plugin": "@zilliz/memsearch-dsh@0.1.14",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-tR933N",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-tR933N/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-05T19:21:25.882Z",
-      "durationMs": 2375,
+      "startedAt": "2026-12-14T20:03:17.270Z",
+      "durationMs": 1691,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @zilliz/memsearch-dsh 0.1.12\n\nPackages: +7\n+++++++\nProgress: resolved 7, reused 6, downloaded 1, added 7, done\nDone in 1.3s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-gLpbZA/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @zilliz/memsearch-dsh 0.1.14\n\nPackages: +7\n+++++++\nProgress: resolved 7, reused 0, downloaded 7, added 7, done\nDone in 963ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-tR933N/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-05T19:21:28.303Z",
-      "durationMs": 3746,
+      "startedAt": "2026-12-14T20:03:18.965Z",
+      "durationMs": 2858,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:42555/?token=RaAkCsauontbAi6ccNu7Z4ucbxAjYYB5pfgcgs3qYg4\n",
+      "stdout": "dsh web: http://127.0.0.1:35237/?token=3KLL3sAMHZryDmh0oO3Brs7Qs0g0hScWRDkw1t1Qg1A\n",
       "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0-alpha.3",
+        "hostCordis": "4.2.0",
         "footprint": {
           "entries": [
             {
@@ -1402,14 +1402,19 @@
               "disabled": false
             },
             {
-              "id": "0d41853a",
+              "id": "da18c811",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
-          "tools": [],
-          "toolsUnavailable": true
+          "tools": [
+            "team_task_create",
+            "team_task_get",
+            "team_task_list",
+            "team_task_update"
+          ],
+          "toolsUnavailable": false
         },
         "hostContract": {
           "checked": 195,
@@ -2399,7 +2404,7 @@
               "state": 2
             },
             {
-              "id": "0d41853a",
+              "id": "da18c811",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2410,20 +2415,20 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.3.0"
+    "version": "3.4.0"
   },
   "runtimeEnv": {
     "node": "v22.23.5",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0-alpha.3"
+    "cordis": "4.2.0"
   },
   "subjects": [
     {
       "name": "@zilliz/memsearch-dsh",
-      "version": "0.1.12",
-      "integrity": "sha512-2cIte+p6PkFd2MRx9l+md/sUCuL7HsP1xb8lSTdyRhePj1VfjNcYvv8TYor/vYmwy55k/1DXMvbIeB/YvOibxA==",
+      "version": "0.1.14",
+      "integrity": "sha512-fsJzXK50K7GnJAWnovSVZu6BsqP7MmDHVNz1OhMnidR+z+f64oiElk5DKmLVEFx/Jb/gaOBCwz+3NOuVONVL7w==",
       "resolution": "registry"
     }
   ],
@@ -2454,14 +2459,14 @@
         "disabled": false
       },
       {
-        "id": "0d41853a",
+        "id": "da18c811",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
     "tools": [],
-    "toolsUnavailable": true,
+    "toolsUnavailable": false,
     "baseline": "host"
   }
 }

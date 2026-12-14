@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:23:04.099Z",
+  "generatedAt": "2026-12-14T20:04:20.665Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-m@0.12.29",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Try42p",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Try42p/home",
+  "plugin": "dsh-m@0.12.31",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-x80Pl8",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-x80Pl8/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-05T19:23:04.472Z",
-      "durationMs": 1448,
+      "startedAt": "2026-12-14T20:04:21.060Z",
+      "durationMs": 2015,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-m 0.12.29\n\nPackages: +4\n++++\nProgress: resolved 4, reused 1, downloaded 3, added 4, done\nDone in 708ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Try42p/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-m 0.12.31\n\nPackages: +4\n++++\nProgress: resolved 4, reused 1, downloaded 3, added 4, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-m@0.12.31\nDone in 1.2s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-x80Pl8/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-05T19:23:05.922Z",
-      "durationMs": 2634,
+      "startedAt": "2026-12-14T20:04:23.079Z",
+      "durationMs": 2904,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:37567/?token=vRkJtlEBF6iydoD9k8Cin6TYLfQ2LF_oLvGEg9vpfqM\n",
+      "stdout": "dsh web: http://127.0.0.1:41713/?token=bMnPpCTHqA84pLNXng4z4NhADsJlaCh-NBrlI_vyUUE\n",
       "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0-alpha.3",
+        "hostCordis": "4.2.0",
         "footprint": {
           "entries": [
             {
@@ -1402,14 +1402,26 @@
               "disabled": false
             },
             {
-              "id": "cb6a70a8",
+              "id": "de6fd5d0",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
-          "tools": [],
-          "toolsUnavailable": true
+          "tools": [
+            "dshm_install",
+            "dshm_list",
+            "dshm_restart",
+            "dshm_search",
+            "dshm_toggle",
+            "dshm_uninstall",
+            "dshm_upgrade",
+            "team_task_create",
+            "team_task_get",
+            "team_task_list",
+            "team_task_update"
+          ],
+          "toolsUnavailable": false
         },
         "hostContract": {
           "checked": 195,
@@ -2399,7 +2411,7 @@
               "state": 2
             },
             {
-              "id": "cb6a70a8",
+              "id": "de6fd5d0",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2410,20 +2422,20 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.3.0"
+    "version": "3.4.0"
   },
   "runtimeEnv": {
     "node": "v22.23.5",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0-alpha.3"
+    "cordis": "4.2.0"
   },
   "subjects": [
     {
       "name": "dsh-m",
-      "version": "0.12.29",
-      "integrity": "sha512-wXY2j6pWHTfgAUAJPMCF5QQJ+dQZSUJrOD9xaRSZINK9LJ0VjFctfK0B87pVmpAAv1d1RvqRIQwMUccbgaIe6g==",
+      "version": "0.12.31",
+      "integrity": "sha512-XeCsVc9P8F+EZvJS8KH3kWyxB5wKeWyIA/iwysTbpH2kbDUn8KWzkycGi4vCYHpPRK2X+BNqfXVc9N6Zw1o9Yg==",
       "resolution": "registry"
     }
   ],
@@ -2454,14 +2466,22 @@
         "disabled": false
       },
       {
-        "id": "cb6a70a8",
+        "id": "de6fd5d0",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
-    "tools": [],
-    "toolsUnavailable": true,
+    "tools": [
+      "dshm_install",
+      "dshm_list",
+      "dshm_restart",
+      "dshm_search",
+      "dshm_toggle",
+      "dshm_uninstall",
+      "dshm_upgrade"
+    ],
+    "toolsUnavailable": false,
     "baseline": "host"
   }
 }

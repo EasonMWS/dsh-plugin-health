@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:22:30.046Z",
+  "generatedAt": "2026-12-14T20:03:37.787Z",
   "hostVersion": "0.2.3-alpha.4",
   "plugin": "dsh-ops@0.5.7",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-TviDRi",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-TviDRi/home",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-vxtJRp",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-vxtJRp/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-12-05T19:22:30.650Z",
-      "durationMs": 232,
+      "startedAt": "2026-12-14T20:03:38.248Z",
+      "durationMs": 170,
       "ok": true,
       "exitCode": 0,
       "signal": null,
@@ -23,33 +23,33 @@
     },
     {
       "name": "install",
-      "startedAt": "2026-12-05T19:22:30.882Z",
-      "durationMs": 3387,
+      "startedAt": "2026-12-14T20:03:38.418Z",
+      "durationMs": 2760,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-ops 0.5.7\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 0\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 2.3s using pnpm v11.7.0\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-ops 0.5.7\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 0\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 2s using pnpm v11.7.0\n",
       "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-05T19:22:34.270Z",
-      "durationMs": 3634,
+      "startedAt": "2026-12-14T20:03:41.180Z",
+      "durationMs": 2614,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:33283/?token=iSLi1eNPHW3gc9P1PHayVLL2S79E6jWd92tTGvRpU9I\n",
+      "stdout": "dsh web: http://127.0.0.1:33017/?token=dfK1bfIFCcPUeb8essRPhr1nS4ukzRGXTbXouHUefEc\n",
       "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0-alpha.3",
+        "hostCordis": "4.2.0",
         "footprint": {
           "entries": [
             {
@@ -1415,14 +1415,19 @@
               "disabled": false
             },
             {
-              "id": "edd6b859",
+              "id": "41019c31",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
-          "tools": [],
-          "toolsUnavailable": true
+          "tools": [
+            "team_task_create",
+            "team_task_get",
+            "team_task_list",
+            "team_task_update"
+          ],
+          "toolsUnavailable": false
         },
         "hostContract": {
           "checked": 195,
@@ -2412,7 +2417,7 @@
               "state": 2
             },
             {
-              "id": "edd6b859",
+              "id": "41019c31",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2423,14 +2428,14 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.3.0"
+    "version": "3.4.0"
   },
   "runtimeEnv": {
     "node": "v22.23.5",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0-alpha.3"
+    "cordis": "4.2.0"
   },
   "subjects": [
     {
@@ -2467,14 +2472,14 @@
         "disabled": false
       },
       {
-        "id": "edd6b859",
+        "id": "41019c31",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
     "tools": [],
-    "toolsUnavailable": true,
+    "toolsUnavailable": false,
     "baseline": "host"
   },
   "bypassed": true,

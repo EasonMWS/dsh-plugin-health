@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:22:01.837Z",
+  "generatedAt": "2026-12-14T20:04:09.220Z",
   "hostVersion": "0.2.3-alpha.4",
   "plugin": "@elvisw/dsh-magic-context@0.18.15",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-zNGhoy",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-zNGhoy/home",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Sm02hf",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Sm02hf/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-12-05T19:22:02.323Z",
-      "durationMs": 170,
+      "startedAt": "2026-12-14T20:04:09.648Z",
+      "durationMs": 152,
       "ok": true,
       "exitCode": 0,
       "signal": null,
@@ -23,33 +23,33 @@
     },
     {
       "name": "install",
-      "startedAt": "2026-12-05T19:22:02.493Z",
-      "durationMs": 2332,
+      "startedAt": "2026-12-14T20:04:09.800Z",
+      "durationMs": 1870,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @elvisw/dsh-magic-context 0.18.15\n\nPackages: +3\n+++\nProgress: resolved 3, reused 0, downloaded 3, added 3, done\nDone in 1.4s using pnpm v11.7.0\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @elvisw/dsh-magic-context 0.18.15\n\nPackages: +3\n+++\nProgress: resolved 3, reused 0, downloaded 3, added 3, done\nDone in 1s using pnpm v11.7.0\n",
       "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-05T19:22:04.839Z",
-      "durationMs": 3084,
+      "startedAt": "2026-12-14T20:04:11.676Z",
+      "durationMs": 3378,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:37959/?token=aK30IAPz1e7NSsLXwQmqXl0QIc35vdvvLTR-B_TltWw\n",
-      "stderr": "(node:2877) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n",
+      "stdout": "dsh web: http://127.0.0.1:38773/?token=745XAK1dToATgr-t5cf_rYxXu_kiTXfOT7hbvmHPlMc\n",
+      "stderr": "(node:2898) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0-alpha.3",
+        "hostCordis": "4.2.0",
         "footprint": {
           "entries": [
             {
@@ -1415,14 +1415,22 @@
               "disabled": false
             },
             {
-              "id": "4990083a",
+              "id": "44c5e6b1",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
-          "tools": [],
-          "toolsUnavailable": true
+          "tools": [
+            "ctx_expand",
+            "ctx_memory",
+            "ctx_reduce",
+            "team_task_create",
+            "team_task_get",
+            "team_task_list",
+            "team_task_update"
+          ],
+          "toolsUnavailable": false
         },
         "hostContract": {
           "checked": 195,
@@ -2412,7 +2420,7 @@
               "state": 2
             },
             {
-              "id": "4990083a",
+              "id": "44c5e6b1",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2423,14 +2431,14 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.3.0"
+    "version": "3.4.0"
   },
   "runtimeEnv": {
     "node": "v22.23.5",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0-alpha.3"
+    "cordis": "4.2.0"
   },
   "subjects": [
     {
@@ -2467,14 +2475,18 @@
         "disabled": false
       },
       {
-        "id": "4990083a",
+        "id": "44c5e6b1",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
-    "tools": [],
-    "toolsUnavailable": true,
+    "tools": [
+      "ctx_expand",
+      "ctx_memory",
+      "ctx_reduce"
+    ],
+    "toolsUnavailable": false,
     "baseline": "host"
   },
   "bypassed": true,

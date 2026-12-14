@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T14:12:56.382Z",
+  "generatedAt": "2026-12-14T20:03:18.686Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-aiyayi@1.29.1",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Xe9x0s",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Xe9x0s/home",
+  "plugin": "dsh-aiyayi@1.32.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-TOxEWZ",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-TOxEWZ/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-07T14:12:56.702Z",
-      "durationMs": 1383,
+      "startedAt": "2026-12-14T20:03:19.063Z",
+      "durationMs": 2179,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-aiyayi 1.29.1\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 690ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Xe9x0s/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-aiyayi 1.32.0\n\nPackages: +11\n+++++++++++\nProgress: resolved 11, reused 1, downloaded 10, added 11, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-aiyayi@1.32.0\nDone in 1.3s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-TOxEWZ/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-07T14:12:58.087Z",
-      "durationMs": 2900,
+      "startedAt": "2026-12-14T20:03:21.245Z",
+      "durationMs": 20452,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:44273/?token=dJFGZOHndl18vBLcnpnaeBjAEbLdD1m8rarAdCWvpyA\n",
+      "stdout": "[aiyayi-dashboard] 未找到面板 server.cjs，跳过自启\n[aiyayi-dashboard] 未找到面板 server.cjs，跳过自启\ndsh web: http://127.0.0.1:37449/?token=4PacYt71VaZGR5vX9kvIXOBDk7aZyC-b4SiD7BFyoc4\n",
       "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0-alpha.3",
+        "hostCordis": "4.2.0",
         "footprint": {
           "entries": [
             {
@@ -1426,14 +1426,25 @@
               "disabled": false
             },
             {
-              "id": "01dfa1ee",
+              "id": "f8b1c175",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
-          "tools": [],
-          "toolsUnavailable": true
+          "tools": [
+            "engine_whoami",
+            "memory_location",
+            "memory_organize",
+            "memory_relocate",
+            "recall",
+            "remember",
+            "team_task_create",
+            "team_task_get",
+            "team_task_list",
+            "team_task_update"
+          ],
+          "toolsUnavailable": false
         },
         "hostContract": {
           "checked": 199,
@@ -2443,7 +2454,7 @@
               "state": 2
             },
             {
-              "id": "01dfa1ee",
+              "id": "f8b1c175",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2454,20 +2465,20 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.3.0"
+    "version": "3.4.0"
   },
   "runtimeEnv": {
     "node": "v22.23.5",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0-alpha.3"
+    "cordis": "4.2.0"
   },
   "subjects": [
     {
       "name": "dsh-aiyayi",
-      "version": "1.29.1",
-      "integrity": "sha512-ja9MLi5UPn8NEfLX8+qigUtqXn/8dRoUPRebNroYS3NA9pdoMrgyuaqX4d632+NPObVrs9t0BfQmyKarAQpTmA==",
+      "version": "1.32.0",
+      "integrity": "sha512-JvJHMVoAk7TamchpABhWeihdPH+wcD6DD75rXQty7JwDQaYNdUig2KyciJc7w9H4KgkrmsM/eQQWTdbe/twxqw==",
       "resolution": "registry"
     }
   ],
@@ -2522,14 +2533,21 @@
         "disabled": false
       },
       {
-        "id": "01dfa1ee",
+        "id": "f8b1c175",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
-    "tools": [],
-    "toolsUnavailable": true,
+    "tools": [
+      "engine_whoami",
+      "memory_location",
+      "memory_organize",
+      "memory_relocate",
+      "recall",
+      "remember"
+    ],
+    "toolsUnavailable": false,
     "baseline": "host"
   }
 }

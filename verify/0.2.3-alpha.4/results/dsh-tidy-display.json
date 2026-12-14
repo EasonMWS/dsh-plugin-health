@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T14:14:16.986Z",
+  "generatedAt": "2026-12-14T20:05:40.602Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-tidy-display@0.9.3",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-AgZLzZ",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-AgZLzZ/home",
+  "plugin": "dsh-tidy-display@0.9.5",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-XjRNBA",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-XjRNBA/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-07T14:14:17.584Z",
-      "durationMs": 3008,
+      "startedAt": "2026-12-14T20:05:41.087Z",
+      "durationMs": 3401,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-tidy-display 0.9.3\n\nPackages: +79\n+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 79, reused 3, downloaded 68, added 6\nProgress: resolved 79, reused 3, downloaded 76, added 79, done\nDone in 2s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-AgZLzZ/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-tidy-display 0.9.5\n\nPackages: +79\n+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 79, reused 41, downloaded 36, added 76\nProgress: resolved 79, reused 41, downloaded 38, added 79, done\nDone in 2.1s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-XjRNBA/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-07T14:14:20.628Z",
-      "durationMs": 3118,
+      "startedAt": "2026-12-14T20:05:44.522Z",
+      "durationMs": 3743,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "[my-plugins/dsh-tidy-display] loaded\ndsh web: http://127.0.0.1:45637/?token=nvTakQ6LUfzOYKuEkmcGOjO2jb1l-Uwq2Rp8hsZRkY4\n",
+      "stdout": "[my-plugins/dsh-tidy-display] loaded\ndsh web: http://127.0.0.1:38013/?token=VfCdItHtgjh4Bjg63a_Vfzy5aWemqZlzHqxb5Vfq5Zs\n",
       "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0-alpha.3",
+        "hostCordis": "4.2.0",
         "footprint": {
           "entries": [
             {
@@ -1402,14 +1402,19 @@
               "disabled": false
             },
             {
-              "id": "2ba4097d",
+              "id": "8515ff1a",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
-          "tools": [],
-          "toolsUnavailable": true
+          "tools": [
+            "team_task_create",
+            "team_task_get",
+            "team_task_list",
+            "team_task_update"
+          ],
+          "toolsUnavailable": false
         },
         "hostContract": {
           "checked": 195,
@@ -2399,7 +2404,7 @@
               "state": 2
             },
             {
-              "id": "2ba4097d",
+              "id": "8515ff1a",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2410,20 +2415,20 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.3.0"
+    "version": "3.4.0"
   },
   "runtimeEnv": {
     "node": "v22.23.5",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0-alpha.3"
+    "cordis": "4.2.0"
   },
   "subjects": [
     {
       "name": "dsh-tidy-display",
-      "version": "0.9.3",
-      "integrity": "sha512-NgrA/n7yAPxzx4DEyqWGaRm31oswjpei1JRiWS/WUZylRpQMEjAiCESbbbB1tUO3JqH3lvoUx0vLbgHlyTEwrw==",
+      "version": "0.9.5",
+      "integrity": "sha512-10sNJn1qvpxVzmFj8QsRVttV5rZZ9uma6owU4P6b5wubieI03L6udOk4k1dO1spPsfnUf02gj95/DbQzPHeE9Q==",
       "resolution": "registry"
     }
   ],
@@ -2454,14 +2459,14 @@
         "disabled": false
       },
       {
-        "id": "2ba4097d",
+        "id": "8515ff1a",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
     "tools": [],
-    "toolsUnavailable": true,
+    "toolsUnavailable": false,
     "baseline": "host"
   }
 }

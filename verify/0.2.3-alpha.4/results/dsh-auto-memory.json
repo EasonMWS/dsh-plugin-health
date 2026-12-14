@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T14:13:22.903Z",
+  "generatedAt": "2026-12-14T20:03:21.185Z",
   "hostVersion": "0.2.3-alpha.4",
   "plugin": "dsh-auto-memory@1.13.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-FtOcIA",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-FtOcIA/home",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-xLNmu3",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-xLNmu3/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-07T14:13:23.302Z",
-      "durationMs": 1328,
+      "startedAt": "2026-12-14T20:03:21.521Z",
+      "durationMs": 1217,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-auto-memory 1.13.0\n\nPackages: +5\n+++++\nProgress: resolved 5, reused 3, downloaded 2, added 5, done\nDone in 667ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-FtOcIA/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-auto-memory 1.13.0\n\nPackages: +5\n+++++\nProgress: resolved 5, reused 5, downloaded 0, added 5, done\nDone in 536ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-xLNmu3/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-07T14:13:24.656Z",
-      "durationMs": 2998,
+      "startedAt": "2026-12-14T20:03:22.740Z",
+      "durationMs": 2517,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:40303/?token=3NIwtfUywI8e0ud7fiLfR_Ts2UAQHYvhm5stky_keGk\n",
+      "stdout": "dsh web: http://127.0.0.1:34271/?token=0RwWdPQFqdbLRc4fAyXSO1mpQWMpVMBhbm4NJdZZuX0\n",
       "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0-alpha.3",
+        "hostCordis": "4.2.0",
         "footprint": {
           "entries": [
             {
@@ -1402,14 +1402,26 @@
               "disabled": false
             },
             {
-              "id": "f851564b",
+              "id": "aa7efc99",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
-          "tools": [],
-          "toolsUnavailable": true
+          "tools": [
+            "memory_delete",
+            "memory_delete_all",
+            "memory_list",
+            "memory_prune",
+            "memory_read",
+            "memory_search",
+            "memory_write",
+            "team_task_create",
+            "team_task_get",
+            "team_task_list",
+            "team_task_update"
+          ],
+          "toolsUnavailable": false
         },
         "hostContract": {
           "checked": 195,
@@ -2399,7 +2411,7 @@
               "state": 2
             },
             {
-              "id": "f851564b",
+              "id": "aa7efc99",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2410,14 +2422,14 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.3.0"
+    "version": "3.4.0"
   },
   "runtimeEnv": {
     "node": "v22.23.5",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0-alpha.3"
+    "cordis": "4.2.0"
   },
   "subjects": [
     {
@@ -2454,14 +2466,22 @@
         "disabled": false
       },
       {
-        "id": "f851564b",
+        "id": "aa7efc99",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
-    "tools": [],
-    "toolsUnavailable": true,
+    "tools": [
+      "memory_delete",
+      "memory_delete_all",
+      "memory_list",
+      "memory_prune",
+      "memory_read",
+      "memory_search",
+      "memory_write"
+    ],
+    "toolsUnavailable": false,
     "baseline": "host"
   }
 }

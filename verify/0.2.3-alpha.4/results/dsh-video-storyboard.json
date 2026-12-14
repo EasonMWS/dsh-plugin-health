@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:23:19.975Z",
+  "generatedAt": "2026-12-14T20:05:14.080Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-video-storyboard@0.8.3",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-04pUkl",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-04pUkl/home",
+  "plugin": "dsh-video-storyboard@0.9.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-KRXUOt",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-KRXUOt/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-05T19:23:20.427Z",
-      "durationMs": 1822,
+      "startedAt": "2026-12-14T20:05:14.576Z",
+      "durationMs": 1842,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-video-storyboard 0.8.3\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 901ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-04pUkl/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-video-storyboard 0.9.0\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 946ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-KRXUOt/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-05T19:23:22.251Z",
-      "durationMs": 3395,
+      "startedAt": "2026-12-14T20:05:16.420Z",
+      "durationMs": 3059,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:37779/?token=f-bMw56LWHMY45zVlpP8Odp1NO7vTQHlmOmJRhUI6mQ\n",
+      "stdout": "dsh web: http://127.0.0.1:34647/?token=-DnrFnQmMAFjvNkzVhyPNLsLtaGVs9zotzFZdeArbcs\n",
       "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0-alpha.3",
+        "hostCordis": "4.2.0",
         "footprint": {
           "entries": [
             {
@@ -1402,14 +1402,28 @@
               "disabled": false
             },
             {
-              "id": "3bf78883",
+              "id": "d7e78190",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
-          "tools": [],
-          "toolsUnavailable": true
+          "tools": [
+            "team_task_create",
+            "team_task_get",
+            "team_task_list",
+            "team_task_update",
+            "video_danmaku",
+            "video_help",
+            "video_index",
+            "video_locate",
+            "video_probe",
+            "video_storyboard",
+            "video_storyboard_settings",
+            "video_subtitles",
+            "video_zoom"
+          ],
+          "toolsUnavailable": false
         },
         "hostContract": {
           "checked": 195,
@@ -2399,7 +2413,7 @@
               "state": 2
             },
             {
-              "id": "3bf78883",
+              "id": "d7e78190",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2410,20 +2424,20 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.3.0"
+    "version": "3.4.0"
   },
   "runtimeEnv": {
     "node": "v22.23.5",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0-alpha.3"
+    "cordis": "4.2.0"
   },
   "subjects": [
     {
       "name": "dsh-video-storyboard",
-      "version": "0.8.3",
-      "integrity": "sha512-7CAc1BqGiUXjdtjfwaDiGGM18QFTJYp+fUf6A+0L6S7CW+JT88T4qh85pG+J8pfjovzBHjIoj7ugJgMZ01qf6A==",
+      "version": "0.9.0",
+      "integrity": "sha512-pwmhvdqOyHCV841rZCFauFerS9Sof6n8o+FdhjjsKG5U07+ShZGa1M8HsQn+IrhWJZaYZkqLD/ySv7Ad+vICHQ==",
       "resolution": "registry"
     }
   ],
@@ -2454,14 +2468,24 @@
         "disabled": false
       },
       {
-        "id": "3bf78883",
+        "id": "d7e78190",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
-    "tools": [],
-    "toolsUnavailable": true,
+    "tools": [
+      "video_danmaku",
+      "video_help",
+      "video_index",
+      "video_locate",
+      "video_probe",
+      "video_storyboard",
+      "video_storyboard_settings",
+      "video_subtitles",
+      "video_zoom"
+    ],
+    "toolsUnavailable": false,
     "baseline": "host"
   }
 }

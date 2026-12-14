@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:21:31.745Z",
+  "generatedAt": "2026-12-14T20:03:57.238Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "@changfenhuang/dsh-genui@0.17.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-6hKQ8a",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-6hKQ8a/home",
+  "plugin": "@changfenhuang/dsh-genui@0.18.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-v4LhnH",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-v4LhnH/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-05T19:21:32.042Z",
-      "durationMs": 1779,
+      "startedAt": "2026-12-14T20:03:57.765Z",
+      "durationMs": 3103,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @changfenhuang/dsh-genui 0.17.0\n\nPackages: +41\n+++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 41, reused 0, downloaded 41, added 41, done\nDone in 1.1s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-6hKQ8a/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @changfenhuang/dsh-genui 0.18.0\n\nPackages: +41\n+++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 41, reused 2, downloaded 24, added 2\nProgress: resolved 41, reused 2, downloaded 39, added 41, done\nDone in 2.1s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-v4LhnH/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-05T19:21:33.842Z",
-      "durationMs": 2133,
+      "startedAt": "2026-12-14T20:04:00.893Z",
+      "durationMs": 3891,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:37357/?token=pld8w2Ezs-bePzO2wkE1bfXBXJeq9OE5-CsEe2XL2IQ\n",
+      "stdout": "dsh web: http://127.0.0.1:35031/?token=badYlqH2waT9ufprZO0gMiSroyjbpVavrpcwI-bvz6w\n",
       "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0-alpha.3",
+        "hostCordis": "4.2.0",
         "footprint": {
           "entries": [
             {
@@ -1402,14 +1402,21 @@
               "disabled": false
             },
             {
-              "id": "6f0dea2c",
+              "id": "44d621a7",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
-          "tools": [],
-          "toolsUnavailable": true
+          "tools": [
+            "render_ui",
+            "team_task_create",
+            "team_task_get",
+            "team_task_list",
+            "team_task_update",
+            "validate_dsh_ui"
+          ],
+          "toolsUnavailable": false
         },
         "hostContract": {
           "checked": 195,
@@ -2399,7 +2406,7 @@
               "state": 2
             },
             {
-              "id": "6f0dea2c",
+              "id": "44d621a7",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2410,20 +2417,20 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.3.0"
+    "version": "3.4.0"
   },
   "runtimeEnv": {
     "node": "v22.23.5",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0-alpha.3"
+    "cordis": "4.2.0"
   },
   "subjects": [
     {
       "name": "@changfenhuang/dsh-genui",
-      "version": "0.17.0",
-      "integrity": "sha512-NNQLGhGurdXEIS187IES7XKqt/XiyCeO+Or/9WGYGEyG+MH+oip4K06EbECHIDafIWzV00fmsPVl10tS877M5g==",
+      "version": "0.18.0",
+      "integrity": "sha512-RRspXt4t8HBI3W5bNSZ9Q4aoFCtmTgAJwMiglnZmE2946JmMRXlNNGmlZmka3FgoYe63kQSiwBTc7JzSD4JHnQ==",
       "resolution": "registry"
     }
   ],
@@ -2454,14 +2461,17 @@
         "disabled": false
       },
       {
-        "id": "6f0dea2c",
+        "id": "44d621a7",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
-    "tools": [],
-    "toolsUnavailable": true,
+    "tools": [
+      "render_ui",
+      "validate_dsh_ui"
+    ],
+    "toolsUnavailable": false,
     "baseline": "host"
   }
 }

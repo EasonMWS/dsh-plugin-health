@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T14:13:54.126Z",
+  "generatedAt": "2026-12-14T20:05:03.776Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-opencode-go@0.5.6",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-QcvhtS",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-QcvhtS/home",
+  "plugin": "dsh-opencode-go@0.6.3",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-pHm1gJ",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-pHm1gJ/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-07T14:13:54.505Z",
-      "durationMs": 2477,
+      "startedAt": "2026-12-14T20:05:04.246Z",
+      "durationMs": 3586,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-opencode-go 0.5.6\n\nPackages: +9\n+++++++++\nProgress: resolved 20, reused 0, downloaded 8, added 7\nProgress: resolved 20, reused 0, downloaded 9, added 9, done\nDone in 1.8s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-QcvhtS/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-opencode-go 0.6.3\n\nPackages: +9\n+++++++++\nProgress: resolved 20, reused 0, downloaded 6, added 6\nProgress: resolved 20, reused 0, downloaded 9, added 9, done\nDone in 2.5s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-pHm1gJ/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-07T14:13:56.991Z",
-      "durationMs": 2856,
+      "startedAt": "2026-12-14T20:05:07.845Z",
+      "durationMs": 3256,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:36141/?token=XgOUO079_rbkbn5PxDPwFYlxzJY-kASGCrm3Kpw9Css\n",
+      "stdout": "dsh web: http://127.0.0.1:44325/?token=kAf7_wgesewwYnRNZ8DKfWgwC7KfjNMLx36qrdUtviY\n",
       "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0-alpha.3",
+        "hostCordis": "4.2.0",
         "footprint": {
           "entries": [
             {
@@ -1402,14 +1402,19 @@
               "disabled": false
             },
             {
-              "id": "30f85e44",
+              "id": "dd8f59b0",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
-          "tools": [],
-          "toolsUnavailable": true
+          "tools": [
+            "team_task_create",
+            "team_task_get",
+            "team_task_list",
+            "team_task_update"
+          ],
+          "toolsUnavailable": false
         },
         "hostContract": {
           "checked": 195,
@@ -2399,7 +2404,7 @@
               "state": 2
             },
             {
-              "id": "30f85e44",
+              "id": "dd8f59b0",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2410,20 +2415,20 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.3.0"
+    "version": "3.4.0"
   },
   "runtimeEnv": {
     "node": "v22.23.5",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0-alpha.3"
+    "cordis": "4.2.0"
   },
   "subjects": [
     {
       "name": "dsh-opencode-go",
-      "version": "0.5.6",
-      "integrity": "sha512-Fx7N4veEFXVcSA6zvQVwc/Uxmo8GbKRPeu7mo8HNjpD2gKU7ISlwHpy9SAv3u0E73U2zPQUuAahetdsflAEhjw==",
+      "version": "0.6.3",
+      "integrity": "sha512-I5WUrXzRK7hUYM4bwTBTLEsyAFo7Y+pditBjyczICySKl7ZceOnk02L4SYo6XlHLAZBflWXgD+ZBo5t5hAgV2Q==",
       "resolution": "registry"
     }
   ],
@@ -2454,14 +2459,14 @@
         "disabled": false
       },
       {
-        "id": "30f85e44",
+        "id": "dd8f59b0",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
     "tools": [],
-    "toolsUnavailable": true,
+    "toolsUnavailable": false,
     "baseline": "host"
   }
 }

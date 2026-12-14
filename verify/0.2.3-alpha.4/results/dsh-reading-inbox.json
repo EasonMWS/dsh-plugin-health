@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:22:22.312Z",
+  "generatedAt": "2026-12-14T20:04:11.535Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-reading-inbox@0.143.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-6R2Qmz",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-6R2Qmz/home",
+  "plugin": "dsh-reading-inbox@0.149.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-9VpB77",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-9VpB77/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-05T19:22:22.829Z",
-      "durationMs": 2677,
+      "startedAt": "2026-12-14T20:04:11.869Z",
+      "durationMs": 2245,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-reading-inbox 0.143.0\n\nPackages: +58\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 58, reused 5, downloaded 53, added 58, done\nDone in 1.6s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-6R2Qmz/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-reading-inbox 0.149.0\n\nPackages: +59\n+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 59, reused 6, downloaded 53, added 59, done\nDone in 1.5s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-9VpB77/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-05T19:22:25.527Z",
-      "durationMs": 3907,
+      "startedAt": "2026-12-14T20:04:14.123Z",
+      "durationMs": 3146,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:36755/?token=_uQi6BzgcH7PpoY5BQC5YCzRRXSDVJxPrv9HBhlViHs\n",
+      "stdout": "dsh web: http://127.0.0.1:36553/?token=ZOZqxspq16utZkaqxfIjcMK85M0fiLP7gSKgt-iPPNs\n",
       "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0-alpha.3",
+        "hostCordis": "4.2.0",
         "footprint": {
           "entries": [
             {
@@ -1402,14 +1402,47 @@
               "disabled": false
             },
             {
-              "id": "5e9c1d8c",
+              "id": "bc5254a2",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
-          "tools": [],
-          "toolsUnavailable": true
+          "tools": [
+            "reading_answer",
+            "reading_audit",
+            "reading_bulk",
+            "reading_clip",
+            "reading_collections",
+            "reading_digest",
+            "reading_enrich",
+            "reading_evidence",
+            "reading_export",
+            "reading_feeds",
+            "reading_highlight",
+            "reading_import",
+            "reading_import_feed",
+            "reading_links",
+            "reading_list",
+            "reading_note",
+            "reading_read",
+            "reading_repair",
+            "reading_report",
+            "reading_rules",
+            "reading_save_text",
+            "reading_search",
+            "reading_stats",
+            "reading_tags",
+            "reading_translate",
+            "reading_trash",
+            "reading_update",
+            "reading_views",
+            "team_task_create",
+            "team_task_get",
+            "team_task_list",
+            "team_task_update"
+          ],
+          "toolsUnavailable": false
         },
         "hostContract": {
           "checked": 195,
@@ -2399,7 +2432,7 @@
               "state": 2
             },
             {
-              "id": "5e9c1d8c",
+              "id": "bc5254a2",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2410,20 +2443,20 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.3.0"
+    "version": "3.4.0"
   },
   "runtimeEnv": {
     "node": "v22.23.5",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0-alpha.3"
+    "cordis": "4.2.0"
   },
   "subjects": [
     {
       "name": "dsh-reading-inbox",
-      "version": "0.143.0",
-      "integrity": "sha512-EiJjyZsaUoTbMzZchwmzNEFnxggSQawZoKSSqM3i1gxt+Wn0emjC9hPAc03pSoQguJC/74x7M1pgqtTrULFB0A==",
+      "version": "0.149.0",
+      "integrity": "sha512-GS+kQAXXYFxOCfYK7IsBjC8fAEKryaZRsFPWLxIqZoaTGt+MDfPvegqdlZ0rKLP8RXhDMHHH2kuXQWhhpZ4qlA==",
       "resolution": "registry"
     }
   ],
@@ -2454,14 +2487,43 @@
         "disabled": false
       },
       {
-        "id": "5e9c1d8c",
+        "id": "bc5254a2",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
-    "tools": [],
-    "toolsUnavailable": true,
+    "tools": [
+      "reading_answer",
+      "reading_audit",
+      "reading_bulk",
+      "reading_clip",
+      "reading_collections",
+      "reading_digest",
+      "reading_enrich",
+      "reading_evidence",
+      "reading_export",
+      "reading_feeds",
+      "reading_highlight",
+      "reading_import",
+      "reading_import_feed",
+      "reading_links",
+      "reading_list",
+      "reading_note",
+      "reading_read",
+      "reading_repair",
+      "reading_report",
+      "reading_rules",
+      "reading_save_text",
+      "reading_search",
+      "reading_stats",
+      "reading_tags",
+      "reading_translate",
+      "reading_trash",
+      "reading_update",
+      "reading_views"
+    ],
+    "toolsUnavailable": false,
     "baseline": "host"
   }
 }

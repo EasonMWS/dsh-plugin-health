@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T14:13:45.052Z",
+  "generatedAt": "2026-12-14T20:04:20.388Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-mnemon@0.5.61",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-fMZdsi",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-fMZdsi/home",
+  "plugin": "dsh-mnemon@0.5.68",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-mBEZsn",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-mBEZsn/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-07T14:13:45.470Z",
-      "durationMs": 2044,
+      "startedAt": "2026-12-14T20:04:20.877Z",
+      "durationMs": 2048,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-mnemon 0.5.61\n\nPackages: +25\n+++++++++++++++++++++++++\nProgress: resolved 25, reused 4, downloaded 21, added 25, done\nDone in 1.2s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-fMZdsi/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-mnemon 0.5.68\n\nPackages: +25\n+++++++++++++++++++++++++\nProgress: resolved 25, reused 5, downloaded 20, added 25, done\nDone in 1.1s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-mBEZsn/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-07T14:13:47.540Z",
-      "durationMs": 3472,
+      "startedAt": "2026-12-14T20:04:22.934Z",
+      "durationMs": 3742,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:42207/?token=uGCwh9GYIeIz8yPDGy2kB-dSeaJT4Jqv7B9gU0KHKeI\n",
+      "stdout": "dsh web: http://127.0.0.1:32981/?token=Ux7GbC_fp1UGtFh6n7_-5l6_xOkZ_Wqg-ProubAjdUI\n",
       "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0-alpha.3",
+        "hostCordis": "4.2.0",
         "footprint": {
           "entries": [
             {
@@ -1462,14 +1462,36 @@
               "disabled": true
             },
             {
-              "id": "98b0885c",
+              "id": "1f59cf41",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
-          "tools": [],
-          "toolsUnavailable": true
+          "tools": [
+            "mnemon_document_create",
+            "mnemon_document_manage",
+            "mnemon_document_search",
+            "mnemon_forget",
+            "mnemon_link",
+            "mnemon_memory_bodies",
+            "mnemon_memory_body_create",
+            "mnemon_memory_body_merge",
+            "mnemon_memory_body_update",
+            "mnemon_recall",
+            "mnemon_related",
+            "mnemon_remember",
+            "mnemon_runtime_memory",
+            "mnemon_status",
+            "mnemon_subagent_result",
+            "mnemon_view_action",
+            "mnemon_view_route",
+            "team_task_create",
+            "team_task_get",
+            "team_task_list",
+            "team_task_update"
+          ],
+          "toolsUnavailable": false
         },
         "hostContract": {
           "checked": 195,
@@ -2489,7 +2511,7 @@
               "state": 2
             },
             {
-              "id": "98b0885c",
+              "id": "1f59cf41",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2500,20 +2522,20 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.3.0"
+    "version": "3.4.0"
   },
   "runtimeEnv": {
     "node": "v22.23.5",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0-alpha.3"
+    "cordis": "4.2.0"
   },
   "subjects": [
     {
       "name": "dsh-mnemon",
-      "version": "0.5.61",
-      "integrity": "sha512-gguJl3yZw0+ku1a+hBRhsS51A6r4AKVlnHJTdrokQz/MGqHn6KoRLyFtLFh9gvFq7mk/LkLZKbbGzKJb48O4KA==",
+      "version": "0.5.68",
+      "integrity": "sha512-MBAH8sysKVkC3jLs3BRtqWpQEH7/Cpa0MprY/ier1zE8Ktwb2rX97jDqA2kYnbIczYNl6rSdEzbAP54b0dae+A==",
       "resolution": "registry"
     }
   ],
@@ -2604,14 +2626,32 @@
         "disabled": true
       },
       {
-        "id": "98b0885c",
+        "id": "1f59cf41",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
-    "tools": [],
-    "toolsUnavailable": true,
+    "tools": [
+      "mnemon_document_create",
+      "mnemon_document_manage",
+      "mnemon_document_search",
+      "mnemon_forget",
+      "mnemon_link",
+      "mnemon_memory_bodies",
+      "mnemon_memory_body_create",
+      "mnemon_memory_body_merge",
+      "mnemon_memory_body_update",
+      "mnemon_recall",
+      "mnemon_related",
+      "mnemon_remember",
+      "mnemon_runtime_memory",
+      "mnemon_status",
+      "mnemon_subagent_result",
+      "mnemon_view_action",
+      "mnemon_view_route"
+    ],
+    "toolsUnavailable": false,
     "baseline": "host"
   }
 }

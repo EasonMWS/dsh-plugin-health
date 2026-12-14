@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:22:26.129Z",
+  "generatedAt": "2026-12-14T20:04:19.660Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-meme@0.1.86",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-8UtJtX",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-8UtJtX/home",
+  "plugin": "dsh-meme@0.2.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-GuyuLa",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-GuyuLa/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-05T19:22:26.537Z",
-      "durationMs": 2263,
+      "startedAt": "2026-12-14T20:04:20.089Z",
+      "durationMs": 2500,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-meme 0.1.86\n\nPackages: +7\n+++++++\nProgress: resolved 33, reused 1, downloaded 6, added 7, done\nDone in 1.1s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-8UtJtX/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-meme 0.2.0\n\nPackages: +7\n+++++++\nProgress: resolved 33, reused 1, downloaded 6, added 7, done\nDone in 1.4s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-GuyuLa/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-05T19:22:28.812Z",
-      "durationMs": 3127,
+      "startedAt": "2026-12-14T20:04:22.616Z",
+      "durationMs": 3001,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "[dsh-expression] 管理 API: /dsh-memes-api , 管理面板: /memes-panel , 小图 CSS 已注入(160px)\n[dsh-expression] send_meme 已注册(Web通道+OneBot,/dsh-memes)\ndsh web: http://127.0.0.1:44293/?token=lvRGo1u9qGECve_KyQGW3af4iqHur3bDbJeH7G0CCzM\n",
-      "stderr": "(node:4404) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n",
+      "stdout": "[dsh-expression] 管理 API: /dsh-memes-api , 管理面板: /memes-panel , 小图 CSS 已注入(160px)\n[dsh-expression] send_meme 已注册(Web通道+OneBot,/dsh-memes,远程出图=auto)\ndsh web: http://127.0.0.1:39217/?token=tTenKaJhhtAfS40FXnuR2oZNs3971RMVv944FVmGdu8\n",
+      "stderr": "(node:4127) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0-alpha.3",
+        "hostCordis": "4.2.0",
         "footprint": {
           "entries": [
             {
@@ -1402,14 +1402,23 @@
               "disabled": false
             },
             {
-              "id": "8e4678c3",
+              "id": "46c7fc18",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
-          "tools": [],
-          "toolsUnavailable": true
+          "tools": [
+            "learn_meme",
+            "meme_list",
+            "meme_update",
+            "send_meme",
+            "team_task_create",
+            "team_task_get",
+            "team_task_list",
+            "team_task_update"
+          ],
+          "toolsUnavailable": false
         },
         "hostContract": {
           "checked": 195,
@@ -2399,7 +2408,7 @@
               "state": 2
             },
             {
-              "id": "8e4678c3",
+              "id": "46c7fc18",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2410,20 +2419,20 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.3.0"
+    "version": "3.4.0"
   },
   "runtimeEnv": {
     "node": "v22.23.5",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0-alpha.3"
+    "cordis": "4.2.0"
   },
   "subjects": [
     {
       "name": "dsh-meme",
-      "version": "0.1.86",
-      "integrity": "sha512-bdKgRvpxBBNEfUCg3hE6Bka9U/HymZAFbdMvwRmoLj29LDgUOJ4QjPprj/E7CqT1mA3hGjsocwRd9aXvDYPyIQ==",
+      "version": "0.2.0",
+      "integrity": "sha512-8brAW1H/RkSrPuyFFyv9vPsN2kSVss7K4z3SAc8X7aX7R/LclKv27pjyySCX7JsIoBcOLM5O893ZVjfPFeKUBA==",
       "resolution": "registry"
     }
   ],
@@ -2454,14 +2463,19 @@
         "disabled": false
       },
       {
-        "id": "8e4678c3",
+        "id": "46c7fc18",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
-    "tools": [],
-    "toolsUnavailable": true,
+    "tools": [
+      "learn_meme",
+      "meme_list",
+      "meme_update",
+      "send_meme"
+    ],
+    "toolsUnavailable": false,
     "baseline": "host"
   }
 }

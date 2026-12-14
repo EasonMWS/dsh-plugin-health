@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T14:13:15.853Z",
+  "generatedAt": "2026-12-14T20:04:17.011Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-session-superagent@2.0.117",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-TwEs0p",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-TwEs0p/home",
+  "plugin": "dsh-session-superagent@2.0.126",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-aYV4hg",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-aYV4hg/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-07T14:13:16.204Z",
-      "durationMs": 1405,
+      "startedAt": "2026-12-14T20:04:17.382Z",
+      "durationMs": 1980,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-session-superagent 2.0.117\n\nPackages: +5\n+++++\nProgress: resolved 5, reused 3, downloaded 2, added 5, done\nDone in 710ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-TwEs0p/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-session-superagent 2.0.126\n\nPackages: +5\n+++++\nProgress: resolved 5, reused 3, downloaded 2, added 5, done\nDone in 1.2s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-aYV4hg/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-07T14:13:17.613Z",
-      "durationMs": 2530,
+      "startedAt": "2026-12-14T20:04:19.364Z",
+      "durationMs": 3155,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:32957/?token=A2mFVukHxvb1lz-8AHKR3kgattIuXfT4a-Il0qvT0xE\n",
+      "stdout": "dsh web: http://127.0.0.1:33787/?token=qZFdsMSmbY5rrK2hjLkc98o8k_qEJx5Qd0UV6yqFTqw\n",
       "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0-alpha.3",
+        "hostCordis": "4.2.0",
         "footprint": {
           "entries": [
             {
@@ -1408,14 +1408,35 @@
               "disabled": false
             },
             {
-              "id": "a29096d6",
+              "id": "827b562f",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
-          "tools": [],
-          "toolsUnavailable": true
+          "tools": [
+            "github",
+            "hub_inbox",
+            "hub_route",
+            "repo_here",
+            "sat_presets",
+            "session_create",
+            "team_task_create",
+            "team_task_get",
+            "team_task_list",
+            "team_task_update",
+            "watch_ack",
+            "watch_doctor",
+            "watch_pr_ack",
+            "watch_pr_start",
+            "watch_pr_status",
+            "watch_pr_stop",
+            "watch_start",
+            "watch_status",
+            "watch_stop",
+            "watch_trace"
+          ],
+          "toolsUnavailable": false
         },
         "hostContract": {
           "checked": 196,
@@ -2410,7 +2431,7 @@
               "state": 2
             },
             {
-              "id": "a29096d6",
+              "id": "827b562f",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2421,20 +2442,20 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.3.0"
+    "version": "3.4.0"
   },
   "runtimeEnv": {
     "node": "v22.23.5",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0-alpha.3"
+    "cordis": "4.2.0"
   },
   "subjects": [
     {
       "name": "dsh-session-superagent",
-      "version": "2.0.117",
-      "integrity": "sha512-H+lOQgQzzCyPE4C2NmkPt0x5V04CEi2jMhxvD9YmsMS0Ws8rI6+CMNK6n5SN8Eo35mH56Zcz/A1ldSUSg8sJJw==",
+      "version": "2.0.126",
+      "integrity": "sha512-7rH3uS+met4OgS00jgzExrQgFzuRxGmCC+nqtSwX7zZpsBet8rzAojD530+jkwUSaJ2P0/YC4t6uD7zAwDM1MA==",
       "resolution": "registry"
     }
   ],
@@ -2471,14 +2492,31 @@
         "disabled": false
       },
       {
-        "id": "a29096d6",
+        "id": "827b562f",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
-    "tools": [],
-    "toolsUnavailable": true,
+    "tools": [
+      "github",
+      "hub_inbox",
+      "hub_route",
+      "repo_here",
+      "sat_presets",
+      "session_create",
+      "watch_ack",
+      "watch_doctor",
+      "watch_pr_ack",
+      "watch_pr_start",
+      "watch_pr_status",
+      "watch_pr_stop",
+      "watch_start",
+      "watch_status",
+      "watch_stop",
+      "watch_trace"
+    ],
+    "toolsUnavailable": false,
     "baseline": "host"
   }
 }

@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:22:57.210Z",
+  "generatedAt": "2026-12-14T20:04:13.651Z",
   "hostVersion": "0.2.3-alpha.4",
   "plugin": "dsh-find-plugin@0.4.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-StP9SK",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-StP9SK/home",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-WfM5ED",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-WfM5ED/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-12-05T19:22:57.559Z",
-      "durationMs": 126,
+      "startedAt": "2026-12-14T20:04:14.054Z",
+      "durationMs": 155,
       "ok": true,
       "exitCode": 0,
       "signal": null,
@@ -23,33 +23,33 @@
     },
     {
       "name": "install",
-      "startedAt": "2026-12-05T19:22:57.685Z",
-      "durationMs": 1335,
+      "startedAt": "2026-12-14T20:04:14.230Z",
+      "durationMs": 1487,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-find-plugin 0.4.0\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 643ms using pnpm v11.7.0\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-find-plugin 0.4.0\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 614ms using pnpm v11.7.0\n",
       "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-05T19:22:59.022Z",
-      "durationMs": 2541,
+      "startedAt": "2026-12-14T20:04:15.720Z",
+      "durationMs": 2711,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:43279/?token=1ZaVFrLVv5hpOcHttro6zWZOsODP9JPad3FRVjof2-o\n",
+      "stdout": "dsh web: http://127.0.0.1:38409/?token=UylmuD0h5WmNx6MroTIuCzR1HGBcs8mR8scOWKjfgdY\n",
       "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0-alpha.3",
+        "hostCordis": "4.2.0",
         "footprint": {
           "entries": [
             {
@@ -1415,14 +1415,20 @@
               "disabled": false
             },
             {
-              "id": "14f70fd7",
+              "id": "271a4b71",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
-          "tools": [],
-          "toolsUnavailable": true
+          "tools": [
+            "find_dsh_plugin",
+            "team_task_create",
+            "team_task_get",
+            "team_task_list",
+            "team_task_update"
+          ],
+          "toolsUnavailable": false
         },
         "hostContract": {
           "checked": 195,
@@ -2412,7 +2418,7 @@
               "state": 2
             },
             {
-              "id": "14f70fd7",
+              "id": "271a4b71",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2423,14 +2429,14 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.3.0"
+    "version": "3.4.0"
   },
   "runtimeEnv": {
     "node": "v22.23.5",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0-alpha.3"
+    "cordis": "4.2.0"
   },
   "subjects": [
     {
@@ -2467,14 +2473,16 @@
         "disabled": false
       },
       {
-        "id": "14f70fd7",
+        "id": "271a4b71",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
-    "tools": [],
-    "toolsUnavailable": true,
+    "tools": [
+      "find_dsh_plugin"
+    ],
+    "toolsUnavailable": false,
     "baseline": "host"
   },
   "bypassed": true,

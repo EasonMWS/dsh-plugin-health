@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:23:06.041Z",
+  "generatedAt": "2026-12-14T20:04:23.291Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-mcp-connector@0.2.125",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-qTh90X",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-qTh90X/home",
+  "plugin": "dsh-mcp-connector@0.2.129",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-mKD9UM",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-mKD9UM/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-05T19:23:06.406Z",
-      "durationMs": 1609,
+      "startedAt": "2026-12-14T20:04:23.672Z",
+      "durationMs": 2002,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-mcp-connector 0.2.125\n\nPackages: +9\n+++++++++\nProgress: resolved 9, reused 1, downloaded 8, added 9, done\nDone in 862ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-qTh90X/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-mcp-connector 0.2.129\n\nPackages: +9\n+++++++++\nProgress: resolved 9, reused 1, downloaded 8, added 9, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-mcp-connector@0.2.129\nDone in 1.2s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-mKD9UM/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-05T19:23:08.020Z",
-      "durationMs": 1928,
+      "startedAt": "2026-12-14T20:04:25.679Z",
+      "durationMs": 2459,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:39751/?token=taRNaZD7ZP7ipqnTHeluQOrnkPsDI-bwOJveNONR7q8\n",
+      "stdout": "dsh web: http://127.0.0.1:33379/?token=ZhRaXn7wYq1aSymofUdvHoS-tW482DZyAYYI0xN57p8\n",
       "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0-alpha.3",
+        "hostCordis": "4.2.0",
         "footprint": {
           "entries": [
             {
@@ -1402,14 +1402,44 @@
               "disabled": false
             },
             {
-              "id": "da760144",
+              "id": "12f804b9",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
-          "tools": [],
-          "toolsUnavailable": true
+          "tools": [
+            "mcp_connector_catalog",
+            "mcp_connector_configure",
+            "mcp_connector_connect",
+            "mcp_connector_disconnect",
+            "mcp_connector_export_config",
+            "mcp_connector_get_editable_config",
+            "mcp_connector_health_check",
+            "mcp_connector_import_json",
+            "mcp_connector_install_from_url",
+            "mcp_connector_migrate_legacy",
+            "mcp_connector_migration_preview",
+            "mcp_connector_policy",
+            "mcp_connector_publish",
+            "mcp_connector_reconfigure",
+            "mcp_connector_reconnect",
+            "mcp_connector_refresh_catalog",
+            "mcp_connector_rename",
+            "mcp_connector_scope",
+            "mcp_connector_session_tools",
+            "mcp_connector_set_enabled",
+            "mcp_connector_snapshot",
+            "mcp_connector_status",
+            "mcp_connector_tool_detail",
+            "mcp_connector_tool_search",
+            "mcp_connector_tools_list",
+            "team_task_create",
+            "team_task_get",
+            "team_task_list",
+            "team_task_update"
+          ],
+          "toolsUnavailable": false
         },
         "hostContract": {
           "checked": 195,
@@ -2399,7 +2429,7 @@
               "state": 2
             },
             {
-              "id": "da760144",
+              "id": "12f804b9",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2410,20 +2440,20 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.3.0"
+    "version": "3.4.0"
   },
   "runtimeEnv": {
     "node": "v22.23.5",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0-alpha.3"
+    "cordis": "4.2.0"
   },
   "subjects": [
     {
       "name": "dsh-mcp-connector",
-      "version": "0.2.125",
-      "integrity": "sha512-R6pZJBTRYeHMOQUmNSJtGJne9ynXCYh+lyoBNqU2cZIHXGJQjN0FOK8dQKBU5xlnSSKhgTp+yhczFdUvBD+wPQ==",
+      "version": "0.2.129",
+      "integrity": "sha512-YcHwWFaUvhEcd2bBuyAMW/1NkrcCCV1HwIAms8oWtcd2U69AHkRF0d8cKbSKByJiLwmMUULO/0wWUiJIk1Gf1w==",
       "resolution": "registry"
     }
   ],
@@ -2454,14 +2484,40 @@
         "disabled": false
       },
       {
-        "id": "da760144",
+        "id": "12f804b9",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
-    "tools": [],
-    "toolsUnavailable": true,
+    "tools": [
+      "mcp_connector_catalog",
+      "mcp_connector_configure",
+      "mcp_connector_connect",
+      "mcp_connector_disconnect",
+      "mcp_connector_export_config",
+      "mcp_connector_get_editable_config",
+      "mcp_connector_health_check",
+      "mcp_connector_import_json",
+      "mcp_connector_install_from_url",
+      "mcp_connector_migrate_legacy",
+      "mcp_connector_migration_preview",
+      "mcp_connector_policy",
+      "mcp_connector_publish",
+      "mcp_connector_reconfigure",
+      "mcp_connector_reconnect",
+      "mcp_connector_refresh_catalog",
+      "mcp_connector_rename",
+      "mcp_connector_scope",
+      "mcp_connector_session_tools",
+      "mcp_connector_set_enabled",
+      "mcp_connector_snapshot",
+      "mcp_connector_status",
+      "mcp_connector_tool_detail",
+      "mcp_connector_tool_search",
+      "mcp_connector_tools_list"
+    ],
+    "toolsUnavailable": false,
     "baseline": "host"
   }
 }

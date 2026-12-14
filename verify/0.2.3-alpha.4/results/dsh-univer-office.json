@@ -1,42 +1,55 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:22:37.053Z",
+  "generatedAt": "2026-12-14T20:04:21.851Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-univer-office@0.6.2",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-kymQyl",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-kymQyl/home",
+  "plugin": "dsh-univer-office@0.8.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-shNJIM",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-shNJIM/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
-      "name": "install",
-      "startedAt": "2026-12-05T19:22:37.554Z",
-      "durationMs": 4503,
+      "name": "allow-version",
+      "startedAt": "2026-12-14T20:04:22.186Z",
+      "durationMs": 127,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-univer-office 0.6.2\n\nPackages: +31\n+++++++++++++++++++++++++++++++\nProgress: resolved 43, reused 0, downloaded 0, added 0\nProgress: resolved 43, reused 2, downloaded 27, added 28\nProgress: resolved 43, reused 2, downloaded 29, added 31, done\nDone in 3.4s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-kymQyl/home/profiles/health-smoke\n",
+      "stdout": "dsh: allowed dsh-univer-office@0.8.0 for DSH 0.2.3-alpha.4\n",
+      "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
+      "truncated": false
+    },
+    {
+      "name": "install",
+      "startedAt": "2026-12-14T20:04:22.313Z",
+      "durationMs": 3249,
+      "ok": true,
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "orphaned": false,
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-univer-office 0.8.0\n\nPackages: +31\n+++++++++++++++++++++++++++++++\nProgress: resolved 43, reused 3, downloaded 23, added 25\nProgress: resolved 43, reused 3, downloaded 28, added 31, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-univer-office@0.8.0\nDone in 2.5s using pnpm v11.7.0\n",
+      "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-05T19:22:42.068Z",
-      "durationMs": 4188,
+      "startedAt": "2026-12-14T20:04:25.570Z",
+      "durationMs": 3560,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:37995/?token=hsAUB4CAtWlqIlEaGJnP0mFlZEYFbZoYEfyxDULFH2U\n",
+      "stdout": "dsh web: http://127.0.0.1:39553/?token=qzovd4ypNfdBiI6YezE9Q3hHlUkRg80-hYVEh_xabmE\n",
       "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0-alpha.3",
+        "hostCordis": "4.2.0",
         "footprint": {
           "entries": [
             {
@@ -1402,14 +1415,33 @@
               "disabled": false
             },
             {
-              "id": "24a1ded3",
+              "id": "15ab8a51",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
-          "tools": [],
-          "toolsUnavailable": true
+          "tools": [
+            "team_task_create",
+            "team_task_get",
+            "team_task_list",
+            "team_task_update",
+            "univer_api",
+            "univer_compile_svg",
+            "univer_execute",
+            "univer_export",
+            "univer_import",
+            "univer_inspect",
+            "univer_lint",
+            "univer_new",
+            "univer_print_pdf",
+            "univer_resources",
+            "univer_screenshot",
+            "univer_status",
+            "univer_unit",
+            "univer_worktree"
+          ],
+          "toolsUnavailable": false
         },
         "hostContract": {
           "checked": 195,
@@ -2399,7 +2431,7 @@
               "state": 2
             },
             {
-              "id": "24a1ded3",
+              "id": "15ab8a51",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2410,20 +2442,20 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.3.0"
+    "version": "3.4.0"
   },
   "runtimeEnv": {
     "node": "v22.23.5",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0-alpha.3"
+    "cordis": "4.2.0"
   },
   "subjects": [
     {
       "name": "dsh-univer-office",
-      "version": "0.6.2",
-      "integrity": "sha512-6hN8sI6OxZQf/I6E7sO5ivGtd1Y8H8UwhwpSx1HBKPmftiGuUOsecwGyGz3xx+xoQK4Wr0DKZuRIdRoAnaiYnQ==",
+      "version": "0.8.0",
+      "integrity": "sha512-h2AG0rvZRyFoCuvSerZRkDKWEAjoy2MZgR8UFdfepsUoStciCpeJ1nPlAkrnu7enw+1L6Xm0riKt8alM5GOX+A==",
       "resolution": "registry"
     }
   ],
@@ -2443,8 +2475,8 @@
   "hostBundles": [
     "@deepseek-ai/dsh-web-app"
   ],
-  "level": "V3",
-  "declared": true,
+  "level": null,
+  "declared": false,
   "footprintDelta": {
     "entries": [
       {
@@ -2454,14 +2486,34 @@
         "disabled": false
       },
       {
-        "id": "24a1ded3",
+        "id": "15ab8a51",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
-    "tools": [],
-    "toolsUnavailable": true,
+    "tools": [
+      "univer_api",
+      "univer_compile_svg",
+      "univer_execute",
+      "univer_export",
+      "univer_import",
+      "univer_inspect",
+      "univer_lint",
+      "univer_new",
+      "univer_print_pdf",
+      "univer_resources",
+      "univer_screenshot",
+      "univer_status",
+      "univer_unit",
+      "univer_worktree"
+    ],
+    "toolsUnavailable": false,
     "baseline": "host"
+  },
+  "bypassed": true,
+  "bypass": {
+    "level": "V3",
+    "failure": null
   }
 }

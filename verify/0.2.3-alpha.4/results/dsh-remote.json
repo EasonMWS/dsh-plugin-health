@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:21:55.933Z",
+  "generatedAt": "2026-12-14T20:04:09.625Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-remote@1.6.7",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-z3tBUD",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-z3tBUD/home",
+  "plugin": "dsh-remote@1.6.10",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Sg7hSf",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Sg7hSf/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-05T19:21:56.259Z",
-      "durationMs": 1306,
+      "startedAt": "2026-12-14T20:04:10.119Z",
+      "durationMs": 2151,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-remote 1.6.7\n\nPackages: +7\n+++++++\nProgress: resolved 7, reused 3, downloaded 4, added 7, done\nDone in 618ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-z3tBUD/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-remote 1.6.10\n\nPackages: +7\n+++++++\nProgress: resolved 7, reused 1, downloaded 6, added 7, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-remote@1.6.10\nDone in 1.2s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Sg7hSf/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-05T19:21:57.570Z",
-      "durationMs": 2530,
+      "startedAt": "2026-12-14T20:04:12.274Z",
+      "durationMs": 3218,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:35251/?token=JQVVDwLzxAhmeHdN92khZQ4C-XXYsshuFfVx7tpH3G0\n",
+      "stdout": "dsh web: http://127.0.0.1:38721/?token=5OjLdVJyOTGWLaVicHSuYYj3YdStqisyl2g2vQ0Phcc\n",
       "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0-alpha.3",
+        "hostCordis": "4.2.0",
         "footprint": {
           "entries": [
             {
@@ -1402,14 +1402,47 @@
               "disabled": false
             },
             {
-              "id": "b7ad72d5",
+              "id": "1f7091be",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
-          "tools": [],
-          "toolsUnavailable": true
+          "tools": [
+            "rw_append",
+            "rw_connect",
+            "rw_disconnect",
+            "rw_download",
+            "rw_dsh_install",
+            "rw_edit",
+            "rw_environment",
+            "rw_exec",
+            "rw_forward",
+            "rw_info",
+            "rw_list_dir",
+            "rw_machines",
+            "rw_memory_export",
+            "rw_memory_list",
+            "rw_memory_peer",
+            "rw_memory_search",
+            "rw_memory_write",
+            "rw_mkdir",
+            "rw_move",
+            "rw_pick_workspace",
+            "rw_push",
+            "rw_read_file",
+            "rw_remove",
+            "rw_search",
+            "rw_stat",
+            "rw_sync",
+            "rw_upload",
+            "rw_write_file",
+            "team_task_create",
+            "team_task_get",
+            "team_task_list",
+            "team_task_update"
+          ],
+          "toolsUnavailable": false
         },
         "hostContract": {
           "checked": 195,
@@ -2399,7 +2432,7 @@
               "state": 2
             },
             {
-              "id": "b7ad72d5",
+              "id": "1f7091be",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2410,20 +2443,20 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.3.0"
+    "version": "3.4.0"
   },
   "runtimeEnv": {
     "node": "v22.23.5",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0-alpha.3"
+    "cordis": "4.2.0"
   },
   "subjects": [
     {
       "name": "dsh-remote",
-      "version": "1.6.7",
-      "integrity": "sha512-BYDpZsCsFen8ATnCNMdPYLnllzXzwMwM7sP9PoKjdaCP1LzwvIT1kFqy6YRiq4/6wJW3SoJqO4nVrNf7qD6oFA==",
+      "version": "1.6.10",
+      "integrity": "sha512-jB6XRaePB/CfX2LBljNFjq6TJewuRk+rAH4vLb/8mjpgw7BxhxiQ3/JetxuUy1KC02NbcuFxJdjfuZP/EZYf/Q==",
       "resolution": "registry"
     }
   ],
@@ -2454,14 +2487,43 @@
         "disabled": false
       },
       {
-        "id": "b7ad72d5",
+        "id": "1f7091be",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
-    "tools": [],
-    "toolsUnavailable": true,
+    "tools": [
+      "rw_append",
+      "rw_connect",
+      "rw_disconnect",
+      "rw_download",
+      "rw_dsh_install",
+      "rw_edit",
+      "rw_environment",
+      "rw_exec",
+      "rw_forward",
+      "rw_info",
+      "rw_list_dir",
+      "rw_machines",
+      "rw_memory_export",
+      "rw_memory_list",
+      "rw_memory_peer",
+      "rw_memory_search",
+      "rw_memory_write",
+      "rw_mkdir",
+      "rw_move",
+      "rw_pick_workspace",
+      "rw_push",
+      "rw_read_file",
+      "rw_remove",
+      "rw_search",
+      "rw_stat",
+      "rw_sync",
+      "rw_upload",
+      "rw_write_file"
+    ],
+    "toolsUnavailable": false,
     "baseline": "host"
   }
 }

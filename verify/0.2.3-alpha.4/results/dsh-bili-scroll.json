@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:23:16.481Z",
+  "generatedAt": "2026-12-14T20:04:36.047Z",
   "hostVersion": "0.2.3-alpha.4",
   "plugin": "dsh-bili-scroll@2.5.4",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-k8ByxU",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-k8ByxU/home",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-hCpj44",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-hCpj44/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-05T19:23:16.768Z",
-      "durationMs": 1316,
+      "startedAt": "2026-12-14T20:04:36.401Z",
+      "durationMs": 1601,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-bili-scroll 2.5.4\n\nPackages: +4\n++++\nProgress: resolved 4, reused 0, downloaded 4, added 4, done\nDone in 712ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-k8ByxU/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-bili-scroll 2.5.4\n\nPackages: +4\n++++\nProgress: resolved 4, reused 0, downloaded 4, added 4, done\nDone in 944ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-hCpj44/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-05T19:23:18.086Z",
-      "durationMs": 2496,
+      "startedAt": "2026-12-14T20:04:38.006Z",
+      "durationMs": 2428,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:36137/?token=MMvLpjg76znrm1A3yjMsw5qyNJAjh1FXYfOE-jL1l3Q\n",
+      "stdout": "dsh web: http://127.0.0.1:36975/?token=mc43AX7_RJIlzBhUp0em-Eh1dvC7G_lvtogt8FpiQYE\n",
       "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0-alpha.3",
+        "hostCordis": "4.2.0",
         "footprint": {
           "entries": [
             {
@@ -1402,14 +1402,32 @@
               "disabled": false
             },
             {
-              "id": "e88608d7",
+              "id": "e5b22ae3",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
-          "tools": [],
-          "toolsUnavailable": true
+          "tools": [
+            "bili_comments",
+            "bili_config",
+            "bili_cover",
+            "bili_frames",
+            "bili_login_poll",
+            "bili_login_start",
+            "bili_reply",
+            "bili_run",
+            "bili_search",
+            "bili_setup",
+            "bili_status",
+            "bili_subtitle",
+            "bili_whoami",
+            "team_task_create",
+            "team_task_get",
+            "team_task_list",
+            "team_task_update"
+          ],
+          "toolsUnavailable": false
         },
         "hostContract": {
           "checked": 195,
@@ -2399,7 +2417,7 @@
               "state": 2
             },
             {
-              "id": "e88608d7",
+              "id": "e5b22ae3",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2410,14 +2428,14 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.3.0"
+    "version": "3.4.0"
   },
   "runtimeEnv": {
     "node": "v22.23.5",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0-alpha.3"
+    "cordis": "4.2.0"
   },
   "subjects": [
     {
@@ -2454,14 +2472,28 @@
         "disabled": false
       },
       {
-        "id": "e88608d7",
+        "id": "e5b22ae3",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
-    "tools": [],
-    "toolsUnavailable": true,
+    "tools": [
+      "bili_comments",
+      "bili_config",
+      "bili_cover",
+      "bili_frames",
+      "bili_login_poll",
+      "bili_login_start",
+      "bili_reply",
+      "bili_run",
+      "bili_search",
+      "bili_setup",
+      "bili_status",
+      "bili_subtitle",
+      "bili_whoami"
+    ],
+    "toolsUnavailable": false,
     "baseline": "host"
   }
 }
