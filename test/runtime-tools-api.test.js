@@ -7,10 +7,12 @@ import { executeToolCall, verifyTools } from '../src/runtime/worker.js'
 //
 //   0.2.1.x  execute(exec: ToolExecutionInput): Promise<ToolExecutionResult>   — one call
 //   0.2.2.x  execute(input: ToolBatchInput): Promise<ToolBatchResult>          — a batch
+//   0.3.x    the same batch; executable() is gone, and getAll() arrived with the root registries
 //
 // The acceptance suite passed on 0.2.1-rc.5 and failed on 0.2.2-rc.1 with a ToolBatchExecutionError, which
-// is what a single-call payload looks like to the batch API. These tests pin both paths so neither host line
-// can regress silently.
+// is what a single-call payload looks like to the batch API. It failed the same way on 0.3.0-rc.2: that
+// release dropped executable(), so the old marker read as the 0.2.1 shape. These tests pin all three
+// shapes so neither host line can regress silently.
 
 /**
  * A tools service in the older shape: single call in, single result out.
@@ -42,6 +44,30 @@ function batchService({ value = 42 } = {}) {
     service: {
       get: (name) => ({ name }),
       executable: (name) => ({ name }),
+      execute: async (input) => {
+        calls.push(input)
+        return {
+          results: input.calls.map((block) => ({ callId: block.id, result: { value, content: [] } })),
+          additionalContexts: [],
+          concluded: false,
+        }
+      },
+    },
+  }
+}
+
+/**
+ * A 0.3.0 tools service: the same batch contract, but `executable()` is gone and `getAll()` appeared
+ * when tool executors became root registries.
+ * @param {object} [options]
+ */
+function registryService({ value = 42 } = {}) {
+  const calls = []
+  return {
+    calls,
+    service: {
+      get: (name) => ({ name }),
+      getAll: () => [{ name: 't' }],
       execute: async (input) => {
         calls.push(input)
         return {
@@ -96,6 +122,17 @@ test('the mode is chosen by capability, not by a version table', async () => {
   const older = singleCallService()
   const legacy = await verifyTools(contextOf(older.service), [], [{ name: 't', arguments: {} }])
   assert.equal(legacy.toolApi, 'single')
+})
+
+test('a 0.3.0 host is read as the batch shape through getAll(), not the removed executable()', async () => {
+  // 0.3.0 removed executable() while keeping the batch execute. Reading that absence as the 0.2.1
+  // single-call shape is exactly how the runtime acceptance failed on 0.3.0-rc.2.
+  const { service, calls } = registryService()
+  const result = await verifyTools(contextOf(service), ['t'], [{ name: 't', arguments: { a: 1 }, expectedValue: 42 }])
+
+  assert.equal(result.toolApi, 'batch', '0.3.0 keeps the batch execute after removing executable()')
+  assert.equal(calls.length, 1)
+  assert.equal(calls[0].calls[0].name, 't', 'the batch payload, not the single-call payload')
 })
 
 test('a tool that reports an error is still reported, in both shapes', async () => {

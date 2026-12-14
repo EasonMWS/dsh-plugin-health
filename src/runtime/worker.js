@@ -105,10 +105,12 @@ export function verifyActivation(ctx, extra = {}) {
  *
  *   - 0.2.1.x  `execute(exec: ToolExecutionInput): Promise<ToolExecutionResult>` — one call
  *   - 0.2.2.x  `execute(input: ToolBatchInput): Promise<ToolBatchResult>` — a batch of model calls
+ *   - 0.3.x    the same batch shape; `executable()` is gone and `getAll()` arrived with the root registries
  *
- * The capability that tells them apart is `executable()`, which arrived with the batch shape; a version
- * table would need updating on every host release and would be wrong for anything not in it. It is tested
- * rather than assumed, and the mode is recorded so a report says which contract it exercised.
+ * Two capabilities mark the batch shape: `executable()` in the 0.2.2 line, and `getAll()` from 0.3.0 on.
+ * A version table would need updating on every host release and would be wrong for anything not in it.
+ * They are tested rather than assumed, and the mode is recorded so a report says which contract it
+ * exercised.
  *
  * @param {object} runtime - the host's `tools` service.
  * @param {string} callId - correlation id for this call.
@@ -133,7 +135,10 @@ export async function executeToolCall(runtime, callId, call, mode) {
 /** Registration alone does not prove execution; callers can supply real tool calls too. */
 export async function verifyTools(ctx, tools, calls) {
   const runtime = ctx.get('tools')
-  const mode = typeof runtime?.executable === 'function' ? 'batch' : 'single'
+  // Both markers belong only to the batch/registry service. 0.3.0 dropped executable() while keeping the
+  // batch execute, so treating its absence as the 0.2.1 single-call shape sent the call into the wrong contract.
+  const batchTools = typeof runtime?.executable === 'function' || typeof runtime?.getAll === 'function'
+  const mode = batchTools ? 'batch' : 'single'
   const registered = []
   for (const name of new Set([...tools, ...calls.map(call => call.name)])) {
     assert.ok(runtime?.get(name), `tool did not register: ${name}`)
@@ -170,9 +175,9 @@ export function describeActivation(ctx) {
  * shows what did register. Two plugins that both register `web_search` only collide when installed together;
  * this is the data that lets a batch run predict that without installing every pair.
  *
- * Tool names come from the public `definitions()` of the tools service (present in
- * `@deepseek-ai/dsh-tools@0.2.2-rc.1`). A host without it, or one that throws, records `toolsUnavailable`
- * instead of failing the run: the footprint is evidence, not an assertion.
+ * Tool names come from the public listing of the tools service: `definitions()` in the 0.2.2 line and
+ * `getAll()` from 0.3.0 on, both returning `ToolDefinition`s. A host with neither, or one that throws,
+ * records `toolsUnavailable` instead of failing the run: the footprint is evidence, not an assertion.
  *
  * @param {object} ctx - host context from `runProfile`.
  * @returns {{entries: Array<{id: string|null, name: string|null, state: number|null, disabled: boolean}>, tools: string[], toolsUnavailable: boolean}}
@@ -190,7 +195,10 @@ export function describeFootprint(ctx) {
   let tools = []
   let toolsUnavailable = false
   try {
-    const definitions = ctx.get('tools')?.definitions?.()
+    const service = ctx.get('tools')
+    const definitions = typeof service?.definitions === 'function'
+      ? service.definitions()
+      : typeof service?.getAll === 'function' ? service.getAll() : undefined
     if (definitions === undefined) toolsUnavailable = true
     else tools = [...new Set([...definitions].map((definition) => definition?.name).filter((name) => typeof name === 'string'))].sort()
   } catch {

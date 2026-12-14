@@ -33,7 +33,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment-retry.outputs.page_url || steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -190,6 +190,14 @@ jobs:
           path: site
       - uses: actions/deploy-pages@v4
         id: deployment
+      # deploy-pages occasionally cannot see the artifact it was just handed ("Fetching artifact metadata
+      # failed", 600s of retries, then "No artifacts named github-pages"). Nothing is wrong with the build
+      # and a second attempt a few seconds later has recovered every time. One retry, not a loop, so a
+      # real failure still fails.
+      - name: Retry Pages deployment once
+        if: failure() && steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        id: deployment-retry
   # The history is the one part of this data nobody can recreate later, so it is kept on a branch rather than
   # only in a Pages deployment that each run replaces. This job writes it back; it runs no plugin code and only
   # commits JSON the build job produced.

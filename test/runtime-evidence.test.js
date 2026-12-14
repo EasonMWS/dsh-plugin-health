@@ -131,6 +131,14 @@ test('footprint records entries and tool names from the public definitions()', a
   })
 })
 
+test('footprint reads tool names from getAll() when the host has no definitions()', async () => {
+  // 0.3.0 removed definitions(); its tools service lists entries through getAll() instead. Reading only
+  // definitions() made a 0.3.0 host look like one whose tools could not be listed at all.
+  const { describeFootprint } = await import('../src/runtime/worker.js')
+  const ctx = { get: (name) => (name === 'loader' ? { entries: () => [] } : { getAll: () => [{ name: 'web_search' }, { name: 'bash' }] }) }
+  assert.deepEqual(describeFootprint(ctx), { entries: [], tools: ['bash', 'web_search'], toolsUnavailable: false })
+})
+
 test('a host without definitions(), or one that throws, records toolsUnavailable instead of failing', async () => {
   const { describeFootprint } = await import('../src/runtime/worker.js')
   const ctx = (tools) => ({ get: (name) => (name === 'loader' ? { entries: () => [] } : tools) })

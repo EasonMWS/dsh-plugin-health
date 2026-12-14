@@ -15,7 +15,7 @@
 执行插件代码，不能用来安全试跑未知软件。详见 [Health 能力边界](../SECURITY.md#malware-containment-is-not-implemented)
 及 [DSH 官方安全说明](https://github.com/deepseek-ai/deepseek-harness/blob/master/SAFETY.md)。
 
-> 源码候选版：`3.3.0`。下方的 npm 安装命令使用已发布的版本。索引由官方发布的
+> 源码候选版：`3.4.0`。下方的 npm 安装命令使用已发布的版本。索引由官方发布的
 > `@deepseek-ai/dsh-plugin-market-index` 校验器验证。
 
 ```sh
@@ -377,9 +377,9 @@ stars 取对数 25），声明接受宿主 +10、被拒 −20，有能力红线 
 - `src/` 下的内部模块划分（除 `./api` 和 `./client` 两个导出，`src/` 不是公开导入路径）；
 - 已文档化之外的 finding id——新增检查会带来新 id。
 
-**宿主升级时的版本策略。** `engines.dsh` 写的是**范围**（`>=0.2.0-rc.0 <0.3.0-0`）而不是枚举，
-所以新的 DSH nightly 不会像打断那些写死版本的插件那样打断本插件。等 DSH 0.3.0 发布时，
-本包需要发一版扩展这个范围——**这是唯一已知的过期点**，会提前写进 changelog。
+**宿主升级时的版本策略。** `engines.dsh` 写的是**范围**（`>=0.2.0-rc.0 <0.4.0-0`）而不是枚举，
+所以新的 DSH nightly 不会像打断那些写死版本的插件那样打断本插件。范围现已覆盖 0.3.x 线，
+0.3.0-rc.2 由运行时验收任务实测。等 DSH 0.4.0 发布时，本包需要发一版扩展这个范围——**这是唯一已知的过期点**，会提前写进 changelog。
 
 ## DSH 起不来的时候
 

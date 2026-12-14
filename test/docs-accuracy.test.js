@@ -25,7 +25,7 @@ test('every declared engines.dsh range in the READMEs matches package.json', () 
     const text = read(file)
     const ranges = [...text.matchAll(/`?(>=?\s*[\d.]+-?[\w.]*\s*<\s*[\d.]+-?[\w.]*)`?/gu)]
       .map((match) => match[1].trim())
-      .filter((range) => /<\s*0\.3\.0-0$/u.test(range))
+      .filter((range) => /<\s*0\.\d+\.0-0$/u.test(range))
     assert.ok(ranges.length > 0, `${file} no longer mentions a host range at all`)
     for (const range of ranges) {
       assert.equal(range, declared, `${file} states a host range that package.json does not: ${range}`)

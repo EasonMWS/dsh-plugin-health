@@ -1,5 +1,60 @@
 # Changelog
 
+## 3.4.0
+
+### DSH 0.3.x is supported
+
+Raised in [#8](https://github.com/EasonMWS/dsh-plugin-health/issues/8): DSH moved to 0.3.0-rc.1 and this
+package stopped installing, because `engines.dsh` ended at `<0.3.0-0`. The range is now
+`>=0.2.0-rc.0 <0.4.0-0`, and both DSH peer ranges follow it.
+
+Installed from a tarball and booted on 0.3.0-rc.2: the plugin entry activates, the host contract holds
+(97/97), and the tools footprint reads 30 tools. Runtime acceptance also passes on 0.2.2-rc.5 and
+0.2.1-rc.5, so the older lines in the range still work.
+
+### Two tools-service changes in 0.3.0 the smoke worker read as the 0.2.1 shape
+
+0.3.0 reworked the tools service, and the first cuts against it failed in ways that would have looked
+like the tool was broken:
+
+- **`executable()` was removed** while the batch `execute()` stayed. The worker used `executable()` as
+  its only marker of the batch contract, so on 0.3.0 it sent the 0.2.1 single-call payload to the batch
+  API and failed with `ToolBatchExecutionError`. 0.3.0 exposes `getAll()` instead (it arrived with root
+  tool registries); either marker now selects the batch shape.
+- **`definitions()` was removed.** `describeFootprint` read tool names from it, so on 0.3.0 every
+  plugin was recorded with `toolsUnavailable: true` and an empty tool list. It now falls back to
+  `getAll()`.
+
+The capability table that drove the fix, measured from the published packages:
+
+| service method | 0.2.1-rc.5 | 0.2.2-rc.5 | 0.3.0-rc.2 |
+| --- | --- | --- | --- |
+| `executable()` | — | present | — |
+| `definitions()` | — | present | — |
+| `getAll()` | — | — | present |
+| `execute()` | single call | batch | batch |
+
+### Verification
+
+- `npm test`: 530 tests, 529 pass, 0 fail, 1 skipped. Two new tests pin the 0.3.0 service shape:
+  `getAll()` alone selects the batch contract, and `describeFootprint` reads names through it.
+- Runtime acceptance on **0.3.0-rc.2**: 4/4 fixtures (healthy passes; pending, throwing, hanging fail).
+- Runtime acceptance on **0.2.2-rc.5** and **0.2.1-rc.5**: 4/4 each.
+- `verify` on 0.3.0-rc.2 with two registry plugins: V3 2, `data: unknown 2`, footprints readable.
+- `doctor` on the local desktop profile still runs.
+- Client slots checked against 0.3.0-rc.2: `settings.section` in
+  `@deepseek-ai/dsh-client-ui-settings` and `sidebar.footer.action` in
+  `@deepseek-ai/dsh-client-ui-sidebar` are both still declared, and the settings-dialog markup the
+  sidebar button looks for (`data-shortcut-modal="settings"`, `aria-haspopup="dialog"`) is unchanged.
+- Compat drift: 41 cases against `@deepseek-ai/dsh-app-boot@0.3.0-rc.2` agree.
+- No runtime behaviour changes on 0.2.x hosts.
+
+### Also
+
+- `publish-index` retries `deploy-pages` once. Two of the last 30 runs failed because the Pages artifact
+  service could not find the artifact it had just been handed, and a re-run of the same build succeeded.
+  One retry cuts the notifications without hiding a real failure.
+
 ## 3.3.0
 
 ### "It starts" and "it works" are now separate fields

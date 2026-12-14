@@ -18,7 +18,7 @@ Startup checks execute plugin code with your account permissions and cannot safe
 software. Read [Health's security boundaries](SECURITY.md#malware-containment-is-not-implemented)
 and the [official DSH safety notice](https://github.com/deepseek-ai/deepseek-harness/blob/master/SAFETY.md).
 
-> Source candidate: `3.3.0`. The registry install below follows the published npm release.
+> Source candidate: `3.4.0`. The registry install below follows the published npm release.
 
 ```sh
 npm install -g dsh-plugin-health
@@ -438,10 +438,11 @@ held since 1.0 and still holds.
   `./api` and `./client`);
 - the set of finding ids beyond the documented ones — new checks will introduce new ids.
 
-**Version policy for a host bump.** `engines.dsh` is a range (`>=0.2.0-rc.0 <0.3.0-0`), not an
+**Version policy for a host bump.** `engines.dsh` is a range (`>=0.2.0-rc.0 <0.4.0-0`), not an
 enumeration, so a new DSH nightly does not break this plugin the way it breaks plugins that pin
-exact versions. When DSH 0.3.0 ships, this package needs a release that extends that range — the one
-known expiry point, announced in the changelog before it lands.
+exact versions. The range now covers the 0.3.x line; 0.3.0-rc.2 is exercised by the runtime acceptance
+job. When DSH 0.4.0 ships, this package needs a release that extends that range — the one known expiry
+point, announced in the changelog before it lands.
 
 ## When DSH will not start at all
 
