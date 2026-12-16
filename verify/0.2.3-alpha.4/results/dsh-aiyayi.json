@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T20:03:18.686Z",
+  "generatedAt": "2026-12-16T18:03:28.468Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-aiyayi@1.32.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-TOxEWZ",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-TOxEWZ/home",
+  "plugin": "dsh-aiyayi@1.32.2",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-AF2RMU",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-AF2RMU/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-14T20:03:19.063Z",
-      "durationMs": 2179,
+      "startedAt": "2026-12-16T18:03:28.912Z",
+      "durationMs": 1541,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-aiyayi 1.32.0\n\nPackages: +11\n+++++++++++\nProgress: resolved 11, reused 1, downloaded 10, added 11, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-aiyayi@1.32.0\nDone in 1.3s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-TOxEWZ/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-aiyayi 1.32.2\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-aiyayi@1.32.2\nDone in 705ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-AF2RMU/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-14T20:03:21.245Z",
-      "durationMs": 20452,
+      "startedAt": "2026-12-16T18:03:30.455Z",
+      "durationMs": 21404,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "[aiyayi-dashboard] 未找到面板 server.cjs，跳过自启\n[aiyayi-dashboard] 未找到面板 server.cjs，跳过自启\ndsh web: http://127.0.0.1:37449/?token=4PacYt71VaZGR5vX9kvIXOBDk7aZyC-b4SiD7BFyoc4\n",
+      "stdout": "[aiyayi-dashboard] 未找到面板 server.cjs，跳过自启\n[aiyayi-dashboard] 未找到面板 server.cjs，跳过自启\ndsh web: http://127.0.0.1:34117/?token=a2g0Oknbwu9zcDc-Wgqjr2jA61Jl80UooWBxwBvQFZU\n",
       "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0",
+        "hostCordis": "4.2.1",
         "footprint": {
           "entries": [
             {
@@ -1426,7 +1426,7 @@
               "disabled": false
             },
             {
-              "id": "f8b1c175",
+              "id": "db0fa13c",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2454,7 +2454,7 @@
               "state": 2
             },
             {
-              "id": "f8b1c175",
+              "id": "db0fa13c",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2472,13 +2472,13 @@
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0"
+    "cordis": "4.2.1"
   },
   "subjects": [
     {
       "name": "dsh-aiyayi",
-      "version": "1.32.0",
-      "integrity": "sha512-JvJHMVoAk7TamchpABhWeihdPH+wcD6DD75rXQty7JwDQaYNdUig2KyciJc7w9H4KgkrmsM/eQQWTdbe/twxqw==",
+      "version": "1.32.2",
+      "integrity": "sha512-nUS/tEEzOtO8jMpPLHk1XYMSqrxpL7gRbX/C+rU/QgUTLtYqNV3DGPnF1842xDQ2Cm5ty8wvJ3HjUF+xFeGsmw==",
       "resolution": "registry"
     }
   ],
@@ -2533,7 +2533,7 @@
         "disabled": false
       },
       {
-        "id": "f8b1c175",
+        "id": "db0fa13c",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

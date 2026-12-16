@@ -1,50 +1,44 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T20:04:28.063Z",
+  "generatedAt": "2026-12-16T18:04:37.297Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-context-compression-improved@0.24.5",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-bhpjVL",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-bhpjVL/home",
+  "plugin": "dsh-context-compression-improved@0.26.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-bmRbJh",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-bmRbJh/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-14T20:04:28.455Z",
-      "durationMs": 1703,
+      "startedAt": "2026-12-16T18:04:37.608Z",
+      "durationMs": 1485,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-context-compression-improved 0.24.5\n\nPackages: +8\n++++++++\nProgress: resolved 8, reused 1, downloaded 7, added 8, done\nDone in 937ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-bhpjVL/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-context-compression-improved 0.26.0\n\nPackages: +8\n++++++++\nProgress: resolved 8, reused 2, downloaded 6, added 8, done\nDone in 841ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-bmRbJh/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-14T20:04:30.162Z",
-      "durationMs": 2935,
+      "startedAt": "2026-12-16T18:04:39.095Z",
+      "durationMs": 2708,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "context-compression estimator catalog route registered (direct): /endpoint/dsh-context-compression-improved/estimator-catalog, /api/dsh-context-compression-improved/estimator-catalog\ncontext-compression savings route registered (direct): /endpoint/dsh-context-compression-improved/savings, /api/dsh-context-compression-improved/savings\ncontext-compression monitor route registered (direct): /endpoint/dsh-context-compression-improved/monitor, /api/dsh-context-compression-improved/monitor\ncontext-compression savings sessions route registered (direct): /endpoint/dsh-context-compression-improved/savings/sessions, /api/dsh-context-compression-improved/savings/sessions\ncontext-compression cuts route registered (direct): /endpoint/dsh-context-compression-improved/cuts, /api/dsh-context-compression-improved/cuts\ncontext-compression turn-tail route registered (direct): /endpoint/dsh-context-compression-improved/turn-tail, /api/dsh-context-compression-improved/turn-tail\ncontext-compression savings route already registered by another mount (inject)\ncontext-compression monitor route already registered by another mount (inject)\ncontext-compression savings sessions route already registered by another mount (inject)\ncontext-compression cuts route already registered by another mount (inject)\ncontext-compression turn-tail route already registered by another mount (inject)\ndsh web: http://127.0.0.1:38777/?token=QdQi5WvaqBhgvA949S3CvyEOePadCgAjfNK6Y-oc5M8\n",
-      "stderr": "(node:3697) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\ncontext-compression: /ctx-compact registration failed: command \"ctx-compact\" is already registered (for a per-agent variant, mount a command-injected plugin under that agent's `agent.ctx`)\ncontext-compression: /ctx-digest registration failed: command \"ctx-digest\" is already registered (for a per-agent variant, mount a command-injected plugin under that agent's `agent.ctx`)\n",
+      "stdout": "context-compression estimator catalog route registered (direct): /endpoint/dsh-context-compression-improved/estimator-catalog, /api/dsh-context-compression-improved/estimator-catalog\ncontext-compression savings route registered (direct): /endpoint/dsh-context-compression-improved/savings, /api/dsh-context-compression-improved/savings\ncontext-compression monitor route registered (direct): /endpoint/dsh-context-compression-improved/monitor, /api/dsh-context-compression-improved/monitor\ncontext-compression savings sessions route registered (direct): /endpoint/dsh-context-compression-improved/savings/sessions, /api/dsh-context-compression-improved/savings/sessions\ncontext-compression cuts route registered (direct): /endpoint/dsh-context-compression-improved/cuts, /api/dsh-context-compression-improved/cuts\ncontext-compression turn-tail route registered (direct): /endpoint/dsh-context-compression-improved/turn-tail, /api/dsh-context-compression-improved/turn-tail\ncontext-compression savings route already registered by another mount (inject)\ncontext-compression monitor route already registered by another mount (inject)\ncontext-compression savings sessions route already registered by another mount (inject)\ncontext-compression cuts route already registered by another mount (inject)\ncontext-compression turn-tail route already registered by another mount (inject)\ndsh web: http://127.0.0.1:40965/?token=xZIuCJtoIshUVZj6fTymJBqSaZTiCxrV2AewFyhBnbc\n",
+      "stderr": "(node:3665) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0",
+        "hostCordis": "4.2.1",
         "footprint": {
           "entries": [
-            {
-              "id": "50817933",
-              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-              "state": 2,
-              "disabled": false
-            },
             {
               "id": "include",
               "name": "cordis:include",
@@ -1412,6 +1406,12 @@
               "name": "@deepseek-ai/dsh-agent-preset",
               "state": 2,
               "disabled": false
+            },
+            {
+              "id": "ed06ba74",
+              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+              "state": 2,
+              "disabled": false
             }
           ],
           "tools": [
@@ -1429,11 +1429,6 @@
         "assertions": {
           "bootOnly": true,
           "activeEntries": [
-            {
-              "id": "50817933",
-              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-              "state": 2
-            },
             {
               "id": "include",
               "name": "cordis:include",
@@ -2418,6 +2413,11 @@
               "id": "preset-cordis",
               "name": "@deepseek-ai/dsh-agent-preset",
               "state": 2
+            },
+            {
+              "id": "ed06ba74",
+              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+              "state": 2
             }
           ]
         }
@@ -2433,13 +2433,13 @@
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0"
+    "cordis": "4.2.1"
   },
   "subjects": [
     {
       "name": "dsh-context-compression-improved",
-      "version": "0.24.5",
-      "integrity": "sha512-TNsfbds0gg1z6FwzCza07ADKb8Q0i0bS/rujqEc/0i4Kv0FYvkBM4Y9f78qzgBOs2GbpLetDHHc/uWbZnGC0FA==",
+      "version": "0.26.0",
+      "integrity": "sha512-aGCWwcEPHEjznCQPdyC671pOQmxc84q8KOdpYAd1+nI8fxI/wepzV34hJNscWieEchS/igZoGv1Pt5t+HrTMbw==",
       "resolution": "registry"
     }
   ],
@@ -2464,12 +2464,6 @@
   "footprintDelta": {
     "entries": [
       {
-        "id": "50817933",
-        "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-        "state": 2,
-        "disabled": false
-      },
-      {
         "id": "context-compression-improved-bundle",
         "name": "dsh-context-compression-improved",
         "state": 2,
@@ -2478,6 +2472,12 @@
       {
         "id": "context-compression-improved-estimator-catalog",
         "name": "dsh-context-compression-improved",
+        "state": 2,
+        "disabled": false
+      },
+      {
+        "id": "ed06ba74",
+        "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }

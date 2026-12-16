@@ -1,55 +1,55 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T20:04:15.027Z",
+  "generatedAt": "2026-12-16T18:04:00.437Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "@mars-sea/dsh-commandcode-provider@0.21.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-JXuW6w",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-JXuW6w/home",
+  "plugin": "@mars-sea/dsh-commandcode-provider@0.21.1",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-NTS4dc",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-NTS4dc/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-12-14T20:04:15.450Z",
-      "durationMs": 151,
+      "startedAt": "2026-12-16T18:04:00.777Z",
+      "durationMs": 120,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed @mars-sea/dsh-commandcode-provider@0.21.0 for DSH 0.2.3-alpha.4\n",
+      "stdout": "dsh: allowed @mars-sea/dsh-commandcode-provider@0.21.1 for DSH 0.2.3-alpha.4\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-12-14T20:04:15.601Z",
-      "durationMs": 2273,
+      "startedAt": "2026-12-16T18:04:00.898Z",
+      "durationMs": 1547,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @mars-sea/dsh-commandcode-provider 0.21.0\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  @mars-sea/dsh-commandcode-provider@0.21.0\nDone in 1.3s using pnpm v11.7.0\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @mars-sea/dsh-commandcode-provider 0.21.1\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 845ms using pnpm v11.7.0\n",
       "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-14T20:04:17.900Z",
-      "durationMs": 2924,
+      "startedAt": "2026-12-16T18:04:02.452Z",
+      "durationMs": 2124,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:36851/?token=T7IGQnQyj9Ly5VEHylAv71kr-bD1T1mrkZBZLrcEJkA\n",
+      "stdout": "dsh web: http://127.0.0.1:36101/?token=kbGUcmqDjGo3OUqLJu4b22aiSQy_3ja0L8LwWfJVxu0\n",
       "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0",
+        "hostCordis": "4.2.1",
         "footprint": {
           "entries": [
             {
@@ -1415,7 +1415,7 @@
               "disabled": false
             },
             {
-              "id": "45911d31",
+              "id": "086f578b",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2417,7 +2417,7 @@
               "state": 2
             },
             {
-              "id": "45911d31",
+              "id": "086f578b",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2435,13 +2435,13 @@
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0"
+    "cordis": "4.2.1"
   },
   "subjects": [
     {
       "name": "@mars-sea/dsh-commandcode-provider",
-      "version": "0.21.0",
-      "integrity": "sha512-W5iBzDBUM9tOFQMJ6lgZ3vf939cqGFM2o3dZ8snPqKlOz4xHtud0iO/3IOaNp4EtSoInINPgSsH+CQb933N3Mg==",
+      "version": "0.21.1",
+      "integrity": "sha512-o8I4PijFvsEfCBVRO53PClqe7j8e3UtJgFE4KJcBHtYGQW2wVLn0G3ky7Cs3DtlXXwqbiuZdF8UsPTEJqoX90Q==",
       "resolution": "registry"
     }
   ],
@@ -2472,7 +2472,7 @@
         "disabled": false
       },
       {
-        "id": "45911d31",
+        "id": "086f578b",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

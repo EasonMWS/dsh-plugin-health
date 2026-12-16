@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T20:04:33.400Z",
+  "generatedAt": "2026-12-16T18:04:41.853Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-design-studio@2.8.11",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-7bcYR9",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-7bcYR9/home",
+  "plugin": "dsh-design-studio@2.9.1",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Rh5lvJ",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Rh5lvJ/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-14T20:04:33.865Z",
-      "durationMs": 1910,
+      "startedAt": "2026-12-16T18:04:42.168Z",
+      "durationMs": 1710,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-design-studio 2.8.11\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-design-studio@2.8.11\nDone in 935ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-7bcYR9/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-design-studio 2.9.1\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-design-studio@2.9.1\nDone in 782ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Rh5lvJ/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-14T20:04:35.776Z",
-      "durationMs": 2930,
+      "startedAt": "2026-12-16T18:04:43.879Z",
+      "durationMs": 1824,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:41637/?token=BgvYc-HRK1HUpG4h_8ZAXDO7RbT3wmgA9OA7-2Nw9PY\n",
+      "stdout": "dsh web: http://127.0.0.1:43331/?token=kj_RE16IWbWxodcLqMk6VpLqKbb3BgNMuKTpbQC5iWc\n",
       "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0",
+        "hostCordis": "4.2.1",
         "footprint": {
           "entries": [
             {
@@ -1444,7 +1444,7 @@
               "disabled": false
             },
             {
-              "id": "13e713d9",
+              "id": "1d7c1405",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1454,6 +1454,7 @@
             "check_design",
             "compare_design",
             "extract_design_system",
+            "find_components",
             "find_icons",
             "find_photos",
             "handoff_design",
@@ -2479,7 +2480,7 @@
               "state": 2
             },
             {
-              "id": "13e713d9",
+              "id": "1d7c1405",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2497,13 +2498,13 @@
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0"
+    "cordis": "4.2.1"
   },
   "subjects": [
     {
       "name": "dsh-design-studio",
-      "version": "2.8.11",
-      "integrity": "sha512-PSYC+y3JlrWWEAnN7Xuw2/cu8CHaBIDrh17DdTIjIugjpMSFLhKJiIE84uXpijrYZx4FZngH6KrgmEuG6rrCdQ==",
+      "version": "2.9.1",
+      "integrity": "sha512-3YWIykZL+iMIL2mQzxpSolN450JrsjpXxaiARzz5XDb7BQMrVEQ+cXgd2TYbyPv86AVO3pk6VCNi6vgdqw8hXg==",
       "resolution": "registry"
     }
   ],
@@ -2576,7 +2577,7 @@
         "disabled": false
       },
       {
-        "id": "13e713d9",
+        "id": "1d7c1405",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
@@ -2586,6 +2587,7 @@
       "check_design",
       "compare_design",
       "extract_design_system",
+      "find_components",
       "find_icons",
       "find_photos",
       "handoff_design",

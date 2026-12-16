@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T20:04:46.434Z",
+  "generatedAt": "2026-12-16T18:04:18.839Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-cost-meter@1.9.115",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-XJoqoi",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-XJoqoi/home",
+  "plugin": "dsh-cost-meter@1.9.118",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-UIYrMm",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-UIYrMm/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-14T20:04:46.929Z",
-      "durationMs": 2465,
+      "startedAt": "2026-12-16T18:04:19.168Z",
+      "durationMs": 1813,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-cost-meter 1.9.115\n\nPackages: +2\n++\nProgress: resolved 2, reused 0, downloaded 2, added 2, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-cost-meter@1.9.115\nDone in 1.3s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-XJoqoi/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-cost-meter 1.9.118\n\nPackages: +2\n++\nProgress: resolved 2, reused 0, downloaded 2, added 2, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-cost-meter@1.9.118\nDone in 813ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-UIYrMm/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-14T20:04:49.397Z",
-      "durationMs": 3272,
+      "startedAt": "2026-12-16T18:04:20.983Z",
+      "durationMs": 2224,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "[dsh-cost-meter] 已加载,账本:/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-XJoqoi/home/storages/cost-meter/ledger.json\n[dsh-cost-meter] 会话存储后端: jsonl 文件;回填/导入按 JSONL 读取\ndsh web: http://127.0.0.1:33667/?token=uc8QHj_6af8GP50A_fOr-01MAckRCJ7Wp51nr_rJhUg\n",
+      "stdout": "[dsh-cost-meter] 已加载,账本:/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-UIYrMm/home/storages/cost-meter/ledger.json\n[dsh-cost-meter] 会话存储后端: jsonl 文件;回填/导入按 JSONL 读取\ndsh web: http://127.0.0.1:34643/?token=gVBt5KxOcgeC4DvKW4fY7CxqS9GKNlOpdU4d-UZhh-c\n",
       "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0",
+        "hostCordis": "4.2.1",
         "footprint": {
           "entries": [
             {
@@ -1402,7 +1402,7 @@
               "disabled": false
             },
             {
-              "id": "46eaaae1",
+              "id": "6a24096f",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2404,7 +2404,7 @@
               "state": 2
             },
             {
-              "id": "46eaaae1",
+              "id": "6a24096f",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2422,13 +2422,13 @@
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0"
+    "cordis": "4.2.1"
   },
   "subjects": [
     {
       "name": "dsh-cost-meter",
-      "version": "1.9.115",
-      "integrity": "sha512-pGZ/e06fVKgUaw0HFyUxX2R4M15nwewuzGPKP+80AcQq1y1pZrlsGj5AZGX50MgfUNO+KIrvlWA1RsQ0RJM8jw==",
+      "version": "1.9.118",
+      "integrity": "sha512-pOBejPliB6hBHitz1limAFbZhoRgoYL2PPuqnxfTJThBt41dIXSbWEoqZHwi7fPZtZtcFmZ03Xjz/WjrI7OfJA==",
       "resolution": "registry"
     }
   ],
@@ -2459,7 +2459,7 @@
         "disabled": false
       },
       {
-        "id": "46eaaae1",
+        "id": "6a24096f",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

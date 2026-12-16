@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T20:04:34.133Z",
+  "generatedAt": "2026-12-16T18:04:08.905Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-workbench-host@0.44.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-VyYV6U",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-VyYV6U/home",
+  "plugin": "dsh-workbench-host@0.48.2",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-9x5bJk",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-9x5bJk/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-14T20:04:34.500Z",
-      "durationMs": 1525,
+      "startedAt": "2026-12-16T18:04:09.282Z",
+      "durationMs": 1676,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-workbench-host 0.44.0\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-workbench-host@0.44.0\nDone in 783ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-VyYV6U/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-workbench-host 0.48.2\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-workbench-host@0.48.2\nDone in 882ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-9x5bJk/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-14T20:04:36.026Z",
-      "durationMs": 3090,
+      "startedAt": "2026-12-16T18:04:10.959Z",
+      "durationMs": 3038,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:35627/?token=FyeUUXVkj9vvBeLITi2EokkIXm6wqCpjRKX8LYXeWa8\n",
-      "stderr": "(node:5330) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n[dsh-workbench] 已登记内置自动化规则清单 wb-shell wb-shell.automationRules\n[dsh-workbench] 内置自动化规则已注册 wb-shell auditPrune,resourcesScan\n",
+      "stdout": "dsh web: http://127.0.0.1:42507/?token=IuvOb8qjf4vMrdWItvXVZ7So3uBp6zEe6JaqxLJcRnU\n",
+      "stderr": "(node:3823) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n[dsh-workbench] 已登记内置自动化规则清单 wb-shell wb-shell.automationRules\n[dsh-workbench] 内置自动化规则已注册 wb-shell auditPrune,resourcesScan\n",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0",
+        "hostCordis": "4.2.1",
         "footprint": {
           "entries": [
             {
@@ -1402,7 +1402,7 @@
               "disabled": false
             },
             {
-              "id": "e5d324be",
+              "id": "0fe773c3",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2405,7 +2405,7 @@
               "state": 2
             },
             {
-              "id": "e5d324be",
+              "id": "0fe773c3",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2423,13 +2423,13 @@
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0"
+    "cordis": "4.2.1"
   },
   "subjects": [
     {
       "name": "dsh-workbench-host",
-      "version": "0.44.0",
-      "integrity": "sha512-X5Rm/hgFoUfdvrVXVEBDHKkDnyMl92DDCwzGVaqZZmuGjMjTdQOl0IPMYfACe/+7x/UrhQ04A1bPIyD9rklWeg==",
+      "version": "0.48.2",
+      "integrity": "sha512-jSVn5j7visPAkjzW71m6u9WgeXGakI/UhTSVja2T16xQFOjhIsjxA0w+Oy8wLYw8jvn1If/9NQZfA1AvTBKtUw==",
       "resolution": "registry"
     }
   ],
@@ -2460,7 +2460,7 @@
         "disabled": false
       },
       {
-        "id": "e5d324be",
+        "id": "0fe773c3",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

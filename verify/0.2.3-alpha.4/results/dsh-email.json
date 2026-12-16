@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T20:04:40.472Z",
+  "generatedAt": "2026-12-16T18:05:10.371Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-email@1.2.1",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-4HjBfS",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-4HjBfS/home",
+  "plugin": "dsh-email@1.3.7",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-9aVLiX",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-9aVLiX/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-14T20:04:40.837Z",
-      "durationMs": 2204,
+      "startedAt": "2026-12-16T18:05:10.817Z",
+      "durationMs": 3047,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-email 1.2.1\n\nPackages: +69\n+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 69, reused 10, downloaded 59, added 69, done\nDone in 1.4s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-4HjBfS/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-email 1.3.7\n\nPackages: +69\n+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 69, reused 0, downloaded 26, added 0\nProgress: resolved 69, reused 0, downloaded 69, added 69, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-email@1.3.7\nDone in 2s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-9aVLiX/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-14T20:04:43.065Z",
-      "durationMs": 2652,
+      "startedAt": "2026-12-16T18:05:13.901Z",
+      "durationMs": 4085,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:41621/?token=LI_K-p8dVEqyMgmWmiLArvuhcG1SNeEDad_RIGl42MY\n",
+      "stdout": "dsh web: http://127.0.0.1:35883/?token=-duIOJIzSmdrVryjl6ifWN19dVswtqQ3-8hPDW344Bc\n",
       "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0",
+        "hostCordis": "4.2.1",
         "footprint": {
           "entries": [
             {
@@ -1402,7 +1402,7 @@
               "disabled": false
             },
             {
-              "id": "0c49f1d3",
+              "id": "097cf067",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2420,7 +2420,7 @@
               "state": 2
             },
             {
-              "id": "0c49f1d3",
+              "id": "097cf067",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2438,13 +2438,13 @@
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0"
+    "cordis": "4.2.1"
   },
   "subjects": [
     {
       "name": "dsh-email",
-      "version": "1.2.1",
-      "integrity": "sha512-zdRWCGtacES+wBBUj96fWzCuFDXQbr80npuv2KRosEvea8QMzCRoWIm6T96JlxXkqBjbU6R/bouB+i9mZWGVTg==",
+      "version": "1.3.7",
+      "integrity": "sha512-2T/rAqkLz03hH/1LHsvFsfbS7uQGHyBnU8ok9ADuYAcGwVvLLkDFRO9ndYLXVpRPAhU+SjxoRiBtOXsX6QOtrg==",
       "resolution": "registry"
     }
   ],
@@ -2475,7 +2475,7 @@
         "disabled": false
       },
       {
-        "id": "0c49f1d3",
+        "id": "097cf067",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

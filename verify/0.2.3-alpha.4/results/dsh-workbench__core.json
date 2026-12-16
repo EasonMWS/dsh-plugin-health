@@ -1,42 +1,55 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T20:03:25.551Z",
+  "generatedAt": "2026-12-16T18:03:34.542Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "@dsh-workbench/core@1.6.9",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-yTFiSq",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-yTFiSq/home",
+  "plugin": "@dsh-workbench/core@1.7.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-DOGvti",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-DOGvti/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
-      "name": "install",
-      "startedAt": "2026-12-14T20:03:26.010Z",
-      "durationMs": 2741,
+      "name": "allow-version",
+      "startedAt": "2026-12-16T18:03:34.997Z",
+      "durationMs": 116,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @dsh-workbench/core 1.6.9\n\nPackages: +46\n++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 46, reused 1, downloaded 44, added 44\nProgress: resolved 46, reused 1, downloaded 45, added 46, done\nDone in 1.8s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-yTFiSq/home/profiles/health-smoke\n",
+      "stdout": "dsh: allowed @dsh-workbench/core@1.7.0 for DSH 0.2.3-alpha.4\n",
+      "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
+      "truncated": false
+    },
+    {
+      "name": "install",
+      "startedAt": "2026-12-16T18:03:35.114Z",
+      "durationMs": 2156,
+      "ok": true,
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "orphaned": false,
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @dsh-workbench/core 1.7.0\n\nPackages: +46\n++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 46, reused 0, downloaded 46, added 46, done\nDone in 1.4s using pnpm v11.7.0\n",
+      "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-14T20:03:28.779Z",
-      "durationMs": 4219,
+      "startedAt": "2026-12-16T18:03:37.285Z",
+      "durationMs": 2989,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:45965/?token=a20vJrUVthyyl9d3ATpqgz5DK8y5TSW21qAIcFVE4VQ\n",
+      "stdout": "dsh web: http://127.0.0.1:34531/?token=-hiEMBjVeIH9BlO4Vo3D8EJvWcaT8YIMxb-9ZxsODz0\n",
       "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0",
+        "hostCordis": "4.2.1",
         "footprint": {
           "entries": [
             {
@@ -1402,7 +1415,7 @@
               "disabled": false
             },
             {
-              "id": "bdfacacb",
+              "id": "afca11da",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1424,6 +1437,7 @@
             "workbench_diy_eval",
             "workbench_diy_fill",
             "workbench_diy_find",
+            "workbench_diy_gate",
             "workbench_diy_hover",
             "workbench_diy_html",
             "workbench_diy_install",
@@ -1450,6 +1464,7 @@
             "workbench_diy_surface",
             "workbench_diy_type",
             "workbench_diy_wait",
+            "workbench_logs",
             "workbench_long_tasks_list",
             "workbench_long_tasks_stop",
             "workbench_market_categories",
@@ -2465,7 +2480,7 @@
               "state": 2
             },
             {
-              "id": "bdfacacb",
+              "id": "afca11da",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2483,13 +2498,13 @@
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0"
+    "cordis": "4.2.1"
   },
   "subjects": [
     {
       "name": "@dsh-workbench/core",
-      "version": "1.6.9",
-      "integrity": "sha512-pCXcitwLH+uGcw1WkXmUBq4NMYfbZwEln5PUxDekacm+UQ0M/yJFQx/Emeh7UCMiZ+rN3acsT9dK4JZsUJxH8A==",
+      "version": "1.7.0",
+      "integrity": "sha512-qtGUHX4meok2zYba42qfzniRELF+VeBhYIIUicMR3AB1BuXXv4biyIUtPGOKnoY3o/KNJofzurz7fMNdvf4awg==",
       "resolution": "registry"
     }
   ],
@@ -2509,8 +2524,8 @@
   "hostBundles": [
     "@deepseek-ai/dsh-web-app"
   ],
-  "level": "V3",
-  "declared": true,
+  "level": null,
+  "declared": false,
   "footprintDelta": {
     "entries": [
       {
@@ -2520,7 +2535,7 @@
         "disabled": false
       },
       {
-        "id": "bdfacacb",
+        "id": "afca11da",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
@@ -2538,6 +2553,7 @@
       "workbench_diy_eval",
       "workbench_diy_fill",
       "workbench_diy_find",
+      "workbench_diy_gate",
       "workbench_diy_hover",
       "workbench_diy_html",
       "workbench_diy_install",
@@ -2564,6 +2580,7 @@
       "workbench_diy_surface",
       "workbench_diy_type",
       "workbench_diy_wait",
+      "workbench_logs",
       "workbench_long_tasks_list",
       "workbench_long_tasks_stop",
       "workbench_market_categories",
@@ -2591,5 +2608,10 @@
     ],
     "toolsUnavailable": false,
     "baseline": "host"
+  },
+  "bypassed": true,
+  "bypass": {
+    "level": "V3",
+    "failure": null
   }
 }

@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T20:05:02.403Z",
+  "generatedAt": "2026-12-16T18:05:02.134Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-codex-subscription@3.3.1",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-ZKTX1J",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-ZKTX1J/home",
+  "plugin": "dsh-codex-subscription@3.3.3",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-ARatXF",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-ARatXF/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-14T20:05:02.904Z",
-      "durationMs": 1998,
+      "startedAt": "2026-12-16T18:05:02.572Z",
+      "durationMs": 1751,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-codex-subscription 3.3.1\n\nPackages: +7\n+++++++\nProgress: resolved 7, reused 2, downloaded 5, added 7, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-codex-subscription@3.3.1\nDone in 1s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-ZKTX1J/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-codex-subscription 3.3.3\n\nPackages: +7\n+++++++\nProgress: resolved 7, reused 2, downloaded 5, added 7, done\nDone in 900ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-ARatXF/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-14T20:05:04.906Z",
-      "durationMs": 3669,
+      "startedAt": "2026-12-16T18:05:04.328Z",
+      "durationMs": 3463,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:37165/?token=-Ebx7T70w7dnirrGFuUOMeiXBdkS_oW9szPvXqSCFGE\n",
+      "stdout": "dsh web: http://127.0.0.1:44935/?token=WTc16Bsce8nozIOvmYqWBYJf6QpoqVegak3uTjUEigo\n",
       "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0",
+        "hostCordis": "4.2.1",
         "footprint": {
           "entries": [
             {
@@ -1402,7 +1402,7 @@
               "disabled": false
             },
             {
-              "id": "626aabf4",
+              "id": "69748d39",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1410,6 +1410,7 @@
           ],
           "tools": [
             "codex_image_generate",
+            "codex_sleep",
             "codex_subscription_preferences",
             "team_task_create",
             "team_task_get",
@@ -2406,7 +2407,7 @@
               "state": 2
             },
             {
-              "id": "626aabf4",
+              "id": "69748d39",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2424,13 +2425,13 @@
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0"
+    "cordis": "4.2.1"
   },
   "subjects": [
     {
       "name": "dsh-codex-subscription",
-      "version": "3.3.1",
-      "integrity": "sha512-Bxold4w/nR+dPnM78x9qlmURYxpbrYBYm1qAaNdp/FJQSyZxoWkBq8UvMUsJcvFxqA67Ox9cXDEKfwFOxOrZtQ==",
+      "version": "3.3.3",
+      "integrity": "sha512-XLcQbzxPUBwvZJ9Z18aveH69R3Ijbm/DHNIMsKCKSsRv1kRQ+7p5zqxXArIGeDnebRPTsNX0fFrdyz07xlfSvA==",
       "resolution": "registry"
     }
   ],
@@ -2461,7 +2462,7 @@
         "disabled": false
       },
       {
-        "id": "626aabf4",
+        "id": "69748d39",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
@@ -2469,6 +2470,7 @@
     ],
     "tools": [
       "codex_image_generate",
+      "codex_sleep",
       "codex_subscription_preferences"
     ],
     "toolsUnavailable": false,

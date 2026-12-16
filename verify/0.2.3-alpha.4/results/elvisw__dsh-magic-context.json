@@ -1,55 +1,55 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T20:04:09.220Z",
+  "generatedAt": "2026-12-16T18:03:55.474Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "@elvisw/dsh-magic-context@0.18.15",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Sm02hf",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Sm02hf/home",
+  "plugin": "@elvisw/dsh-magic-context@0.18.16",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-vteKem",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-vteKem/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-12-14T20:04:09.648Z",
-      "durationMs": 152,
+      "startedAt": "2026-12-16T18:03:55.934Z",
+      "durationMs": 108,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed @elvisw/dsh-magic-context@0.18.15 for DSH 0.2.3-alpha.4\n",
+      "stdout": "dsh: allowed @elvisw/dsh-magic-context@0.18.16 for DSH 0.2.3-alpha.4\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-12-14T20:04:09.800Z",
-      "durationMs": 1870,
+      "startedAt": "2026-12-16T18:03:56.043Z",
+      "durationMs": 1430,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @elvisw/dsh-magic-context 0.18.15\n\nPackages: +3\n+++\nProgress: resolved 3, reused 0, downloaded 3, added 3, done\nDone in 1s using pnpm v11.7.0\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @elvisw/dsh-magic-context 0.18.16\n\nPackages: +3\n+++\nProgress: resolved 3, reused 0, downloaded 3, added 3, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  @elvisw/dsh-magic-context@0.18.16\nDone in 794ms using pnpm v11.7.0\n",
       "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-14T20:04:11.676Z",
-      "durationMs": 3378,
+      "startedAt": "2026-12-16T18:03:57.477Z",
+      "durationMs": 2702,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:38773/?token=745XAK1dToATgr-t5cf_rYxXu_kiTXfOT7hbvmHPlMc\n",
-      "stderr": "(node:2898) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n",
+      "stdout": "dsh web: http://127.0.0.1:36501/?token=pRHUHuwHfCcGxtZpeNm_m-3SExDlqZmXFQwQI8oSy2A\n",
+      "stderr": "(node:2739) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0",
+        "hostCordis": "4.2.1",
         "footprint": {
           "entries": [
             {
@@ -1415,7 +1415,7 @@
               "disabled": false
             },
             {
-              "id": "44c5e6b1",
+              "id": "5468f742",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2420,7 +2420,7 @@
               "state": 2
             },
             {
-              "id": "44c5e6b1",
+              "id": "5468f742",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2438,13 +2438,13 @@
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0"
+    "cordis": "4.2.1"
   },
   "subjects": [
     {
       "name": "@elvisw/dsh-magic-context",
-      "version": "0.18.15",
-      "integrity": "sha512-PotHHXThgjuikQlkaEnAobVc0ntGVp1o+IUryBPaYnYTOO2cXVv2SsdL4QOlrnv3WBKObkIa9gRCkByphyP7GQ==",
+      "version": "0.18.16",
+      "integrity": "sha512-V5IuyCwlnuDRPUehSTl6S5X7iD68jS3D+607p8kh8WrqgiWkSziR7+YnzLcKCmjmXBJRuYinmfJV6dGHMG1i9Q==",
       "resolution": "registry"
     }
   ],
@@ -2475,7 +2475,7 @@
         "disabled": false
       },
       {
-        "id": "44c5e6b1",
+        "id": "5468f742",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

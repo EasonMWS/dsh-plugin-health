@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T20:03:51.783Z",
+  "generatedAt": "2026-12-16T18:03:31.123Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-windows-mcp@0.2.23",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-6xqp0Y",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-6xqp0Y/home",
+  "plugin": "dsh-windows-mcp@0.2.24",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-QG4Zy3",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-QG4Zy3/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-14T20:03:52.138Z",
-      "durationMs": 1257,
+      "startedAt": "2026-12-16T18:03:31.385Z",
+      "durationMs": 1077,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-windows-mcp 0.2.23\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-windows-mcp@0.2.23\nDone in 600ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-6xqp0Y/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-windows-mcp 0.2.24\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-windows-mcp@0.2.24\nDone in 551ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-QG4Zy3/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-14T20:03:53.396Z",
-      "durationMs": 6256,
+      "startedAt": "2026-12-16T18:03:32.464Z",
+      "durationMs": 5762,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:43163/?token=53LCqMCBVy7jy2SyGkAXQkLJjH24oq0XKF3VbHYNngY\n",
+      "stdout": "dsh web: http://127.0.0.1:35999/?token=-Oy8IS0K8CiDDkR-7nJi6cqUDdTnOdiJ5NatSMo_9Ww\n",
       "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0",
+        "hostCordis": "4.2.1",
         "footprint": {
           "entries": [
             {
@@ -1408,7 +1408,7 @@
               "disabled": false
             },
             {
-              "id": "84a1e34b",
+              "id": "6fb3c796",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1419,6 +1419,7 @@
             "team_task_get",
             "team_task_list",
             "team_task_update",
+            "windows_computer_use",
             "windows_desktop",
             "windows_mcp_doctor"
           ],
@@ -2412,7 +2413,7 @@
               "state": 2
             },
             {
-              "id": "84a1e34b",
+              "id": "6fb3c796",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2430,13 +2431,13 @@
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0"
+    "cordis": "4.2.1"
   },
   "subjects": [
     {
       "name": "dsh-windows-mcp",
-      "version": "0.2.23",
-      "integrity": "sha512-jPcZl+bBJWClDZAXQkpgH8NUgcBWwzwLO1pgcnrIIh+8XnpyGW4BHOgVdWM9cGQZpuRDXb4IqWBEjNJmuYDVPw==",
+      "version": "0.2.24",
+      "integrity": "sha512-fmfF/R5YTqTIwm12n9CHYhYxyXzeiqG/8l+K1cmbG0qQnIkZzqK6ghW4vASm9g/su5k5OsoI2C38bmICOdLJrQ==",
       "resolution": "registry"
     }
   ],
@@ -2473,13 +2474,14 @@
         "disabled": true
       },
       {
-        "id": "84a1e34b",
+        "id": "6fb3c796",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
     "tools": [
+      "windows_computer_use",
       "windows_desktop",
       "windows_mcp_doctor"
     ],

@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T20:03:16.080Z",
+  "generatedAt": "2026-12-16T18:03:12.505Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "@wjj865-code/dsh-orchestrator@1.8.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-wa40KV",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-wa40KV/home",
+  "plugin": "@wjj865-code/dsh-orchestrator@1.10.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-O7zx9X",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-O7zx9X/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-14T20:03:16.375Z",
-      "durationMs": 2013,
+      "startedAt": "2026-12-16T18:03:13.013Z",
+      "durationMs": 1945,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @wjj865-code/dsh-orchestrator 1.8.0\n\nPackages: +7\n+++++++\nProgress: resolved 7, reused 5, downloaded 2, added 7, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  @wjj865-code/dsh-orchestrator@1.8.0\nDone in 1s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-wa40KV/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @wjj865-code/dsh-orchestrator 1.10.0\n\nPackages: +7\n+++++++\nProgress: resolved 7, reused 0, downloaded 7, added 7, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  @wjj865-code/dsh-orchestrator@1.10.0\nDone in 1.3s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-O7zx9X/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-14T20:03:18.391Z",
-      "durationMs": 2680,
+      "startedAt": "2026-12-16T18:03:14.963Z",
+      "durationMs": 2580,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:43159/?token=p1al0nQCR75LlVQRWyJNrxEzmZeh8IdP0cF0cHixU1s\n",
+      "stdout": "dsh web: http://127.0.0.1:37677/?token=XDDTTu1oOhfb0gHcXvXBwskwXymaiCpoRPO46J0OTBU\n",
       "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0",
+        "hostCordis": "4.2.1",
         "footprint": {
           "entries": [
             {
@@ -1421,7 +1421,7 @@
             },
             {
               "id": "orch-auto-memory",
-              "name": "dsh-auto-memory",
+              "name": "@wjj865-code/dsh-orchestrator/auto-memory",
               "state": 2,
               "disabled": false
             },
@@ -1462,7 +1462,7 @@
               "disabled": false
             },
             {
-              "id": "d8f4b7f1",
+              "id": "d89a886e",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1480,7 +1480,8 @@
             "team_task_create",
             "team_task_get",
             "team_task_list",
-            "team_task_update"
+            "team_task_update",
+            "workspace_active_branches"
           ],
           "toolsUnavailable": false
         },
@@ -2488,7 +2489,7 @@
             },
             {
               "id": "orch-auto-memory",
-              "name": "dsh-auto-memory",
+              "name": "@wjj865-code/dsh-orchestrator/auto-memory",
               "state": 2
             },
             {
@@ -2522,7 +2523,7 @@
               "state": 2
             },
             {
-              "id": "d8f4b7f1",
+              "id": "d89a886e",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2540,13 +2541,13 @@
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0"
+    "cordis": "4.2.1"
   },
   "subjects": [
     {
       "name": "@wjj865-code/dsh-orchestrator",
-      "version": "1.8.0",
-      "integrity": "sha512-WO6+G9ip51F8eXtHieOUXPcxJsgrYmd0ZfV9vkCrzHg+nZQM7wFXNH3NKWpB1udBdG3RfMnP2GifeJgrPXCNjA==",
+      "version": "1.10.0",
+      "integrity": "sha512-J0bxeqC7e9hSv5W9nmvwrXIx5hZqc1TOmxzzIwJLQXbQa88RRESLzP87w+/UZ9dMfmzdjZ4KQOovSGhIn4VQIA==",
       "resolution": "registry"
     }
   ],
@@ -2596,7 +2597,7 @@
       },
       {
         "id": "orch-auto-memory",
-        "name": "dsh-auto-memory",
+        "name": "@wjj865-code/dsh-orchestrator/auto-memory",
         "state": 2,
         "disabled": false
       },
@@ -2637,7 +2638,7 @@
         "disabled": false
       },
       {
-        "id": "d8f4b7f1",
+        "id": "d89a886e",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
@@ -2651,7 +2652,8 @@
       "memory_read",
       "memory_search",
       "memory_write",
-      "orch_mode"
+      "orch_mode",
+      "workspace_active_branches"
     ],
     "toolsUnavailable": false,
     "baseline": "host"

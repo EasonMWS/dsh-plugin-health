@@ -1,55 +1,55 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T20:05:20.267Z",
+  "generatedAt": "2026-12-16T18:05:13.503Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-deep-ptc-mode@2.9.6",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-0vV2rK",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-0vV2rK/home",
+  "plugin": "dsh-deep-ptc-mode@2.9.8",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-7vC0yG",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-7vC0yG/home",
   "profile": "health-smoke",
   "ok": false,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-12-14T20:05:20.731Z",
-      "durationMs": 183,
+      "startedAt": "2026-12-16T18:05:13.942Z",
+      "durationMs": 176,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed dsh-deep-ptc-mode@2.9.6 for DSH 0.2.3-alpha.4\n",
+      "stdout": "dsh: allowed dsh-deep-ptc-mode@2.9.8 for DSH 0.2.3-alpha.4\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-12-14T20:05:20.914Z",
-      "durationMs": 1979,
+      "startedAt": "2026-12-16T18:05:14.118Z",
+      "durationMs": 1763,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-deep-ptc-mode 2.9.6\n\nPackages: +3\n+++\nProgress: resolved 3, reused 0, downloaded 3, added 3, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-deep-ptc-mode@2.9.6\nDone in 1s using pnpm v11.7.0\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-deep-ptc-mode 2.9.8\n\nPackages: +3\n+++\nProgress: resolved 3, reused 0, downloaded 3, added 3, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-deep-ptc-mode@2.9.8\nDone in 926ms using pnpm v11.7.0\n",
       "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-14T20:05:22.896Z",
-      "durationMs": 3322,
+      "startedAt": "2026-12-16T18:05:15.885Z",
+      "durationMs": 3292,
       "ok": false,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
       "stdout": "",
-      "stderr": "dsh: warning: 1 entry did not activate\ndeep-ptc-settings (dsh-deep-ptc-mode): Error: Deep PTC 2.9 requires a DSH RC starting at 0.3.0-rc.1. Detected: 0.2.3-alpha.4\n    at assertRcHost (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-0vV2rK/home/profiles/health-smoke/node_modules/dsh-deep-ptc-mode/lib/core/rc-version.mjs:13:37)\n    at new apply (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-0vV2rK/home/profiles/health-smoke/node_modules/dsh-deep-ptc-mode/lib/index.mjs:121:3)\n    at Fiber.execute (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:385:24)\n    at file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:460:34\n",
+      "stderr": "dsh: warning: 1 entry did not activate\ndeep-ptc-settings (dsh-deep-ptc-mode): Error: Deep PTC 2.9 requires a DSH RC starting at 0.3.0-rc.1. Detected: 0.2.3-alpha.4\n    at assertRcHost (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-7vC0yG/home/profiles/health-smoke/node_modules/dsh-deep-ptc-mode/lib/core/rc-version.mjs:13:37)\n    at new apply (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-7vC0yG/home/profiles/health-smoke/node_modules/dsh-deep-ptc-mode/lib/index.mjs:121:3)\n    at Fiber.execute (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:385:24)\n    at file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:460:34\n",
       "truncated": false,
       "details": {
         "ok": false,
         "stage": "boot",
-        "hostCordis": "4.2.0",
+        "hostCordis": "4.2.1",
         "footprint": {
           "entries": [
             {
@@ -1415,7 +1415,7 @@
               "disabled": false
             },
             {
-              "id": "fd0a2647",
+              "id": "9505d38c",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1441,13 +1441,13 @@
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0"
+    "cordis": "4.2.1"
   },
   "subjects": [
     {
       "name": "dsh-deep-ptc-mode",
-      "version": "2.9.6",
-      "integrity": "sha512-L9DBqqJpbMrfK5p6ydTzZVta6pByYfMyzfVbHq76/1ZNomqNyh9Zk/ewt4tEiHrlirRKGs6Phg2jjVkt9/0Thg==",
+      "version": "2.9.8",
+      "integrity": "sha512-A44O9uZ93C542kA9EgMTpbyKsq5mnNmiYyyCaxjMxkmXvtq7e/L11NwfOKCxSGW4QgcFi6NiaFaI/WWJxTs74A==",
       "resolution": "registry"
     }
   ],
@@ -1483,7 +1483,7 @@
         "disabled": false
       },
       {
-        "id": "fd0a2647",
+        "id": "9505d38c",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
