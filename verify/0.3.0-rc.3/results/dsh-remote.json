@@ -1,49 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T18:01:49.317Z",
+  "generatedAt": "2026-12-17T13:14:19.728Z",
   "hostVersion": "0.3.0-rc.3",
-  "plugin": "dsh-remote@1.6.11",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-sZk56w",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-sZk56w/home",
+  "plugin": "dsh-remote@2.0.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-mPc94O",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-mPc94O/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
-      "name": "allow-version",
-      "startedAt": "2026-12-16T18:01:49.708Z",
-      "durationMs": 189,
-      "ok": true,
-      "exitCode": 0,
-      "signal": null,
-      "timedOut": false,
-      "orphaned": false,
-      "stdout": "dsh: allowed dsh-remote@1.6.11 for DSH 0.3.0-rc.3\n",
-      "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
-      "truncated": false
-    },
-    {
       "name": "install",
-      "startedAt": "2026-12-16T18:01:49.993Z",
-      "durationMs": 1857,
+      "startedAt": "2026-12-17T13:14:20.144Z",
+      "durationMs": 1839,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-remote 1.6.11\n\nPackages: +7\n+++++++\nProgress: resolved 7, reused 1, downloaded 6, added 7, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-remote@1.6.11\nDone in 960ms using pnpm v11.7.0\n",
-      "stderr": "",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-remote 2.0.0\n\nPackages: +7\n+++++++\nProgress: resolved 7, reused 0, downloaded 7, added 7, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-remote@2.0.0\nDone in 1s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-mPc94O/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-16T18:01:51.852Z",
-      "durationMs": 2794,
+      "startedAt": "2026-12-17T13:14:21.987Z",
+      "durationMs": 3278,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:35791/?token=aVexH8LsPWKUSqFl_10lwXzd5rJ_jJSKmuSVUGr-31k\n",
+      "stdout": "dsh web: http://127.0.0.1:46299/?token=8byBGqXRkbYVDSiIUP-w3bXL6qSwYU0sMCus2rypZsw\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1457,7 +1444,7 @@
               "disabled": false
             },
             {
-              "id": "c309389c",
+              "id": "ab0b821d",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1489,6 +1476,7 @@
             "rw_remove",
             "rw_search",
             "rw_stat",
+            "rw_studio",
             "rw_sync",
             "rw_upload",
             "rw_write_file",
@@ -2517,7 +2505,7 @@
               "state": 2
             },
             {
-              "id": "c309389c",
+              "id": "ab0b821d",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2540,8 +2528,8 @@
   "subjects": [
     {
       "name": "dsh-remote",
-      "version": "1.6.11",
-      "integrity": "sha512-7AlUiofdfjIMDFabMZzxYF5ZDUeu1oFBusy11RH+JWD5pZTEWhHHxdlfVh4V4UlvbbAvfmJMWlC12/f6XyExKw==",
+      "version": "2.0.0",
+      "integrity": "sha512-Yiz6WMjz8tvHMhhzd5pGIm08yfvf6e7VQcvzJ36HS8BtH5ZoIZgItYLYypeRBVEoxfu8jdYEAq9QkGvBy9XUJw==",
       "resolution": "registry"
     }
   ],
@@ -2561,8 +2549,8 @@
   "hostBundles": [
     "@deepseek-ai/dsh-web-app"
   ],
-  "level": null,
-  "declared": false,
+  "level": "V3",
+  "declared": true,
   "footprintDelta": {
     "entries": [
       {
@@ -2572,7 +2560,7 @@
         "disabled": false
       },
       {
-        "id": "c309389c",
+        "id": "ab0b821d",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
@@ -2604,16 +2592,12 @@
       "rw_remove",
       "rw_search",
       "rw_stat",
+      "rw_studio",
       "rw_sync",
       "rw_upload",
       "rw_write_file"
     ],
     "toolsUnavailable": false,
     "baseline": "host"
-  },
-  "bypassed": true,
-  "bypass": {
-    "level": "V3",
-    "failure": null
   }
 }

@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T20:04:24.651Z",
+  "generatedAt": "2026-12-17T13:18:25.293Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-xdpool@3.4.3",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-HQby48",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-HQby48/home",
+  "plugin": "dsh-xdpool@3.4.4",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-tISEm2",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-tISEm2/home",
   "profile": "health-smoke",
-  "ok": true,
+  "ok": false,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-14T20:04:25.185Z",
-      "durationMs": 2212,
+      "startedAt": "2026-12-17T13:18:25.714Z",
+      "durationMs": 2532,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-xdpool 3.4.3\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-xdpool@3.4.3\nDone in 1s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-HQby48/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-xdpool 3.4.4\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-xdpool@3.4.4\nDone in 1.4s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-tISEm2/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-14T20:04:27.400Z",
-      "durationMs": 22180,
-      "ok": true,
-      "exitCode": 0,
+      "startedAt": "2026-12-17T13:18:28.470Z",
+      "durationMs": 2133,
+      "ok": false,
+      "exitCode": 1,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:40115/?token=SVrSwdNGBqnxP3J0uKF1WHv0SHFVCUc_VGt1xmNhThY\n",
-      "stderr": "",
+      "stdout": "dsh web: http://127.0.0.1:37763/?token=P-tvGdwf_LmcpodjBhfEMZ-vMzPefIrObwAo54iyTC8\n",
+      "stderr": "dsh: fatal load failure: Error: workbuddy shim has no listening address\n    at Object.baseUrl (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-tISEm2/home/profiles/health-smoke/node_modules/dsh-xdpool/lib/index.js:43047:62)\n    at buildModels (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-tISEm2/home/profiles/health-smoke/node_modules/dsh-xdpool/lib/index.js:32376:27)\n    at makeProvider (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-tISEm2/home/profiles/health-smoke/node_modules/dsh-xdpool/lib/index.js:32427:13)\n    at Object.invalidate (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-tISEm2/home/profiles/health-smoke/node_modules/dsh-xdpool/lib/index.js:32457:65)\n    at invalidateCatalog (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-tISEm2/home/profiles/health-smoke/node_modules/dsh-xdpool/lib/index.js:49219:32)\n    at file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-tISEm2/home/profiles/health-smoke/node_modules/dsh-xdpool/lib/index.js:49301:5\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0",
+        "hostCordis": "4.2.1",
         "footprint": {
           "entries": [
             {
@@ -1402,7 +1402,7 @@
               "disabled": false
             },
             {
-              "id": "05a589ff",
+              "id": "c89d0bc8",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2404,7 +2404,7 @@
               "state": 2
             },
             {
-              "id": "05a589ff",
+              "id": "c89d0bc8",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2422,13 +2422,13 @@
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0"
+    "cordis": "4.2.1"
   },
   "subjects": [
     {
       "name": "dsh-xdpool",
-      "version": "3.4.3",
-      "integrity": "sha512-USANR0H7QqVB7zum+asSooo4pseanxkuGvISwJLAd/4WhLq+SHwPqo84X3IrFO884oj4cDPTK50TIY7igE1wAg==",
+      "version": "3.4.4",
+      "integrity": "sha512-CuJm94i14exfEfJEGCGbCFuQMQRqEaRJdzonYxlQauatI84VzRf+dtUeYfFj357jns9mvRpPQ1A6QSVhPpj27g==",
       "resolution": "registry"
     }
   ],
@@ -2448,7 +2448,12 @@
   "hostBundles": [
     "@deepseek-ai/dsh-web-app"
   ],
-  "level": "V3",
+  "failure": {
+    "stage": "runtime",
+    "kind": "unknown",
+    "detail": "dsh: fatal load failure: Error: workbuddy shim has no listening address"
+  },
+  "level": "V2",
   "declared": true,
   "footprintDelta": {
     "entries": [
@@ -2459,7 +2464,7 @@
         "disabled": false
       },
       {
-        "id": "05a589ff",
+        "id": "c89d0bc8",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

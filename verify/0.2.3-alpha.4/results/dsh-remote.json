@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T18:03:55.016Z",
+  "generatedAt": "2026-12-17T13:18:19.865Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-remote@1.6.11",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-P4VXXr",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-P4VXXr/home",
+  "plugin": "dsh-remote@2.0.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-EOLrab",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-EOLrab/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-16T18:03:55.396Z",
-      "durationMs": 2551,
+      "startedAt": "2026-12-17T13:18:20.253Z",
+      "durationMs": 1866,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-remote 1.6.11\n\nPackages: +7\n+++++++\nProgress: resolved 7, reused 0, downloaded 7, added 7, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-remote@1.6.11\nDone in 1.6s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-P4VXXr/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-remote 2.0.0\n\nPackages: +7\n+++++++\nProgress: resolved 7, reused 0, downloaded 7, added 7, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-remote@2.0.0\nDone in 1s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-EOLrab/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-16T18:03:58.071Z",
-      "durationMs": 2475,
+      "startedAt": "2026-12-17T13:18:22.122Z",
+      "durationMs": 2961,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:43965/?token=bj6Oq-vwf_xWGmu_z-TVHHWAulPcnVid4gE_LHdgIjk\n",
+      "stdout": "dsh web: http://127.0.0.1:44695/?token=7AZg5hnhEH7gDQofLwkhcdMNcRRwq_CGaEggNPkyshc\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1402,7 +1402,7 @@
               "disabled": false
             },
             {
-              "id": "a094b866",
+              "id": "d4d285de",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1434,6 +1434,7 @@
             "rw_remove",
             "rw_search",
             "rw_stat",
+            "rw_studio",
             "rw_sync",
             "rw_upload",
             "rw_write_file",
@@ -2432,7 +2433,7 @@
               "state": 2
             },
             {
-              "id": "a094b866",
+              "id": "d4d285de",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2455,8 +2456,8 @@
   "subjects": [
     {
       "name": "dsh-remote",
-      "version": "1.6.11",
-      "integrity": "sha512-7AlUiofdfjIMDFabMZzxYF5ZDUeu1oFBusy11RH+JWD5pZTEWhHHxdlfVh4V4UlvbbAvfmJMWlC12/f6XyExKw==",
+      "version": "2.0.0",
+      "integrity": "sha512-Yiz6WMjz8tvHMhhzd5pGIm08yfvf6e7VQcvzJ36HS8BtH5ZoIZgItYLYypeRBVEoxfu8jdYEAq9QkGvBy9XUJw==",
       "resolution": "registry"
     }
   ],
@@ -2487,7 +2488,7 @@
         "disabled": false
       },
       {
-        "id": "a094b866",
+        "id": "d4d285de",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
@@ -2519,6 +2520,7 @@
       "rw_remove",
       "rw_search",
       "rw_stat",
+      "rw_studio",
       "rw_sync",
       "rw_upload",
       "rw_write_file"

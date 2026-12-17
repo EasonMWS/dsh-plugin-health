@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T18:02:09.709Z",
+  "generatedAt": "2026-12-17T13:14:17.862Z",
   "hostVersion": "0.3.0-rc.3",
-  "plugin": "dsh-perm-gate@5.10.83",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-UeQkdT",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-UeQkdT/home",
+  "plugin": "dsh-perm-gate@5.10.84",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-LkWgqY",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-LkWgqY/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-16T18:02:10.149Z",
-      "durationMs": 2036,
+      "startedAt": "2026-12-17T13:14:18.347Z",
+      "durationMs": 2140,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-perm-gate 5.10.83\n\nPackages: +7\n+++++++\nProgress: resolved 7, reused 4, downloaded 3, added 7, done\nDone in 1.1s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-UeQkdT/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-perm-gate 5.10.84\n\nPackages: +7\n+++++++\nProgress: resolved 7, reused 1, downloaded 6, added 7, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-perm-gate@5.10.84\nDone in 1.1s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-LkWgqY/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-16T18:02:12.189Z",
-      "durationMs": 3558,
+      "startedAt": "2026-12-17T13:14:20.495Z",
+      "durationMs": 3859,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:44681/?token=SLVxK-bgyqBszVQ_6-X7mq5zfFmFtADqrY89UsSH9C0\n",
-      "stderr": "[dsh-perm-gate] settings generation = rc1.loader (rc.1+: loader 自动注册 ns,update 直接成功;register-retry 兜底永不命中)\n[dsh-perm-gate] session sweep skipped: ENOENT: no such file or directory, open '/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-UeQkdT/home/storages/workspace.json'\n[dsh-perm-gate] rules seed write failed: Error: cannot get required service \"profileContext\" in inactive context\n    at Proxy.commit (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-config-editor/lib/index.js:289:37)\n    at async file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-config-editor/lib/index.js:208:4\n    at async withFileLock (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-atomic-write/lib/index.js:232:10)\n    at async withFileLock (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-atomic-write/lib/index.js:232:10)\n    at async locked (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-config-editor/lib/index.js:234:4)\n    at async Proxy.exclusive (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-config-editor/lib/index.js:237:3)\n    at async Proxy.replaceConfig (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-config-editor/lib/index.js:187:3)\n    at async Proxy.edit (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-config-editor/lib/index.js:116:3)\n[dsh-perm-gate] preset deny table 播种失败（不阻断启动，下次激活重试）: Error: cannot get required service \"profileContext\" in inactive context\n    at get homePatchPath (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-config-editor/lib/index.js:49:33)\n    at Reflect.get (<anonymous>)\n    at Object.get (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:142:26)\n    at Reflect.get (<anonymous>)\n    at Object.get (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:100:19)\n    at Reflect.get (<anonymous>)\n    at Object.get (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:100:19)\n    at Reflect.get (<anonymous>)\n",
+      "stdout": "dsh web: http://127.0.0.1:40623/?token=YeUn0vN0bBmCUbp10pgRf2gR-TJ9uUlW4Wc00p6uIFE\n",
+      "stderr": "[dsh-perm-gate] settings generation = rc1.loader (rc.1+: loader 自动注册 ns,update 直接成功;register-retry 兜底永不命中)\n[dsh-perm-gate] session sweep skipped: ENOENT: no such file or directory, open '/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-LkWgqY/home/storages/workspace.json'\n[dsh-perm-gate] rules seed write failed: Error: cannot get required service \"profileContext\" in inactive context\n    at Proxy.commit (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-config-editor/lib/index.js:289:37)\n    at async file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-config-editor/lib/index.js:208:4\n    at async withFileLock (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-atomic-write/lib/index.js:232:10)\n    at async withFileLock (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-atomic-write/lib/index.js:232:10)\n    at async locked (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-config-editor/lib/index.js:234:4)\n    at async Proxy.exclusive (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-config-editor/lib/index.js:237:3)\n    at async Proxy.replaceConfig (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-config-editor/lib/index.js:187:3)\n    at async Proxy.edit (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-config-editor/lib/index.js:116:3)\n[dsh-perm-gate] preset deny table 播种失败（不阻断启动，下次激活重试）: Error: cannot get required service \"profileContext\" in inactive context\n    at get homePatchPath (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-config-editor/lib/index.js:49:33)\n    at Reflect.get (<anonymous>)\n    at Object.get (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:142:26)\n    at Reflect.get (<anonymous>)\n    at Object.get (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:100:19)\n    at Reflect.get (<anonymous>)\n    at Object.get (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:100:19)\n    at Reflect.get (<anonymous>)\n",
       "truncated": false,
       "details": {
         "ok": true,
@@ -1444,7 +1444,7 @@
               "disabled": false
             },
             {
-              "id": "0ee0b59b",
+              "id": "2e5109ea",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2476,7 +2476,7 @@
               "state": 2
             },
             {
-              "id": "0ee0b59b",
+              "id": "2e5109ea",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2499,8 +2499,8 @@
   "subjects": [
     {
       "name": "dsh-perm-gate",
-      "version": "5.10.83",
-      "integrity": "sha512-3Z49koOnSDbMIRGgI6c+c6dMYp+hd+tRactVXpK2ddlHc0c7ZcrPRi95X89lSmvRlQRWfW0Qxu6hfkPtti1tgA==",
+      "version": "5.10.84",
+      "integrity": "sha512-HZ6sfeHBUJyrPqbBm/SnUNz4YvJOnDVaNsPllKuB8pCl0mbr+W3GEveqoP11oklnWAVzUXT+1pb36ogmphTJ3g==",
       "resolution": "registry"
     }
   ],
@@ -2531,7 +2531,7 @@
         "disabled": false
       },
       {
-        "id": "0ee0b59b",
+        "id": "2e5109ea",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

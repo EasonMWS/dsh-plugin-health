@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T18:01:37.692Z",
+  "generatedAt": "2026-12-17T13:14:18.493Z",
   "hostVersion": "0.3.0-rc.3",
-  "plugin": "@wjj865-code/dsh-orchestrator@1.10.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-5cQVn5",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-5cQVn5/home",
+  "plugin": "@wjj865-code/dsh-orchestrator@2.2.1",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Lo279H",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Lo279H/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-16T18:01:38.067Z",
-      "durationMs": 1486,
+      "startedAt": "2026-12-17T13:14:19.160Z",
+      "durationMs": 2485,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @wjj865-code/dsh-orchestrator 1.10.0\n\nPackages: +7\n+++++++\nProgress: resolved 7, reused 5, downloaded 2, added 7, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  @wjj865-code/dsh-orchestrator@1.10.0\nDone in 783ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-5cQVn5/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @wjj865-code/dsh-orchestrator 2.2.1\n\nPackages: +7\n+++++++\nProgress: resolved 7, reused 0, downloaded 7, added 7, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  @wjj865-code/dsh-orchestrator@2.2.1\nDone in 1.4s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Lo279H/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-16T18:01:39.556Z",
-      "durationMs": 3036,
+      "startedAt": "2026-12-17T13:14:21.655Z",
+      "durationMs": 4605,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:46695/?token=kknDDNCUuv985_yU3n5JMEBuRRC22Z05M8OmJzYlzmk\n",
+      "stdout": "dsh web: http://127.0.0.1:39897/?token=oyFyHGC3nZ0QWL2sQLfov0jEHUpciJ9kf_v5BWcmFBI\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1450,6 +1450,12 @@
               "disabled": false
             },
             {
+              "id": "orch-sentinel-runtime",
+              "name": "@wjj865-code/dsh-orchestrator/sentinel",
+              "state": 2,
+              "disabled": false
+            },
+            {
               "id": "orch-cabin",
               "name": "@wjj865-code/dsh-orchestrator/cabin",
               "state": 2,
@@ -1504,7 +1510,13 @@
               "disabled": false
             },
             {
-              "id": "dd5305d1",
+              "id": "orch-sentinel-preset",
+              "name": "@deepseek-ai/dsh-agent-preset",
+              "state": 2,
+              "disabled": false
+            },
+            {
+              "id": "d6267b22",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1528,8 +1540,8 @@
           "toolsUnavailable": false
         },
         "hostContract": {
-          "checked": 208,
-          "active": 208
+          "checked": 209,
+          "active": 209
         },
         "assertions": {
           "bootOnly": true,
@@ -2550,6 +2562,11 @@
               "state": 2
             },
             {
+              "id": "orch-sentinel-runtime",
+              "name": "@wjj865-code/dsh-orchestrator/sentinel",
+              "state": 2
+            },
+            {
               "id": "orch-cabin",
               "name": "@wjj865-code/dsh-orchestrator/cabin",
               "state": 2
@@ -2595,7 +2612,12 @@
               "state": 2
             },
             {
-              "id": "dd5305d1",
+              "id": "orch-sentinel-preset",
+              "name": "@deepseek-ai/dsh-agent-preset",
+              "state": 2
+            },
+            {
+              "id": "d6267b22",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2618,8 +2640,8 @@
   "subjects": [
     {
       "name": "@wjj865-code/dsh-orchestrator",
-      "version": "1.10.0",
-      "integrity": "sha512-J0bxeqC7e9hSv5W9nmvwrXIx5hZqc1TOmxzzIwJLQXbQa88RRESLzP87w+/UZ9dMfmzdjZ4KQOovSGhIn4VQIA==",
+      "version": "2.2.1",
+      "integrity": "sha512-VXY0MxYI8fCRCJexYeMF/RclmqeJ/oaQPJD5a574Kx1182GwFX+oOfkk1+y4vEzR2A3gYoU9E8mqSQPnn2GNZw==",
       "resolution": "registry"
     }
   ],
@@ -2652,6 +2674,12 @@
       {
         "id": "orchestrator",
         "name": "@wjj865-code/dsh-orchestrator",
+        "state": 2,
+        "disabled": false
+      },
+      {
+        "id": "orch-sentinel-runtime",
+        "name": "@wjj865-code/dsh-orchestrator/sentinel",
         "state": 2,
         "disabled": false
       },
@@ -2710,7 +2738,13 @@
         "disabled": false
       },
       {
-        "id": "dd5305d1",
+        "id": "orch-sentinel-preset",
+        "name": "@deepseek-ai/dsh-agent-preset",
+        "state": 2,
+        "disabled": false
+      },
+      {
+        "id": "d6267b22",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

@@ -1,49 +1,49 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T18:04:00.437Z",
+  "generatedAt": "2026-12-17T13:18:38.167Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "@mars-sea/dsh-commandcode-provider@0.21.1",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-NTS4dc",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-NTS4dc/home",
+  "plugin": "@mars-sea/dsh-commandcode-provider@0.21.2",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-c48QI9",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-c48QI9/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-12-16T18:04:00.777Z",
-      "durationMs": 120,
+      "startedAt": "2026-12-17T13:18:38.609Z",
+      "durationMs": 107,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed @mars-sea/dsh-commandcode-provider@0.21.1 for DSH 0.2.3-alpha.4\n",
+      "stdout": "dsh: allowed @mars-sea/dsh-commandcode-provider@0.21.2 for DSH 0.2.3-alpha.4\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-12-16T18:04:00.898Z",
-      "durationMs": 1547,
+      "startedAt": "2026-12-17T13:18:38.716Z",
+      "durationMs": 1701,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @mars-sea/dsh-commandcode-provider 0.21.1\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 845ms using pnpm v11.7.0\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @mars-sea/dsh-commandcode-provider 0.21.2\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  @mars-sea/dsh-commandcode-provider@0.21.2\nDone in 1s using pnpm v11.7.0\n",
       "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-16T18:04:02.452Z",
-      "durationMs": 2124,
+      "startedAt": "2026-12-17T13:18:40.426Z",
+      "durationMs": 2710,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:36101/?token=kbGUcmqDjGo3OUqLJu4b22aiSQy_3ja0L8LwWfJVxu0\n",
+      "stdout": "dsh web: http://127.0.0.1:38383/?token=DzAQ1SfisgB6QyneUPEucePuAkwYTPM5cqbUtcrJomQ\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1415,7 +1415,7 @@
               "disabled": false
             },
             {
-              "id": "086f578b",
+              "id": "0a375bdb",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2417,7 +2417,7 @@
               "state": 2
             },
             {
-              "id": "086f578b",
+              "id": "0a375bdb",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2440,8 +2440,8 @@
   "subjects": [
     {
       "name": "@mars-sea/dsh-commandcode-provider",
-      "version": "0.21.1",
-      "integrity": "sha512-o8I4PijFvsEfCBVRO53PClqe7j8e3UtJgFE4KJcBHtYGQW2wVLn0G3ky7Cs3DtlXXwqbiuZdF8UsPTEJqoX90Q==",
+      "version": "0.21.2",
+      "integrity": "sha512-F3t2bU0Pu8qOFV0MJE3bYlN/5JSlZ1R/4RTQKQeTdYB+NHxme92E3WZLrXJnqkaIPWPREzqLFQdx5yRd0hDNkQ==",
       "resolution": "registry"
     }
   ],
@@ -2472,7 +2472,7 @@
         "disabled": false
       },
       {
-        "id": "086f578b",
+        "id": "0a375bdb",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
