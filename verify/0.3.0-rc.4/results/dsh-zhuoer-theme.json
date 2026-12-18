@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T20:03:06.878Z",
-  "hostVersion": "0.2.3-alpha.4",
-  "plugin": "@restregular/dsh-memory@0.60.2",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-t5wUDf",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-t5wUDf/home",
+  "generatedAt": "2026-12-18T09:42:53.933Z",
+  "hostVersion": "0.3.0-rc.4",
+  "plugin": "dsh-zhuoer-theme@0.7.30",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-BfiXIj",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-BfiXIj/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-14T20:03:07.280Z",
-      "durationMs": 1734,
+      "startedAt": "2026-12-18T09:42:54.392Z",
+      "durationMs": 1751,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ @restregular/dsh-memory 0.60.2\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 941ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-t5wUDf/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-zhuoer-theme 0.7.30\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 743ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-BfiXIj/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-14T20:03:09.016Z",
-      "durationMs": 3004,
+      "startedAt": "2026-12-18T09:42:56.145Z",
+      "durationMs": 2029,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "[dsh-memory-panel] 路由已注册 /memory/api\ndsh web: http://127.0.0.1:44153/?token=EMlwNaSF3WXPNrJRfH1W3hmR6uBEzqgEPiH5qtNCeaM\n",
+      "stdout": "dsh web: http://127.0.0.1:38737/?token=xeWH4vZieFr_8ziAN7HW4Oz80zfetg6_TrRTluJ_PlI\n",
       "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0",
+        "hostCordis": "4.2.1",
         "footprint": {
           "entries": [
             {
@@ -234,6 +234,12 @@
             {
               "id": "working-directory",
               "name": "@deepseek-ai/dsh-working-directory",
+              "state": 2,
+              "disabled": false
+            },
+            {
+              "id": "working-directory-context",
+              "name": "@deepseek-ai/dsh-working-directory-context",
               "state": 2,
               "disabled": false
             },
@@ -664,8 +670,8 @@
               "disabled": false
             },
             {
-              "id": "dsh-memory",
-              "name": "@restregular/dsh-memory",
+              "id": "dsh-zhuoer-theme",
+              "name": "dsh-zhuoer-theme",
               "state": 2,
               "disabled": false
             },
@@ -1078,6 +1084,18 @@
               "disabled": false
             },
             {
+              "id": "device-hub",
+              "name": "@deepseek-ai/dsh-device-hub",
+              "state": 2,
+              "disabled": false
+            },
+            {
+              "id": "ui-device-info",
+              "name": "@deepseek-ai/dsh-client-ui-device-info",
+              "state": 2,
+              "disabled": false
+            },
+            {
               "id": "remote-connection",
               "name": "@deepseek-ai/dsh-client-remote-connection",
               "state": 2,
@@ -1336,6 +1354,12 @@
               "disabled": false
             },
             {
+              "id": "deepseek-chat-import",
+              "name": "@deepseek-ai/dsh-deepseek-chat-import",
+              "state": 2,
+              "disabled": false
+            },
+            {
               "id": "ui-settings-shell",
               "name": "@deepseek-ai/dsh-client-ui-settings-shell",
               "state": 2,
@@ -1378,7 +1402,25 @@
               "disabled": false
             },
             {
+              "id": "ui-cua",
+              "name": "@deepseek-ai/dsh-cua",
+              "state": null,
+              "disabled": true
+            },
+            {
+              "id": "cua-runtime",
+              "name": "@deepseek-ai/dsh-cua/runtime-group",
+              "state": 2,
+              "disabled": false
+            },
+            {
               "id": "preset-standard",
+              "name": "@deepseek-ai/dsh-agent-preset",
+              "state": 2,
+              "disabled": false
+            },
+            {
+              "id": "preset-chat",
               "name": "@deepseek-ai/dsh-agent-preset",
               "state": 2,
               "disabled": false
@@ -1402,32 +1444,24 @@
               "disabled": false
             },
             {
-              "id": "8c412fe8",
+              "id": "ef7bf6b3",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
           "tools": [
-            "memory_block",
-            "memory_forget",
-            "memory_get",
-            "memory_hooks",
-            "memory_list",
-            "memory_move",
-            "memory_save",
-            "memory_scopes",
-            "memory_search",
             "team_task_create",
             "team_task_get",
             "team_task_list",
-            "team_task_update"
+            "team_task_update",
+            "zhuoer_theme_generate"
           ],
           "toolsUnavailable": false
         },
         "hostContract": {
-          "checked": 195,
-          "active": 195
+          "checked": 201,
+          "active": 201
         },
         "assertions": {
           "bootOnly": true,
@@ -1590,6 +1624,11 @@
             {
               "id": "working-directory",
               "name": "@deepseek-ai/dsh-working-directory",
+              "state": 2
+            },
+            {
+              "id": "working-directory-context",
+              "name": "@deepseek-ai/dsh-working-directory-context",
               "state": 2
             },
             {
@@ -1823,8 +1862,8 @@
               "state": 2
             },
             {
-              "id": "dsh-memory",
-              "name": "@restregular/dsh-memory",
+              "id": "dsh-zhuoer-theme",
+              "name": "dsh-zhuoer-theme",
               "state": 2
             },
             {
@@ -2143,6 +2182,16 @@
               "state": 2
             },
             {
+              "id": "device-hub",
+              "name": "@deepseek-ai/dsh-device-hub",
+              "state": 2
+            },
+            {
+              "id": "ui-device-info",
+              "name": "@deepseek-ai/dsh-client-ui-device-info",
+              "state": 2
+            },
+            {
               "id": "remote-connection",
               "name": "@deepseek-ai/dsh-client-remote-connection",
               "state": 2
@@ -2358,6 +2407,11 @@
               "state": 2
             },
             {
+              "id": "deepseek-chat-import",
+              "name": "@deepseek-ai/dsh-deepseek-chat-import",
+              "state": 2
+            },
+            {
               "id": "ui-settings-shell",
               "name": "@deepseek-ai/dsh-client-ui-settings-shell",
               "state": 2
@@ -2393,7 +2447,17 @@
               "state": 2
             },
             {
+              "id": "cua-runtime",
+              "name": "@deepseek-ai/dsh-cua/runtime-group",
+              "state": 2
+            },
+            {
               "id": "preset-standard",
+              "name": "@deepseek-ai/dsh-agent-preset",
+              "state": 2
+            },
+            {
+              "id": "preset-chat",
               "name": "@deepseek-ai/dsh-agent-preset",
               "state": 2
             },
@@ -2413,7 +2477,7 @@
               "state": 2
             },
             {
-              "id": "8c412fe8",
+              "id": "ef7bf6b3",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2427,17 +2491,17 @@
     "version": "3.4.0"
   },
   "runtimeEnv": {
-    "node": "v22.23.5",
+    "node": "v22.24.0",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0"
+    "cordis": "4.2.1"
   },
   "subjects": [
     {
-      "name": "@restregular/dsh-memory",
-      "version": "0.60.2",
-      "integrity": "sha512-d5BjwjzlxCv5We1DzCgL0BIrCU35UGWo3T6v59eZJ+p0JGb7tMIAmNZ4E7dH6Gh5cMK/2Pwq/8ef7huLeMlI/A==",
+      "name": "dsh-zhuoer-theme",
+      "version": "0.7.30",
+      "integrity": "sha512-TO5f2ZlMNJ8qoC3nQ6ofGvrcSkNoWP3jVUWwns/JX1KRLWKVDCPeifALqNYOU3l/KuP1A4YeHSajcmi12Ki/cA==",
       "resolution": "registry"
     }
   ],
@@ -2462,28 +2526,20 @@
   "footprintDelta": {
     "entries": [
       {
-        "id": "dsh-memory",
-        "name": "@restregular/dsh-memory",
+        "id": "dsh-zhuoer-theme",
+        "name": "dsh-zhuoer-theme",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "8c412fe8",
+        "id": "ef7bf6b3",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
     "tools": [
-      "memory_block",
-      "memory_forget",
-      "memory_get",
-      "memory_hooks",
-      "memory_list",
-      "memory_move",
-      "memory_save",
-      "memory_scopes",
-      "memory_search"
+      "zhuoer_theme_generate"
     ],
     "toolsUnavailable": false,
     "baseline": "host"

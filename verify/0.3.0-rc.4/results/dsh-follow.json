@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T13:18:14.598Z",
-  "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-blender@0.2.4",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-djenYN",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-djenYN/home",
+  "generatedAt": "2026-12-18T09:43:18.789Z",
+  "hostVersion": "0.3.0-rc.4",
+  "plugin": "dsh-follow@0.13.167",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-F12Gnv",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-F12Gnv/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-17T13:18:14.936Z",
-      "durationMs": 1793,
+      "startedAt": "2026-12-18T09:43:19.241Z",
+      "durationMs": 2585,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-blender 0.2.4\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 1.1s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-djenYN/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-follow 0.13.167\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 0\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 1.7s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-F12Gnv/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-17T13:18:16.771Z",
-      "durationMs": 2957,
+      "startedAt": "2026-12-18T09:43:21.828Z",
+      "durationMs": 3657,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:40213/?token=GoncaWC-WGGxZpdTqRJmPcgcyriXmzmxxmSHpjeKc0U\n",
-      "stderr": "",
+      "stdout": "dsh web: http://127.0.0.1:34973/?token=wK0MAUyXQdjVwtrf78UxPeZWGuklj-0YzbCCsjJ-9C4\n",
+      "stderr": "(node:2931) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n",
       "truncated": false,
       "details": {
         "ok": true,
@@ -234,6 +234,12 @@
             {
               "id": "working-directory",
               "name": "@deepseek-ai/dsh-working-directory",
+              "state": 2,
+              "disabled": false
+            },
+            {
+              "id": "working-directory-context",
+              "name": "@deepseek-ai/dsh-working-directory-context",
               "state": 2,
               "disabled": false
             },
@@ -664,8 +670,8 @@
               "disabled": false
             },
             {
-              "id": "blender-modeling",
-              "name": "dsh-blender",
+              "id": "dsh-industry-research",
+              "name": "dsh-follow",
               "state": 2,
               "disabled": false
             },
@@ -1078,6 +1084,18 @@
               "disabled": false
             },
             {
+              "id": "device-hub",
+              "name": "@deepseek-ai/dsh-device-hub",
+              "state": 2,
+              "disabled": false
+            },
+            {
+              "id": "ui-device-info",
+              "name": "@deepseek-ai/dsh-client-ui-device-info",
+              "state": 2,
+              "disabled": false
+            },
+            {
               "id": "remote-connection",
               "name": "@deepseek-ai/dsh-client-remote-connection",
               "state": 2,
@@ -1336,6 +1354,12 @@
               "disabled": false
             },
             {
+              "id": "deepseek-chat-import",
+              "name": "@deepseek-ai/dsh-deepseek-chat-import",
+              "state": 2,
+              "disabled": false
+            },
+            {
               "id": "ui-settings-shell",
               "name": "@deepseek-ai/dsh-client-ui-settings-shell",
               "state": 2,
@@ -1378,7 +1402,25 @@
               "disabled": false
             },
             {
+              "id": "ui-cua",
+              "name": "@deepseek-ai/dsh-cua",
+              "state": null,
+              "disabled": true
+            },
+            {
+              "id": "cua-runtime",
+              "name": "@deepseek-ai/dsh-cua/runtime-group",
+              "state": 2,
+              "disabled": false
+            },
+            {
               "id": "preset-standard",
+              "name": "@deepseek-ai/dsh-agent-preset",
+              "state": 2,
+              "disabled": false
+            },
+            {
+              "id": "preset-chat",
               "name": "@deepseek-ai/dsh-agent-preset",
               "state": 2,
               "disabled": false
@@ -1402,26 +1444,13 @@
               "disabled": false
             },
             {
-              "id": "21465b7b",
+              "id": "cfd500d9",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
           "tools": [
-            "blender_export",
-            "blender_helper_catalog",
-            "blender_helper_run",
-            "blender_import",
-            "blender_object_info",
-            "blender_preview",
-            "blender_python",
-            "blender_render",
-            "blender_render_frames",
-            "blender_scene_info",
-            "blender_status",
-            "blender_validate_export",
-            "blender_validate_scene",
             "team_task_create",
             "team_task_get",
             "team_task_list",
@@ -1430,8 +1459,8 @@
           "toolsUnavailable": false
         },
         "hostContract": {
-          "checked": 195,
-          "active": 195
+          "checked": 201,
+          "active": 201
         },
         "assertions": {
           "bootOnly": true,
@@ -1594,6 +1623,11 @@
             {
               "id": "working-directory",
               "name": "@deepseek-ai/dsh-working-directory",
+              "state": 2
+            },
+            {
+              "id": "working-directory-context",
+              "name": "@deepseek-ai/dsh-working-directory-context",
               "state": 2
             },
             {
@@ -1827,8 +1861,8 @@
               "state": 2
             },
             {
-              "id": "blender-modeling",
-              "name": "dsh-blender",
+              "id": "dsh-industry-research",
+              "name": "dsh-follow",
               "state": 2
             },
             {
@@ -2147,6 +2181,16 @@
               "state": 2
             },
             {
+              "id": "device-hub",
+              "name": "@deepseek-ai/dsh-device-hub",
+              "state": 2
+            },
+            {
+              "id": "ui-device-info",
+              "name": "@deepseek-ai/dsh-client-ui-device-info",
+              "state": 2
+            },
+            {
               "id": "remote-connection",
               "name": "@deepseek-ai/dsh-client-remote-connection",
               "state": 2
@@ -2362,6 +2406,11 @@
               "state": 2
             },
             {
+              "id": "deepseek-chat-import",
+              "name": "@deepseek-ai/dsh-deepseek-chat-import",
+              "state": 2
+            },
+            {
               "id": "ui-settings-shell",
               "name": "@deepseek-ai/dsh-client-ui-settings-shell",
               "state": 2
@@ -2397,7 +2446,17 @@
               "state": 2
             },
             {
+              "id": "cua-runtime",
+              "name": "@deepseek-ai/dsh-cua/runtime-group",
+              "state": 2
+            },
+            {
               "id": "preset-standard",
+              "name": "@deepseek-ai/dsh-agent-preset",
+              "state": 2
+            },
+            {
+              "id": "preset-chat",
               "name": "@deepseek-ai/dsh-agent-preset",
               "state": 2
             },
@@ -2417,7 +2476,7 @@
               "state": 2
             },
             {
-              "id": "21465b7b",
+              "id": "cfd500d9",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2431,7 +2490,7 @@
     "version": "3.4.0"
   },
   "runtimeEnv": {
-    "node": "v22.23.5",
+    "node": "v22.24.0",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
@@ -2439,9 +2498,9 @@
   },
   "subjects": [
     {
-      "name": "dsh-blender",
-      "version": "0.2.4",
-      "integrity": "sha512-sX949p9wtW0TKixYpMSf1KxS5ogvZo0wsOi7LgWyPlTSfLZB8Y5ttLFpYX+GX93YDnOvtQeR9o3cu5uXLIIR8A==",
+      "name": "dsh-follow",
+      "version": "0.13.167",
+      "integrity": "sha512-tV8K/giaVuje2KNhhqYsLyPAdmzYlhLMR5md/CVq8VnQ06UOY1LJuiDkA3sWap+esl4ByX/M6LEGDqPMXtzN1w==",
       "resolution": "registry"
     }
   ],
@@ -2466,33 +2525,19 @@
   "footprintDelta": {
     "entries": [
       {
-        "id": "blender-modeling",
-        "name": "dsh-blender",
+        "id": "dsh-industry-research",
+        "name": "dsh-follow",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "21465b7b",
+        "id": "cfd500d9",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
-    "tools": [
-      "blender_export",
-      "blender_helper_catalog",
-      "blender_helper_run",
-      "blender_import",
-      "blender_object_info",
-      "blender_preview",
-      "blender_python",
-      "blender_render",
-      "blender_render_frames",
-      "blender_scene_info",
-      "blender_status",
-      "blender_validate_export",
-      "blender_validate_scene"
-    ],
+    "tools": [],
     "toolsUnavailable": false,
     "baseline": "host"
   }

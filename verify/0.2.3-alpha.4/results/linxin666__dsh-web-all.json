@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T18:03:56.575Z",
+  "generatedAt": "2026-12-18T09:44:40.047Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "@linxin666/dsh-web-all@0.4.28",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-ACkALX",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-ACkALX/home",
+  "plugin": "@linxin666/dsh-web-all@0.4.29",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-ZnWXoO",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-ZnWXoO/home",
   "profile": "health-smoke",
   "ok": false,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-12-16T18:03:57.006Z",
-      "durationMs": 153,
+      "startedAt": "2026-12-18T09:44:40.700Z",
+      "durationMs": 201,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed @linxin666/dsh-web-all@0.4.28 for DSH 0.2.3-alpha.4\n",
+      "stdout": "dsh: allowed @linxin666/dsh-web-all@0.4.29 for DSH 0.2.3-alpha.4\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-12-16T18:03:57.159Z",
-      "durationMs": 3229,
+      "startedAt": "2026-12-18T09:44:40.901Z",
+      "durationMs": 3302,
       "ok": false,
       "exitCode": 1,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @linxin666/dsh-web-all 0.4.28\n\nPackages: +51\n+++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 72, reused 5, downloaded 2, added 5\nProgress: resolved 72, reused 5, downloaded 46, added 51, done\nAdded 24 entries to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  @linxin666/dsh-agents@0.4.28\n  @linxin666/dsh-client-ui-browser-view@0.4.28\n  @linxin666/dsh-client-ui-community-plugins@0.4.28\n  @linxin666/dsh-client-ui-diagrams@0.4.28\n  @linxin666/dsh-client-ui-market@0.4.28\n  @linxin666/dsh-client-ui-plugin-manager@0.4.28\n  @linxin666/dsh-client-ui-preset-center@0.4.28\n  @linxin666/dsh-client-ui-skill-explorer@0.4.28\n  @linxin666/dsh-client-ui-skin-center@0.4.28\n  @linxin666/dsh-client-ui-task-board-github@0.4.28\n  @linxin666/dsh-client-ui-task-board-ssh@0.4.28\n  @linxin666/dsh-client-ui-task-board-team@0.4.28\n  @linxin666/dsh-client-ui-task-board@0.4.28\n  @linxin666/dsh-client-ui-web-ui-settings@0.4.28\n  @linxin666/dsh-i18n@0.4.28\n  @linxin666/dsh-liangshen@0.4.28\n  @linxin666/dsh-pet@0.4.28\n  @linxin666/dsh-remote-bridge@0.4.28\n  @linxin666/dsh-session-archive@0.4.28\n  @linxin666/dsh-ssh@0.4.28\n  @linxin666/dsh-task-board-remote@0.4.28\n  @linxin666/dsh-usage@0.4.28\n  @linxin666/dsh-web-all@0.4.28\n  @linxin666/dsh-win-bash@0.4.28\n[ERR_PNPM_IGNORED_BUILDS] Ignored build scripts: cloudflared@0.7.3, cpu-features@0.0.10, ssh2@1.17.0\n\nRun \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.\n",
-      "stderr": "Command failed with exit code 1: pnpm add '@linxin666/dsh-web-all@0.4.28'dsh: plugin command failed; diagnostics: /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-ACkALX/home/profiles/health-smoke/.plugin-manager/logs/operation-EZZAEv/pnpm.log\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @linxin666/dsh-web-all 0.4.29\n\nPackages: +51\n+++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 72, reused 0, downloaded 3, added 0\nProgress: resolved 72, reused 0, downloaded 51, added 51, done\nAdded 24 entries to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  @linxin666/dsh-agents@0.4.29\n  @linxin666/dsh-client-ui-browser-view@0.4.29\n  @linxin666/dsh-client-ui-community-plugins@0.4.29\n  @linxin666/dsh-client-ui-diagrams@0.4.29\n  @linxin666/dsh-client-ui-market@0.4.29\n  @linxin666/dsh-client-ui-plugin-manager@0.4.29\n  @linxin666/dsh-client-ui-preset-center@0.4.29\n  @linxin666/dsh-client-ui-skill-explorer@0.4.29\n  @linxin666/dsh-client-ui-skin-center@0.4.29\n  @linxin666/dsh-client-ui-task-board-github@0.4.29\n  @linxin666/dsh-client-ui-task-board-ssh@0.4.29\n  @linxin666/dsh-client-ui-task-board-team@0.4.29\n  @linxin666/dsh-client-ui-task-board@0.4.29\n  @linxin666/dsh-client-ui-web-ui-settings@0.4.29\n  @linxin666/dsh-i18n@0.4.29\n  @linxin666/dsh-liangshen@0.4.29\n  @linxin666/dsh-pet@0.4.29\n  @linxin666/dsh-remote-bridge@0.4.29\n  @linxin666/dsh-session-archive@0.4.29\n  @linxin666/dsh-ssh@0.4.29\n  @linxin666/dsh-task-board-remote@0.4.29\n  @linxin666/dsh-usage@0.4.29\n  @linxin666/dsh-web-all@0.4.29\n  @linxin666/dsh-win-bash@0.4.29\n[ERR_PNPM_IGNORED_BUILDS] Ignored build scripts: cloudflared@0.7.3, cpu-features@0.0.10, ssh2@1.17.0\n\nRun \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.\n",
+      "stderr": "Command failed with exit code 1: pnpm add '@linxin666/dsh-web-all@0.4.29'dsh: plugin command failed; diagnostics: /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-ZnWXoO/home/profiles/health-smoke/.plugin-manager/logs/operation-W9eNEC/pnpm.log\n",
       "truncated": false
     }
   ],
@@ -40,7 +40,7 @@
     "version": "3.4.0"
   },
   "runtimeEnv": {
-    "node": "v22.23.5",
+    "node": "v22.24.0",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
@@ -49,8 +49,8 @@
   "subjects": [
     {
       "name": "@linxin666/dsh-web-all",
-      "version": "0.4.28",
-      "integrity": "sha512-xCMHs3avTB5kMPXvktIKi1G2w/OLY9vdEjgJ9W+sybQi2aV8CpFWIaCT7rU4/ceZDus38siscRGh1ZKXR2FXSg==",
+      "version": "0.4.29",
+      "integrity": "sha512-VHqXlcXZsJ8GhlEUb4whopdjTjDinVuqtTJgCL+rbxQBa/ZomZxlpJfTfPNy8ASi34aUHvommYuddlvEqqGTVA==",
       "resolution": "registry"
     }
   ],

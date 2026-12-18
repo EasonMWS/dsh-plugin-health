@@ -1,49 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T13:16:27.831Z",
-  "hostVersion": "0.3.0-rc.4",
-  "plugin": "dsh-api-dashboard@1.7.2",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-aYRVJo",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-aYRVJo/home",
+  "generatedAt": "2026-12-18T09:44:25.605Z",
+  "hostVersion": "0.2.3-alpha.4",
+  "plugin": "dsh-super-code@0.5.4",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-qui2TO",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-qui2TO/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
-      "name": "allow-version",
-      "startedAt": "2026-12-17T13:16:28.218Z",
-      "durationMs": 182,
-      "ok": true,
-      "exitCode": 0,
-      "signal": null,
-      "timedOut": false,
-      "orphaned": false,
-      "stdout": "dsh: allowed dsh-api-dashboard@1.7.2 for DSH 0.3.0-rc.4\n",
-      "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
-      "truncated": false
-    },
-    {
       "name": "install",
-      "startedAt": "2026-12-17T13:16:28.400Z",
-      "durationMs": 1586,
+      "startedAt": "2026-12-18T09:44:25.966Z",
+      "durationMs": 3020,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-api-dashboard 1.7.2\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 728ms using pnpm v11.7.0\n",
-      "stderr": "",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-super-code 0.5.4\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 0\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 1.9s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-qui2TO/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-17T13:16:29.989Z",
-      "durationMs": 2900,
+      "startedAt": "2026-12-18T09:44:28.995Z",
+      "durationMs": 4476,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:39115/?token=yDpOybNOrcj-CrLKR1zcOx-ZTJhGf3Mu7CoHafHYhzM\n",
+      "stdout": "dsh web: http://127.0.0.1:43349/?token=Yt8Ycv_orCP766LXIxTHR62YeNxzK2G34B6wTGwjxdM\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -247,12 +234,6 @@
             {
               "id": "working-directory",
               "name": "@deepseek-ai/dsh-working-directory",
-              "state": 2,
-              "disabled": false
-            },
-            {
-              "id": "working-directory-context",
-              "name": "@deepseek-ai/dsh-working-directory-context",
               "state": 2,
               "disabled": false
             },
@@ -683,8 +664,20 @@
               "disabled": false
             },
             {
-              "id": "dsh-api-dashboard",
-              "name": "dsh-api-dashboard",
+              "id": "preset-super-code",
+              "name": "@deepseek-ai/dsh-agent-preset",
+              "state": 2,
+              "disabled": false
+            },
+            {
+              "id": "super-code",
+              "name": "dsh-super-code",
+              "state": 2,
+              "disabled": false
+            },
+            {
+              "id": "super-code-tools",
+              "name": "dsh-super-code/tools",
               "state": 2,
               "disabled": false
             },
@@ -1097,18 +1090,6 @@
               "disabled": false
             },
             {
-              "id": "device-hub",
-              "name": "@deepseek-ai/dsh-device-hub",
-              "state": 2,
-              "disabled": false
-            },
-            {
-              "id": "ui-device-info",
-              "name": "@deepseek-ai/dsh-client-ui-device-info",
-              "state": 2,
-              "disabled": false
-            },
-            {
               "id": "remote-connection",
               "name": "@deepseek-ai/dsh-client-remote-connection",
               "state": 2,
@@ -1367,12 +1348,6 @@
               "disabled": false
             },
             {
-              "id": "deepseek-chat-import",
-              "name": "@deepseek-ai/dsh-deepseek-chat-import",
-              "state": 2,
-              "disabled": false
-            },
-            {
               "id": "ui-settings-shell",
               "name": "@deepseek-ai/dsh-client-ui-settings-shell",
               "state": 2,
@@ -1415,25 +1390,7 @@
               "disabled": false
             },
             {
-              "id": "ui-cua",
-              "name": "@deepseek-ai/dsh-cua",
-              "state": null,
-              "disabled": true
-            },
-            {
-              "id": "cua-runtime",
-              "name": "@deepseek-ai/dsh-cua/runtime-group",
-              "state": 2,
-              "disabled": false
-            },
-            {
               "id": "preset-standard",
-              "name": "@deepseek-ai/dsh-agent-preset",
-              "state": 2,
-              "disabled": false
-            },
-            {
-              "id": "preset-chat",
               "name": "@deepseek-ai/dsh-agent-preset",
               "state": 2,
               "disabled": false
@@ -1457,7 +1414,7 @@
               "disabled": false
             },
             {
-              "id": "9f4dbf2d",
+              "id": "ff978489",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1472,8 +1429,8 @@
           "toolsUnavailable": false
         },
         "hostContract": {
-          "checked": 201,
-          "active": 201
+          "checked": 196,
+          "active": 196
         },
         "assertions": {
           "bootOnly": true,
@@ -1636,11 +1593,6 @@
             {
               "id": "working-directory",
               "name": "@deepseek-ai/dsh-working-directory",
-              "state": 2
-            },
-            {
-              "id": "working-directory-context",
-              "name": "@deepseek-ai/dsh-working-directory-context",
               "state": 2
             },
             {
@@ -1874,8 +1826,18 @@
               "state": 2
             },
             {
-              "id": "dsh-api-dashboard",
-              "name": "dsh-api-dashboard",
+              "id": "preset-super-code",
+              "name": "@deepseek-ai/dsh-agent-preset",
+              "state": 2
+            },
+            {
+              "id": "super-code",
+              "name": "dsh-super-code",
+              "state": 2
+            },
+            {
+              "id": "super-code-tools",
+              "name": "dsh-super-code/tools",
               "state": 2
             },
             {
@@ -2194,16 +2156,6 @@
               "state": 2
             },
             {
-              "id": "device-hub",
-              "name": "@deepseek-ai/dsh-device-hub",
-              "state": 2
-            },
-            {
-              "id": "ui-device-info",
-              "name": "@deepseek-ai/dsh-client-ui-device-info",
-              "state": 2
-            },
-            {
               "id": "remote-connection",
               "name": "@deepseek-ai/dsh-client-remote-connection",
               "state": 2
@@ -2419,11 +2371,6 @@
               "state": 2
             },
             {
-              "id": "deepseek-chat-import",
-              "name": "@deepseek-ai/dsh-deepseek-chat-import",
-              "state": 2
-            },
-            {
               "id": "ui-settings-shell",
               "name": "@deepseek-ai/dsh-client-ui-settings-shell",
               "state": 2
@@ -2459,17 +2406,7 @@
               "state": 2
             },
             {
-              "id": "cua-runtime",
-              "name": "@deepseek-ai/dsh-cua/runtime-group",
-              "state": 2
-            },
-            {
               "id": "preset-standard",
-              "name": "@deepseek-ai/dsh-agent-preset",
-              "state": 2
-            },
-            {
-              "id": "preset-chat",
               "name": "@deepseek-ai/dsh-agent-preset",
               "state": 2
             },
@@ -2489,7 +2426,7 @@
               "state": 2
             },
             {
-              "id": "9f4dbf2d",
+              "id": "ff978489",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2503,7 +2440,7 @@
     "version": "3.4.0"
   },
   "runtimeEnv": {
-    "node": "v22.23.5",
+    "node": "v22.24.0",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
@@ -2511,9 +2448,9 @@
   },
   "subjects": [
     {
-      "name": "dsh-api-dashboard",
-      "version": "1.7.2",
-      "integrity": "sha512-D7r2UlBY5BbOUIGsBlXOAUQooysGGrOPpD9HWCd8aYfeRHl941F5dbS+FiyKKbj8tFUELyqUZsAy/JIQU81o5Q==",
+      "name": "dsh-super-code",
+      "version": "0.5.4",
+      "integrity": "sha512-O2WH9+Zh8DxJI5PpFpVqm7wcxba1rQDOWLp0U9pIDevixuCFVF/IpzXi950Vby+0VfNdZFnql7kiDdkzRwQx/Q==",
       "resolution": "registry"
     }
   ],
@@ -2533,18 +2470,30 @@
   "hostBundles": [
     "@deepseek-ai/dsh-web-app"
   ],
-  "level": null,
-  "declared": false,
+  "level": "V3",
+  "declared": true,
   "footprintDelta": {
     "entries": [
       {
-        "id": "dsh-api-dashboard",
-        "name": "dsh-api-dashboard",
+        "id": "preset-super-code",
+        "name": "@deepseek-ai/dsh-agent-preset",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "9f4dbf2d",
+        "id": "super-code",
+        "name": "dsh-super-code",
+        "state": 2,
+        "disabled": false
+      },
+      {
+        "id": "super-code-tools",
+        "name": "dsh-super-code/tools",
+        "state": 2,
+        "disabled": false
+      },
+      {
+        "id": "ff978489",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
@@ -2553,10 +2502,5 @@
     "tools": [],
     "toolsUnavailable": false,
     "baseline": "host"
-  },
-  "bypassed": true,
-  "bypass": {
-    "level": "V3",
-    "failure": null
   }
 }

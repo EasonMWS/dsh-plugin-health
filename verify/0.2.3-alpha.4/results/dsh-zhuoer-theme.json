@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T13:19:58.142Z",
+  "generatedAt": "2026-12-18T09:45:37.435Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-longterm-memory@0.5.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-ISDwx0",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-ISDwx0/home",
+  "plugin": "dsh-zhuoer-theme@0.7.30",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-qUTonR",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-qUTonR/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-17T13:19:58.597Z",
-      "durationMs": 2067,
+      "startedAt": "2026-12-18T09:45:38.088Z",
+      "durationMs": 2355,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-longterm-memory 0.5.0\n\nPackages: +3\n+++\nProgress: resolved 3, reused 0, downloaded 3, added 3, done\nDone in 1.2s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-ISDwx0/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-zhuoer-theme 0.7.30\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 1s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-qUTonR/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-17T13:20:00.667Z",
-      "durationMs": 3709,
+      "startedAt": "2026-12-18T09:45:40.447Z",
+      "durationMs": 3574,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:38011/?token=eK2i25-Qa5MhsoOiLnW5G_8mgGC6bmiKujoYPGXj-lg\n",
+      "stdout": "dsh web: http://127.0.0.1:35723/?token=26w05K7k6Q6JmD1c6NluZ0EW-qI8Bd23kGATakPl5nE\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -664,8 +664,8 @@
               "disabled": false
             },
             {
-              "id": "longterm-memory",
-              "name": "dsh-longterm-memory",
+              "id": "dsh-zhuoer-theme",
+              "name": "dsh-zhuoer-theme",
               "state": 2,
               "disabled": false
             },
@@ -1402,26 +1402,18 @@
               "disabled": false
             },
             {
-              "id": "d932dac4",
+              "id": "4483c843",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
           "tools": [
-            "memory_forget",
-            "memory_get",
-            "memory_save",
-            "memory_search",
-            "reminder_complete",
-            "reminder_create",
-            "reminder_list",
-            "sticker_ingest",
-            "sticker_pick",
             "team_task_create",
             "team_task_get",
             "team_task_list",
-            "team_task_update"
+            "team_task_update",
+            "zhuoer_theme_generate"
           ],
           "toolsUnavailable": false
         },
@@ -1823,8 +1815,8 @@
               "state": 2
             },
             {
-              "id": "longterm-memory",
-              "name": "dsh-longterm-memory",
+              "id": "dsh-zhuoer-theme",
+              "name": "dsh-zhuoer-theme",
               "state": 2
             },
             {
@@ -2413,7 +2405,7 @@
               "state": 2
             },
             {
-              "id": "d932dac4",
+              "id": "4483c843",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2435,9 +2427,9 @@
   },
   "subjects": [
     {
-      "name": "dsh-longterm-memory",
-      "version": "0.5.0",
-      "integrity": "sha512-F3hJtcpNrhSlHVtHqxVyTFYw9yFtGzV7sg/Uaocj7Bgv/HyP3D2CS1RWdNNNI/n66UMEi54gR7gi+cuRpIU+Hw==",
+      "name": "dsh-zhuoer-theme",
+      "version": "0.7.30",
+      "integrity": "sha512-TO5f2ZlMNJ8qoC3nQ6ofGvrcSkNoWP3jVUWwns/JX1KRLWKVDCPeifALqNYOU3l/KuP1A4YeHSajcmi12Ki/cA==",
       "resolution": "registry"
     }
   ],
@@ -2462,28 +2454,20 @@
   "footprintDelta": {
     "entries": [
       {
-        "id": "longterm-memory",
-        "name": "dsh-longterm-memory",
+        "id": "dsh-zhuoer-theme",
+        "name": "dsh-zhuoer-theme",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "d932dac4",
+        "id": "4483c843",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
     "tools": [
-      "memory_forget",
-      "memory_get",
-      "memory_save",
-      "memory_search",
-      "reminder_complete",
-      "reminder_create",
-      "reminder_list",
-      "sticker_ingest",
-      "sticker_pick"
+      "zhuoer_theme_generate"
     ],
     "toolsUnavailable": false,
     "baseline": "host"

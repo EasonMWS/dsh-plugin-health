@@ -1,49 +1,49 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T13:17:16.128Z",
+  "generatedAt": "2026-12-18T09:42:58.454Z",
   "hostVersion": "0.3.0-rc.4",
-  "plugin": "dsh-task-time-cost@2.1.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-rx9gvQ",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-rx9gvQ/home",
+  "plugin": "dsh-super-code@0.5.4",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-kJW0jW",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-kJW0jW/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-12-17T13:17:16.640Z",
-      "durationMs": 300,
+      "startedAt": "2026-12-18T09:42:58.817Z",
+      "durationMs": 148,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed dsh-task-time-cost@2.1.0 for DSH 0.3.0-rc.4\n",
+      "stdout": "dsh: allowed dsh-super-code@0.5.4 for DSH 0.3.0-rc.4\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-12-17T13:17:16.941Z",
-      "durationMs": 1993,
+      "startedAt": "2026-12-18T09:42:58.965Z",
+      "durationMs": 2232,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-task-time-cost 2.1.0\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 1s using pnpm v11.7.0\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-super-code 0.5.4\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 1.4s using pnpm v11.7.0\n",
       "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-17T13:17:18.936Z",
-      "durationMs": 3907,
+      "startedAt": "2026-12-18T09:43:01.204Z",
+      "durationMs": 4064,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:46581/?token=8VrS9BvSitk9Q4dBDsn6YPq1a4gYTYEZvIJLn_QeMiw\n",
+      "stdout": "dsh web: http://127.0.0.1:33969/?token=0D-xOtJ4C9XkLHROs7DU8Z473RswpmxsWrpbl1qdAAA\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -683,8 +683,20 @@
               "disabled": false
             },
             {
-              "id": "task-time-cost",
-              "name": "dsh-task-time-cost",
+              "id": "preset-super-code",
+              "name": "@deepseek-ai/dsh-agent-preset",
+              "state": 2,
+              "disabled": false
+            },
+            {
+              "id": "super-code",
+              "name": "dsh-super-code",
+              "state": 2,
+              "disabled": false
+            },
+            {
+              "id": "super-code-tools",
+              "name": "dsh-super-code/tools",
               "state": 2,
               "disabled": false
             },
@@ -1457,15 +1469,13 @@
               "disabled": false
             },
             {
-              "id": "5322e3f7",
+              "id": "40cbfbf9",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
           "tools": [
-            "task_estimate_plan",
-            "task_estimator",
             "team_task_create",
             "team_task_get",
             "team_task_list",
@@ -1474,8 +1484,8 @@
           "toolsUnavailable": false
         },
         "hostContract": {
-          "checked": 201,
-          "active": 201
+          "checked": 202,
+          "active": 202
         },
         "assertions": {
           "bootOnly": true,
@@ -1876,8 +1886,18 @@
               "state": 2
             },
             {
-              "id": "task-time-cost",
-              "name": "dsh-task-time-cost",
+              "id": "preset-super-code",
+              "name": "@deepseek-ai/dsh-agent-preset",
+              "state": 2
+            },
+            {
+              "id": "super-code",
+              "name": "dsh-super-code",
+              "state": 2
+            },
+            {
+              "id": "super-code-tools",
+              "name": "dsh-super-code/tools",
               "state": 2
             },
             {
@@ -2491,7 +2511,7 @@
               "state": 2
             },
             {
-              "id": "5322e3f7",
+              "id": "40cbfbf9",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2513,9 +2533,9 @@
   },
   "subjects": [
     {
-      "name": "dsh-task-time-cost",
-      "version": "2.1.0",
-      "integrity": "sha512-xoGtmINuqA7vkLbYGsbLkgAlsTVRSkkNQpw2bIk9dR3hpzeLQWiGOB0442Y9cvyWhidVaDHMX+Cff5YELhFfYg==",
+      "name": "dsh-super-code",
+      "version": "0.5.4",
+      "integrity": "sha512-O2WH9+Zh8DxJI5PpFpVqm7wcxba1rQDOWLp0U9pIDevixuCFVF/IpzXi950Vby+0VfNdZFnql7kiDdkzRwQx/Q==",
       "resolution": "registry"
     }
   ],
@@ -2540,22 +2560,31 @@
   "footprintDelta": {
     "entries": [
       {
-        "id": "task-time-cost",
-        "name": "dsh-task-time-cost",
+        "id": "preset-super-code",
+        "name": "@deepseek-ai/dsh-agent-preset",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "5322e3f7",
+        "id": "super-code",
+        "name": "dsh-super-code",
+        "state": 2,
+        "disabled": false
+      },
+      {
+        "id": "super-code-tools",
+        "name": "dsh-super-code/tools",
+        "state": 2,
+        "disabled": false
+      },
+      {
+        "id": "40cbfbf9",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
-    "tools": [
-      "task_estimate_plan",
-      "task_estimator"
-    ],
+    "tools": [],
     "toolsUnavailable": false,
     "baseline": "host"
   },

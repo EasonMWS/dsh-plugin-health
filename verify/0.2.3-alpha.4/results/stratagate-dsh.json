@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T13:18:42.297Z",
+  "generatedAt": "2026-12-18T09:44:32.641Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "stratagate-dsh@0.4.21",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-ruJBri",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-ruJBri/home",
+  "plugin": "stratagate-dsh@0.4.22",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-dTxYdW",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-dTxYdW/home",
   "profile": "health-smoke",
   "ok": false,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-17T13:18:42.763Z",
-      "durationMs": 3028,
+      "startedAt": "2026-12-18T09:44:33.170Z",
+      "durationMs": 3055,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ stratagate-dsh 0.4.21\n\nPackages: +9\n+++++++++\nProgress: resolved 9, reused 0, downloaded 8, added 8\nProgress: resolved 9, reused 0, downloaded 9, added 9, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  stratagate-dsh@0.4.21\nDone in 2.1s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-ruJBri/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ stratagate-dsh 0.4.22\n\nPackages: +9\n+++++++++\nProgress: resolved 9, reused 1, downloaded 7, added 8\nProgress: resolved 9, reused 1, downloaded 8, added 9, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  stratagate-dsh@0.4.22\nDone in 2.1s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-dTxYdW/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-17T13:18:45.798Z",
-      "durationMs": 3302,
+      "startedAt": "2026-12-18T09:44:36.230Z",
+      "durationMs": 2965,
       "ok": false,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
       "stdout": "",
-      "stderr": "(node:3476) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\ndsh: warning: 1 entry did not activate\nstratagate-memory (stratagate-dsh): Error: StrataGate cannot start because this DSH profile resolves an unsupported or mixed core runtime. Resolved: @deepseek-ai/cordis@4.2.1, @deepseek-ai/dsh-agent-default-model@0.2.3-alpha.4, @deepseek-ai/dsh-client-ui-conversation@0.2.3-alpha.4, @deepseek-ai/dsh-llm@0.2.3-alpha.4, @deepseek-ai/dsh-native-command@0.2.3-alpha.4, @deepseek-ai/dsh-session@0.2.3-alpha.4, @deepseek-ai/dsh-settings@0.2.3-alpha.4, @deepseek-ai/dsh-system-prompt@0.2.3-alpha.4, @deepseek-ai/dsh-tools@0.2.3-alpha.4, @deepseek-ai/schemastery@3.20.1, @deepseek-ai/dsh-session-format@0.2.3-alpha.4, @deepseek-ai/dsh-session-format-catalog@0.2.3-alpha.4, @deepseek-ai/dsh-session-format-v0-to-v1@0.2.3-alpha.4. Supported DSH versions: >=0.1.7-rc.1 <0.4.0-0 (including prereleases). Core DSH packages must share one version; DSH 0.2.0 and later also require matching Session Format packages. DSH 0.3.x requires Cordis 4.2.x and Schemastery 3.20.x; DSH 0.2.2.x requires Cordis 4.1.x from 4.1.0 and Schemastery 3.19.x from 3.19.0; earlier supported hosts require Cordis 4.0.x from 4.0.4 and Schemastery 3.18.x from 3.18.4. Reinstall or update stratagate-dsh through `dsh plugin --profile <name> add <package>` so the host supplies its peers.\n    at classifyDshRuntime (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-ruJBri/home/profiles/health-smoke/node_modules/stratagate-dsh/dist/plugin.js:14851:9)\n    at assertCompatibleDshRuntime (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-ruJBri/home/profiles/health-smoke/node_modules/stratagate-dsh/dist/plugin.js:14857:10)\n    at Object.apply [as callback] (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-ruJBri/home/profiles/health-smoke/node_modules/stratagate-dsh/dist/plugin.js:27425:25)\n    at Fiber.execute (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:388:28)\n    at file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:460:34\n",
+      "stderr": "(node:3248) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\ndsh: warning: 1 entry did not activate\nstratagate-memory (stratagate-dsh): Error: StrataGate cannot start because this DSH profile resolves an unsupported or mixed core runtime. Resolved: @deepseek-ai/cordis@4.2.1, @deepseek-ai/dsh-agent-default-model@0.2.3-alpha.4, @deepseek-ai/dsh-client-ui-conversation@0.2.3-alpha.4, @deepseek-ai/dsh-llm@0.2.3-alpha.4, @deepseek-ai/dsh-native-command@0.2.3-alpha.4, @deepseek-ai/dsh-session@0.2.3-alpha.4, @deepseek-ai/dsh-settings@0.2.3-alpha.4, @deepseek-ai/dsh-system-prompt@0.2.3-alpha.4, @deepseek-ai/dsh-tools@0.2.3-alpha.4, @deepseek-ai/schemastery@3.20.1, @deepseek-ai/dsh-session-format@0.2.3-alpha.4, @deepseek-ai/dsh-session-format-catalog@0.2.3-alpha.4, @deepseek-ai/dsh-session-format-v0-to-v1@0.2.3-alpha.4. Supported DSH versions: >=0.1.7-rc.1 <0.4.0-0 (including prereleases). Core DSH packages must share one version; DSH 0.2.0 and later also require matching Session Format packages. DSH 0.3.x requires Cordis 4.2.x and Schemastery 3.20.x; DSH 0.2.2.x requires Cordis 4.1.x from 4.1.0 and Schemastery 3.19.x from 3.19.0; earlier supported hosts require Cordis 4.0.x from 4.0.4 and Schemastery 3.18.x from 3.18.4. Reinstall or update stratagate-dsh through `dsh plugin --profile <name> add <package>` so the host supplies its peers.\n    at classifyDshRuntime (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-dTxYdW/home/profiles/health-smoke/node_modules/stratagate-dsh/dist/plugin.js:14851:9)\n    at assertCompatibleDshRuntime (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-dTxYdW/home/profiles/health-smoke/node_modules/stratagate-dsh/dist/plugin.js:14857:10)\n    at Object.apply [as callback] (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-dTxYdW/home/profiles/health-smoke/node_modules/stratagate-dsh/dist/plugin.js:27423:25)\n    at Fiber.execute (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:388:28)\n    at file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:460:34\n",
       "truncated": false,
       "details": {
         "ok": false,
@@ -1402,7 +1402,7 @@
               "disabled": false
             },
             {
-              "id": "927ce462",
+              "id": "502f0bad",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1424,7 +1424,7 @@
     "version": "3.4.0"
   },
   "runtimeEnv": {
-    "node": "v22.23.5",
+    "node": "v22.24.0",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
@@ -1433,8 +1433,8 @@
   "subjects": [
     {
       "name": "stratagate-dsh",
-      "version": "0.4.21",
-      "integrity": "sha512-UA+K8RlDRZcUyLQdRshTumMtwoYQBXWvbRXh7KLLyrH0hZ8jashsDbyNBGZJorst2BKfeRb00PNJwMmRi5Dp7g==",
+      "version": "0.4.22",
+      "integrity": "sha512-kTVJjlEhkMW56NYL+ZKSGkPr/SEaCy7lbmpkjbXOv9/RpDkNjR0zApnvPqINS/x+JqAhl/mJ/p6I3VGI2A4kvA==",
       "resolution": "registry"
     }
   ],
@@ -1470,7 +1470,7 @@
         "disabled": false
       },
       {
-        "id": "927ce462",
+        "id": "502f0bad",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

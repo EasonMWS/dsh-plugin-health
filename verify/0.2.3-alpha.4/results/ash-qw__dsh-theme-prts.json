@@ -1,36 +1,49 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T13:19:02.183Z",
+  "generatedAt": "2026-12-18T09:44:09.972Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-api-dashboard@1.7.2",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Em6r1N",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Em6r1N/home",
+  "plugin": "@ash-qw/dsh-theme-prts@5.2.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-tpq69P",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-tpq69P/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
-      "name": "install",
-      "startedAt": "2026-12-17T13:19:02.647Z",
-      "durationMs": 1920,
+      "name": "allow-version",
+      "startedAt": "2026-12-18T09:44:10.591Z",
+      "durationMs": 159,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-api-dashboard 1.7.2\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 962ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Em6r1N/home/profiles/health-smoke\n",
+      "stdout": "dsh: allowed @ash-qw/dsh-theme-prts@5.2.0 for DSH 0.2.3-alpha.4\n",
+      "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
+      "truncated": false
+    },
+    {
+      "name": "install",
+      "startedAt": "2026-12-18T09:44:10.750Z",
+      "durationMs": 2652,
+      "ok": true,
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "orphaned": false,
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ @ash-qw/dsh-theme-prts 5.2.0\n\nPackages: +10\n++++++++++\nProgress: resolved 36, reused 0, downloaded 10, added 10, done\nDone in 1.6s using pnpm v11.7.0\n",
+      "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-17T13:19:04.570Z",
-      "durationMs": 3883,
+      "startedAt": "2026-12-18T09:44:13.432Z",
+      "durationMs": 3382,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:46793/?token=FzuyN7IFwwHwkTQZsvS2x3wsgZjrUKID0077PUnvBnM\n",
+      "stdout": "dsh web: http://127.0.0.1:34341/?token=f4ssbbel-UaR_Oqh5of46xC7TTFHy3ji5W9fqJDqtVo\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -664,8 +677,8 @@
               "disabled": false
             },
             {
-              "id": "dsh-api-dashboard",
-              "name": "dsh-api-dashboard",
+              "id": "theme-prts",
+              "name": "@ash-qw/dsh-theme-prts",
               "state": 2,
               "disabled": false
             },
@@ -1402,13 +1415,26 @@
               "disabled": false
             },
             {
-              "id": "4b225ecc",
+              "id": "05362854",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
           "tools": [
+            "prts_avatar_apply",
+            "prts_avatar_inspect",
+            "prts_background_apply",
+            "prts_background_configure",
+            "prts_background_inspect",
+            "prts_background_preview",
+            "prts_emblem_apply",
+            "prts_emblem_inspect",
+            "prts_emblem_preview",
+            "prts_theme_export",
+            "prts_theme_import",
+            "prts_theme_import_preview",
+            "prts_theme_status",
             "team_task_create",
             "team_task_get",
             "team_task_list",
@@ -1814,8 +1840,8 @@
               "state": 2
             },
             {
-              "id": "dsh-api-dashboard",
-              "name": "dsh-api-dashboard",
+              "id": "theme-prts",
+              "name": "@ash-qw/dsh-theme-prts",
               "state": 2
             },
             {
@@ -2404,7 +2430,7 @@
               "state": 2
             },
             {
-              "id": "4b225ecc",
+              "id": "05362854",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2418,7 +2444,7 @@
     "version": "3.4.0"
   },
   "runtimeEnv": {
-    "node": "v22.23.5",
+    "node": "v22.24.0",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
@@ -2426,9 +2452,9 @@
   },
   "subjects": [
     {
-      "name": "dsh-api-dashboard",
-      "version": "1.7.2",
-      "integrity": "sha512-D7r2UlBY5BbOUIGsBlXOAUQooysGGrOPpD9HWCd8aYfeRHl941F5dbS+FiyKKbj8tFUELyqUZsAy/JIQU81o5Q==",
+      "name": "@ash-qw/dsh-theme-prts",
+      "version": "5.2.0",
+      "integrity": "sha512-TZRHVhkyxzvv6CBHVL+VBCxdpSQynRUFCOrdkt7QdzNvyfRYBOpE4PKDdxHd4JLw9wg11nXOu2nwXFjfkgASIg==",
       "resolution": "registry"
     }
   ],
@@ -2448,25 +2474,44 @@
   "hostBundles": [
     "@deepseek-ai/dsh-web-app"
   ],
-  "level": "V3",
-  "declared": true,
+  "level": null,
+  "declared": false,
   "footprintDelta": {
     "entries": [
       {
-        "id": "dsh-api-dashboard",
-        "name": "dsh-api-dashboard",
+        "id": "theme-prts",
+        "name": "@ash-qw/dsh-theme-prts",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "4b225ecc",
+        "id": "05362854",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
-    "tools": [],
+    "tools": [
+      "prts_avatar_apply",
+      "prts_avatar_inspect",
+      "prts_background_apply",
+      "prts_background_configure",
+      "prts_background_inspect",
+      "prts_background_preview",
+      "prts_emblem_apply",
+      "prts_emblem_inspect",
+      "prts_emblem_preview",
+      "prts_theme_export",
+      "prts_theme_import",
+      "prts_theme_import_preview",
+      "prts_theme_status"
+    ],
     "toolsUnavailable": false,
     "baseline": "host"
+  },
+  "bypassed": true,
+  "bypass": {
+    "level": "V3",
+    "failure": null
   }
 }

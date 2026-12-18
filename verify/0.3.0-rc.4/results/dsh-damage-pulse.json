@@ -1,49 +1,49 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T13:16:32.409Z",
+  "generatedAt": "2026-12-18T09:42:55.173Z",
   "hostVersion": "0.3.0-rc.4",
-  "plugin": "dsh-blender@0.2.4",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Zejgfu",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Zejgfu/home",
+  "plugin": "dsh-damage-pulse@4.3.18",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-36uiYu",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-36uiYu/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-12-17T13:16:32.886Z",
-      "durationMs": 190,
+      "startedAt": "2026-12-18T09:42:55.498Z",
+      "durationMs": 135,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed dsh-blender@0.2.4 for DSH 0.3.0-rc.4\n",
+      "stdout": "dsh: allowed dsh-damage-pulse@4.3.18 for DSH 0.3.0-rc.4\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-12-17T13:16:33.076Z",
-      "durationMs": 1871,
+      "startedAt": "2026-12-18T09:42:55.634Z",
+      "durationMs": 2325,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-blender 0.2.4\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 932ms using pnpm v11.7.0\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-damage-pulse 4.3.18\n\nPackages: +38\n++++++++++++++++++++++++++++++++++++++\nProgress: resolved 38, reused 0, downloaded 37, added 37\nProgress: resolved 38, reused 0, downloaded 38, added 38, done\nDone in 1.6s using pnpm v11.7.0\n",
       "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-17T13:16:34.949Z",
-      "durationMs": 3488,
+      "startedAt": "2026-12-18T09:42:57.969Z",
+      "durationMs": 2206,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:34887/?token=m6sFTAWJM_MegzhwkAlZyy2ZB11x1JmIoZ-wwDTk6Nk\n",
+      "stdout": "dsh web: http://127.0.0.1:37643/?token=-Fs1QcMsVOJrIbIDNq_kGK5xSUlW3Fae1RtmRQ6r9yM\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -52,12 +52,6 @@
         "hostCordis": "4.2.1",
         "footprint": {
           "entries": [
-            {
-              "id": "71192159",
-              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-              "state": 2,
-              "disabled": false
-            },
             {
               "id": "include",
               "name": "cordis:include",
@@ -689,8 +683,8 @@
               "disabled": false
             },
             {
-              "id": "blender-modeling",
-              "name": "dsh-blender",
+              "id": "dsh-token-monitor",
+              "name": "dsh-damage-pulse",
               "state": 2,
               "disabled": false
             },
@@ -1461,22 +1455,15 @@
               "name": "@deepseek-ai/dsh-agent-preset",
               "state": 2,
               "disabled": false
+            },
+            {
+              "id": "f2dbfd16",
+              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+              "state": 2,
+              "disabled": false
             }
           ],
           "tools": [
-            "blender_export",
-            "blender_helper_catalog",
-            "blender_helper_run",
-            "blender_import",
-            "blender_object_info",
-            "blender_preview",
-            "blender_python",
-            "blender_render",
-            "blender_render_frames",
-            "blender_scene_info",
-            "blender_status",
-            "blender_validate_export",
-            "blender_validate_scene",
             "team_task_create",
             "team_task_get",
             "team_task_list",
@@ -1491,11 +1478,6 @@
         "assertions": {
           "bootOnly": true,
           "activeEntries": [
-            {
-              "id": "71192159",
-              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-              "state": 2
-            },
             {
               "id": "include",
               "name": "cordis:include",
@@ -1892,8 +1874,8 @@
               "state": 2
             },
             {
-              "id": "blender-modeling",
-              "name": "dsh-blender",
+              "id": "dsh-token-monitor",
+              "name": "dsh-damage-pulse",
               "state": 2
             },
             {
@@ -2505,6 +2487,11 @@
               "id": "preset-cordis",
               "name": "@deepseek-ai/dsh-agent-preset",
               "state": 2
+            },
+            {
+              "id": "f2dbfd16",
+              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+              "state": 2
             }
           ]
         }
@@ -2516,7 +2503,7 @@
     "version": "3.4.0"
   },
   "runtimeEnv": {
-    "node": "v22.24.0",
+    "node": "v22.23.5",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
@@ -2524,9 +2511,9 @@
   },
   "subjects": [
     {
-      "name": "dsh-blender",
-      "version": "0.2.4",
-      "integrity": "sha512-sX949p9wtW0TKixYpMSf1KxS5ogvZo0wsOi7LgWyPlTSfLZB8Y5ttLFpYX+GX93YDnOvtQeR9o3cu5uXLIIR8A==",
+      "name": "dsh-damage-pulse",
+      "version": "4.3.18",
+      "integrity": "sha512-rgfUEh9DQ+hQnbZfMxQgrnAxWxKnhWakBUZ/mda3q5VxczEeYJFVUl/6AUfkpFAqeUlErqt3gz5b5voAYppZdQ==",
       "resolution": "registry"
     }
   ],
@@ -2551,33 +2538,19 @@
   "footprintDelta": {
     "entries": [
       {
-        "id": "71192159",
-        "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+        "id": "dsh-token-monitor",
+        "name": "dsh-damage-pulse",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "blender-modeling",
-        "name": "dsh-blender",
+        "id": "f2dbfd16",
+        "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
-    "tools": [
-      "blender_export",
-      "blender_helper_catalog",
-      "blender_helper_run",
-      "blender_import",
-      "blender_object_info",
-      "blender_preview",
-      "blender_python",
-      "blender_render",
-      "blender_render_frames",
-      "blender_scene_info",
-      "blender_status",
-      "blender_validate_export",
-      "blender_validate_scene"
-    ],
+    "tools": [],
     "toolsUnavailable": false,
     "baseline": "host"
   },

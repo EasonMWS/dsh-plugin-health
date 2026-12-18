@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T18:04:58.544Z",
+  "generatedAt": "2026-12-18T09:44:25.463Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-workbuddy-connect-community@0.1.29",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-gsQHUX",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-gsQHUX/home",
+  "plugin": "dsh-workbuddy-connect-community@0.1.30",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-3XFJIR",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-3XFJIR/home",
   "profile": "health-smoke",
   "ok": false,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-12-16T18:04:58.847Z",
-      "durationMs": 106,
+      "startedAt": "2026-12-18T09:44:25.749Z",
+      "durationMs": 114,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed dsh-workbuddy-connect-community@0.1.29 for DSH 0.2.3-alpha.4\n",
+      "stdout": "dsh: allowed dsh-workbuddy-connect-community@0.1.30 for DSH 0.2.3-alpha.4\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-12-16T18:04:58.953Z",
-      "durationMs": 2438,
+      "startedAt": "2026-12-18T09:44:25.864Z",
+      "durationMs": 3162,
       "ok": false,
       "exitCode": 1,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] 1 deprecated subdependencies found: node-domexception@1.0.0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-workbuddy-connect-community 0.1.29\n\nPackages: +87\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 86, reused 17, downloaded 28, added 6\nProgress: resolved 86, reused 17, downloaded 69, added 87, done\n[ERR_PNPM_IGNORED_BUILDS] Ignored build scripts: protobufjs@7.6.6\n\nRun \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.\n",
-      "stderr": "Command failed with exit code 1: pnpm add 'dsh-workbuddy-connect-community@0.1.29'dsh: plugin command failed; diagnostics: /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-gsQHUX/home/profiles/health-smoke/.plugin-manager/logs/operation-uwI2hD/pnpm.log\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\nProgress: resolved 84, reused 0, downloaded 0, added 0\n[WARN] 1 deprecated subdependencies found: node-domexception@1.0.0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-workbuddy-connect-community 0.1.30\n\nPackages: +87\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 86, reused 0, downloaded 86, added 87, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-workbuddy-connect-community@0.1.30\n[ERR_PNPM_IGNORED_BUILDS] Ignored build scripts: protobufjs@7.6.6\n\nRun \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.\n",
+      "stderr": "Command failed with exit code 1: pnpm add 'dsh-workbuddy-connect-community@0.1.30'dsh: plugin command failed; diagnostics: /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-3XFJIR/home/profiles/health-smoke/.plugin-manager/logs/operation-NlJ9jP/pnpm.log\n",
       "truncated": false
     }
   ],
@@ -40,7 +40,7 @@
     "version": "3.4.0"
   },
   "runtimeEnv": {
-    "node": "v22.23.5",
+    "node": "v22.24.0",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
@@ -49,8 +49,8 @@
   "subjects": [
     {
       "name": "dsh-workbuddy-connect-community",
-      "version": "0.1.29",
-      "integrity": "sha512-MCMfIjfftSQ6mpcKYQEVr4m+qmMaqlYCUf50VxfXiMWzmpga5ynTcFwUsL7oztn4eb2LlM4cZ9l1loV1Yuohcw==",
+      "version": "0.1.30",
+      "integrity": "sha512-4eYGLObTSCZ4wn5LjKGFfcLb6nJb1v1+yzu4MvFuLOtAzJa+LIiGVWvpdvRlAGDH2s5vxIv6rdYlaX0kXGAFPA==",
       "resolution": "registry"
     }
   ],

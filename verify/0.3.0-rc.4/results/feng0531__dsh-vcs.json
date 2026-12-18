@@ -1,49 +1,49 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T13:15:59.553Z",
+  "generatedAt": "2026-12-18T09:42:45.994Z",
   "hostVersion": "0.3.0-rc.4",
-  "plugin": "@feng0531/dsh-vcs@0.11.2",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-F8wj99",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-F8wj99/home",
+  "plugin": "@feng0531/dsh-vcs@0.11.4",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-TZWVNh",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-TZWVNh/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-12-17T13:16:00.016Z",
-      "durationMs": 204,
+      "startedAt": "2026-12-18T09:42:46.420Z",
+      "durationMs": 113,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed @feng0531/dsh-vcs@0.11.2 for DSH 0.3.0-rc.4\n",
+      "stdout": "dsh: allowed @feng0531/dsh-vcs@0.11.4 for DSH 0.3.0-rc.4\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-12-17T13:16:00.220Z",
-      "durationMs": 2302,
+      "startedAt": "2026-12-18T09:42:46.533Z",
+      "durationMs": 1883,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ @feng0531/dsh-vcs 0.11.2\n\nPackages: +9\n+++++++++\nProgress: resolved 9, reused 0, downloaded 9, added 9, done\nDone in 1.3s using pnpm v11.7.0\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ @feng0531/dsh-vcs 0.11.4\n\nPackages: +9\n+++++++++\nProgress: resolved 9, reused 0, downloaded 9, added 9, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  @feng0531/dsh-vcs@0.11.4\nDone in 1.2s using pnpm v11.7.0\n",
       "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-17T13:16:02.531Z",
-      "durationMs": 4020,
+      "startedAt": "2026-12-18T09:42:48.425Z",
+      "durationMs": 2639,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:44559/?token=sW-yidFbR2euQaoC9NhHs7p2uTYUdo0aCSFSsClieus\n",
+      "stdout": "dsh web: http://127.0.0.1:35049/?token=V3540EXBv4Z_Q5FDz_f0vXIm4qyU5o3LQEfoxqptirg\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1457,7 +1457,7 @@
               "disabled": false
             },
             {
-              "id": "59e7ff6d",
+              "id": "3dbd6e6d",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2489,7 +2489,7 @@
               "state": 2
             },
             {
-              "id": "59e7ff6d",
+              "id": "3dbd6e6d",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2503,7 +2503,7 @@
     "version": "3.4.0"
   },
   "runtimeEnv": {
-    "node": "v22.24.0",
+    "node": "v22.23.5",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
@@ -2512,8 +2512,8 @@
   "subjects": [
     {
       "name": "@feng0531/dsh-vcs",
-      "version": "0.11.2",
-      "integrity": "sha512-8SC0DOtFt0N0bZSRAvsE+I8ieggyoqZgtyaoxb5iZhrdgrECKQTfaOZXIv3WC/jllFD3qVoYR7tdKBNCAY9LuA==",
+      "version": "0.11.4",
+      "integrity": "sha512-dNp3iubVNIPU6Yei3DSy5UfWcRDHeRMlOe8PvVZjNVE1ZGEgGm9hTZtCB1iHgPtkMZJEkVQuct51xLnnVK86mQ==",
       "resolution": "registry"
     }
   ],
@@ -2544,7 +2544,7 @@
         "disabled": false
       },
       {
-        "id": "59e7ff6d",
+        "id": "3dbd6e6d",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
