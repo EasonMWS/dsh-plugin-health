@@ -1,55 +1,55 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T20:03:00.087Z",
+  "generatedAt": "2026-12-21T11:13:16.307Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "@hui-xu-ai/dsh-wensu@0.20.4",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-oRCMdu",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-oRCMdu/home",
+  "plugin": "@hui-xu-ai/dsh-wensu@0.20.6",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-0lwNsH",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-0lwNsH/home",
   "profile": "health-smoke",
   "ok": false,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-12-14T20:03:00.386Z",
-      "durationMs": 119,
+      "startedAt": "2026-12-21T11:13:16.885Z",
+      "durationMs": 166,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed @hui-xu-ai/dsh-wensu@0.20.4 for DSH 0.2.3-alpha.4\n",
+      "stdout": "dsh: allowed @hui-xu-ai/dsh-wensu@0.20.6 for DSH 0.2.3-alpha.4\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-12-14T20:03:00.505Z",
-      "durationMs": 2524,
+      "startedAt": "2026-12-21T11:13:17.051Z",
+      "durationMs": 1784,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @hui-xu-ai/dsh-wensu 0.20.4\n\nPackages: +20\n++++++++++++++++++++\nProgress: resolved 20, reused 3, downloaded 11, added 14\nProgress: resolved 20, reused 3, downloaded 17, added 20, done\nDone in 1.8s using pnpm v11.7.0\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ @hui-xu-ai/dsh-wensu 0.20.6\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 891ms using pnpm v11.7.0\n",
       "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-14T20:03:03.039Z",
-      "durationMs": 2554,
+      "startedAt": "2026-12-21T11:13:18.845Z",
+      "durationMs": 3594,
       "ok": false,
       "exitCode": 1,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:40077/?token=y2tO_EMzfgTYnvgjA4pQ3ffZal9RYQLw1Lkx7YrqXKE\n",
-      "stderr": "dsh: disabling profile plugin row \"mcp-scholar-search\": Plugin @deepseek-ai/dsh-mcp-client@0.3.0-rc.1 is incompatible with dsh 0.2.3-alpha.4: requirements {\"@deepseek-ai/dsh-attachment\":\"0.3.0-rc.1\",\"@deepseek-ai/dsh-llm\":\"0.3.0-rc.1\",\"@deepseek-ai/dsh-error\":\"0.3.0-rc.1\",\"@deepseek-ai/dsh-scope\":\"0.3.0-rc.1\",\"@deepseek-ai/dsh-subprocess\":\"0.3.0-rc.1\",\"@deepseek-ai/dsh-timeout\":\"0.3.0-rc.1\",\"@deepseek-ai/dsh-tools\":\"0.3.0-rc.1\",\"@deepseek-ai/dsh-mcp-resources\":\"0.3.0-rc.1\",\"@deepseek-ai/dsh-system-prompt\":\"0.3.0-rc.1\",\"@deepseek-ai/dsh-credentials\":\"0.3.0-rc.1\",\"@deepseek-ai/dsh-authorization\":\"0.3.0-rc.1\",\"@deepseek-ai/dsh-host-webserver\":\"0.3.0-rc.1\",\"@deepseek-ai/dsh-agent\":\"0.3.0-rc.1\",\"@deepseek-ai/dsh-output-retention\":\"0.3.0-rc.1\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for @deepseek-ai/dsh-mcp-client@0.3.0-rc.1 on dsh 0.2.3-alpha.4 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\n",
+      "stdout": "dsh web: http://127.0.0.1:43067/?token=dzfoFBmYzw8V-fs1zYO3TDMDCNk7Hh3YEsm1Y_iZk5k\n",
+      "stderr": "",
       "truncated": false,
       "details": {
         "ok": false,
         "stage": "boot",
-        "hostCordis": "4.2.0",
+        "hostCordis": "4.2.1",
         "footprint": {
           "entries": [
             {
@@ -679,8 +679,8 @@
             {
               "id": "mcp-scholar-search",
               "name": "@deepseek-ai/dsh-mcp-client",
-              "state": null,
-              "disabled": true
+              "state": 2,
+              "disabled": false
             },
             {
               "id": "desktop-product-telemetry",
@@ -1415,13 +1415,16 @@
               "disabled": false
             },
             {
-              "id": "26af752e",
+              "id": "04e94c44",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
           "tools": [
+            "list_mcp_resource_templates",
+            "list_mcp_resources",
+            "read_mcp_resource",
             "team_task_create",
             "team_task_get",
             "team_task_list",
@@ -1430,8 +1433,8 @@
           "toolsUnavailable": false
         },
         "hostContract": {
-          "checked": 195,
-          "active": 195
+          "checked": 196,
+          "active": 196
         },
         "error": "AssertionError [ERR_ASSERTION]: @hui-xu-ai/dsh-wensu never entered the profile: it is not among the 228 loaded entries\n    at verifyActivation (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/src/runtime/worker.js:84:12)\n    at main (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/src/runtime/worker.js:262:5)"
       }
@@ -1442,17 +1445,17 @@
     "version": "3.4.0"
   },
   "runtimeEnv": {
-    "node": "v22.23.5",
+    "node": "v22.24.0",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0"
+    "cordis": "4.2.1"
   },
   "subjects": [
     {
       "name": "@hui-xu-ai/dsh-wensu",
-      "version": "0.20.4",
-      "integrity": "sha512-rFl5GP+dybSGjIbsvNeJJ+WCfswbKmknAa68B1nMwVRhYQNeVzLkFkX+2GLLqBAdrR2fzuGrjWTVC+jQw8XqlA==",
+      "version": "0.20.6",
+      "integrity": "sha512-iEknyuf5Gm7WhZYJhzKeBYAxAZEXh5oAjWP5zdaV1x+KUEVWlSKVB5JmYtY6jLMUUxYghsJetNCDVJP0y15FJg==",
       "resolution": "registry"
     }
   ],
@@ -1484,17 +1487,21 @@
       {
         "id": "mcp-scholar-search",
         "name": "@deepseek-ai/dsh-mcp-client",
-        "state": null,
-        "disabled": true
+        "state": 2,
+        "disabled": false
       },
       {
-        "id": "26af752e",
+        "id": "04e94c44",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
-    "tools": [],
+    "tools": [
+      "list_mcp_resource_templates",
+      "list_mcp_resources",
+      "read_mcp_resource"
+    ],
     "toolsUnavailable": false,
     "baseline": "host"
   },

@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T18:05:30.580Z",
+  "generatedAt": "2026-12-21T11:15:10.913Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "feiyu-brain@3.2.3",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-KI96bo",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-KI96bo/home",
+  "plugin": "feiyu-brain@3.3.3",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-p4LObg",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-p4LObg/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-16T18:05:31.082Z",
-      "durationMs": 2053,
+      "startedAt": "2026-12-21T11:15:11.238Z",
+      "durationMs": 1401,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ feiyu-brain 3.2.3\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  feiyu-brain@3.2.3\nDone in 1s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-KI96bo/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ feiyu-brain 3.3.3\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 754ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-p4LObg/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-16T18:05:33.137Z",
-      "durationMs": 2631,
+      "startedAt": "2026-12-21T11:15:12.641Z",
+      "durationMs": 2424,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:36955/?token=vVcRk6eIuQoShA4HYJUwkQVh8FuLgMmhCFuxtyazOgw\n",
+      "stdout": "dsh web: http://127.0.0.1:39509/?token=6wTuNw4y14rPGR2IrngMIFd49ZwVmQ9vpmvBSEryckw\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1402,7 +1402,7 @@
               "disabled": false
             },
             {
-              "id": "c77420ad",
+              "id": "8f2f5e0d",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1415,6 +1415,7 @@
             "feiyu_coldstart",
             "feiyu_diary",
             "feiyu_emotion",
+            "feiyu_fantasy",
             "feiyu_feel",
             "feiyu_init",
             "feiyu_intent",
@@ -1430,6 +1431,7 @@
             "feiyu_status",
             "feiyu_think",
             "feiyu_tick",
+            "feiyu_virtue",
             "team_task_create",
             "team_task_get",
             "team_task_list",
@@ -2425,7 +2427,7 @@
               "state": 2
             },
             {
-              "id": "c77420ad",
+              "id": "8f2f5e0d",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2439,7 +2441,7 @@
     "version": "3.4.0"
   },
   "runtimeEnv": {
-    "node": "v22.23.5",
+    "node": "v22.24.0",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
@@ -2448,8 +2450,8 @@
   "subjects": [
     {
       "name": "feiyu-brain",
-      "version": "3.2.3",
-      "integrity": "sha512-RBrbiirgdjJCs2V37ujK6QcQvi5igfuh0cmienFGZEaeY3uuxpqcX3F3vUz83+PZsltws+iYe6AurBdfVFmEKA==",
+      "version": "3.3.3",
+      "integrity": "sha512-niIfbUukce+CYajPvKfmryDk0Z23I3JqzENhjml0BQ1q+bRRl+nrYkIA9uYH/gI576g7BVd+Xi9aZzMr4GiLfw==",
       "resolution": "registry"
     }
   ],
@@ -2480,7 +2482,7 @@
         "disabled": false
       },
       {
-        "id": "c77420ad",
+        "id": "8f2f5e0d",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
@@ -2493,6 +2495,7 @@
       "feiyu_coldstart",
       "feiyu_diary",
       "feiyu_emotion",
+      "feiyu_fantasy",
       "feiyu_feel",
       "feiyu_init",
       "feiyu_intent",
@@ -2507,7 +2510,8 @@
       "feiyu_starmap",
       "feiyu_status",
       "feiyu_think",
-      "feiyu_tick"
+      "feiyu_tick",
+      "feiyu_virtue"
     ],
     "toolsUnavailable": false,
     "baseline": "host"

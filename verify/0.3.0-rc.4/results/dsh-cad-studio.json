@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T13:15:55.294Z",
+  "generatedAt": "2026-12-21T11:12:01.380Z",
   "hostVersion": "0.3.0-rc.4",
-  "plugin": "dsh-cad-studio@0.47.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-ckgj9r",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-ckgj9r/home",
+  "plugin": "dsh-cad-studio@0.50.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-yAE1az",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-yAE1az/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-17T13:15:55.797Z",
-      "durationMs": 2041,
+      "startedAt": "2026-12-21T11:12:01.718Z",
+      "durationMs": 1348,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-cad-studio 0.47.0\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-cad-studio@0.47.0\nDone in 1s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-ckgj9r/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-cad-studio 0.50.0\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 714ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-yAE1az/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-17T13:15:57.843Z",
-      "durationMs": 2986,
+      "startedAt": "2026-12-21T11:12:03.081Z",
+      "durationMs": 2641,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:33953/?token=ybqRro69LYA3veUNXaQl8WRFqaO0liiI2R_Xc5lb4_w\n",
+      "stdout": "dsh web: http://127.0.0.1:38629/?token=Xotc-oblLDHqztCq8RXQ7LFj12HP0GpwuqYEYknQHMo\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1444,13 +1444,14 @@
               "disabled": false
             },
             {
-              "id": "47a2e538",
+              "id": "b16a7a7e",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
           "tools": [
+            "cad_studio_animate",
             "cad_studio_assembly",
             "cad_studio_build",
             "cad_studio_changes",
@@ -1472,9 +1473,11 @@
             "cad_studio_open",
             "cad_studio_preview",
             "cad_studio_redo",
+            "cad_studio_render",
             "cad_studio_run",
             "cad_studio_scene",
             "cad_studio_section",
+            "cad_studio_selftest",
             "cad_studio_setup",
             "cad_studio_sheet",
             "cad_studio_undo",
@@ -2504,7 +2507,7 @@
               "state": 2
             },
             {
-              "id": "47a2e538",
+              "id": "b16a7a7e",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2518,7 +2521,7 @@
     "version": "3.4.0"
   },
   "runtimeEnv": {
-    "node": "v22.23.5",
+    "node": "v22.24.0",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
@@ -2527,8 +2530,8 @@
   "subjects": [
     {
       "name": "dsh-cad-studio",
-      "version": "0.47.0",
-      "integrity": "sha512-Cjot6sbrMril8YlBaYPxiGhlFWS0KKSv5RV4z5Gw+hMFN6EdCsgPdOJESnqltqHJ6cKgBHCQZzVKTr6z5ic4HQ==",
+      "version": "0.50.0",
+      "integrity": "sha512-rIM0O/DvboFuwLB8YHSULa8gduU17wMrRo2tgdgFOhx8qRVQOP2xkBjLsC/jlRuN6TPLP6xqtvKjBIkulXtpAw==",
       "resolution": "registry"
     }
   ],
@@ -2559,13 +2562,14 @@
         "disabled": false
       },
       {
-        "id": "47a2e538",
+        "id": "b16a7a7e",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
     "tools": [
+      "cad_studio_animate",
       "cad_studio_assembly",
       "cad_studio_build",
       "cad_studio_changes",
@@ -2587,9 +2591,11 @@
       "cad_studio_open",
       "cad_studio_preview",
       "cad_studio_redo",
+      "cad_studio_render",
       "cad_studio_run",
       "cad_studio_scene",
       "cad_studio_section",
+      "cad_studio_selftest",
       "cad_studio_setup",
       "cad_studio_sheet",
       "cad_studio_undo",

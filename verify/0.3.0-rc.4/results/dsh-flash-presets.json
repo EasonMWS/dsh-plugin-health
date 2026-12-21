@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T13:16:31.486Z",
+  "generatedAt": "2026-12-21T11:11:47.983Z",
   "hostVersion": "0.3.0-rc.4",
-  "plugin": "dsh-flash-presets@0.4.2",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-wb6mrq",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-wb6mrq/home",
+  "plugin": "dsh-flash-presets@0.4.3",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-nzyFAj",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-nzyFAj/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-17T13:16:31.855Z",
-      "durationMs": 1468,
+      "startedAt": "2026-12-21T11:11:48.357Z",
+      "durationMs": 1460,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-flash-presets 0.4.2\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 759ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-wb6mrq/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-flash-presets 0.4.3\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 761ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-nzyFAj/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-17T13:16:33.325Z",
-      "durationMs": 1957,
+      "startedAt": "2026-12-21T11:11:49.819Z",
+      "durationMs": 3114,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "[flash-presets] 单行组合 flash-presets｜core=mounted promptCache=mounted planMode=mounted alias=mounted deliveryGate=mounted(默认关)｜compaction=eager(auto=true,ratio=0.25,retain=20000,src=default)｜旧行覆盖 0 处\n[preset-alias] 已启用 5 个历史 preset id 的解析兜底（resolve/retain/acquireScope/readDocument/mount/select）\n[fl-bash] fl-bash 已启用，但 fl_bash 只在 Windows x64 上可用（本机 linux-x64）；跳过，不加载 fl-bash。\n[fl-bash] 组件 fl-bash｜skipped: linux-x64\n[plan-mode-ui] host ready (two-phase)\n[composition-check] 已启用：每 120s 扫一次已挂载会话（期望命令 自适应：会话里出现过的 compact/goal；执行器每次都查，自动重挂 关）\ndsh web: http://127.0.0.1:33561/?token=QKxuJ4by4BMIxkgu95KzV88BNGld5mCLujZOncktrhs\n",
+      "stdout": "[flash-presets] 单行组合 flash-presets｜core=mounted promptCache=mounted planMode=mounted alias=mounted preferFlBash=off hybridGuidance=mounted deliveryGate=mounted(默认关)｜compaction=eager(auto=true,ratio=0.25,v3.5-balance=0.4,retain=20000,src=default)｜旧行覆盖 0 处\n[preset-alias] 已启用 9 个历史 preset id 的解析兜底（resolve/retain/acquireScope/readDocument/mount/select）\n[fl-bash] fl-bash 已启用，但 fl_bash 只在 Windows x64 上可用（本机 linux-x64）；跳过，不加载 fl-bash。\n[fl-bash] 组件 fl-bash｜skipped: linux-x64\n[plan-mode-ui] host ready (two-phase)\n[composition-check] 已启用：每 120s 扫一次已挂载会话（期望命令 自适应：会话里出现过的 compact/goal；执行器每次都查，自动重挂 关）\ndsh web: http://127.0.0.1:38717/?token=HV-7zFJ1ZU5QfNgPfSU4Dh0gfTPJ6jKNiM49GeO60NA\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -670,13 +670,13 @@
               "disabled": false
             },
             {
-              "id": "preset-flash-lean-ptc-v3",
+              "id": "preset-flash-lean-ptc-v3-5",
               "name": "@deepseek-ai/dsh-agent-preset",
               "state": 2,
               "disabled": false
             },
             {
-              "id": "preset-flash-lean-ptc-v3-balance",
+              "id": "preset-flash-lean-ptc-v3-5-balance",
               "name": "@deepseek-ai/dsh-agent-preset",
               "state": 2,
               "disabled": false
@@ -1462,7 +1462,7 @@
               "disabled": false
             },
             {
-              "id": "419bccb7",
+              "id": "67021abe",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1869,12 +1869,12 @@
               "state": 2
             },
             {
-              "id": "preset-flash-lean-ptc-v3",
+              "id": "preset-flash-lean-ptc-v3-5",
               "name": "@deepseek-ai/dsh-agent-preset",
               "state": 2
             },
             {
-              "id": "preset-flash-lean-ptc-v3-balance",
+              "id": "preset-flash-lean-ptc-v3-5-balance",
               "name": "@deepseek-ai/dsh-agent-preset",
               "state": 2
             },
@@ -2499,7 +2499,7 @@
               "state": 2
             },
             {
-              "id": "419bccb7",
+              "id": "67021abe",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2513,7 +2513,7 @@
     "version": "3.4.0"
   },
   "runtimeEnv": {
-    "node": "v22.23.5",
+    "node": "v22.24.0",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
@@ -2522,8 +2522,8 @@
   "subjects": [
     {
       "name": "dsh-flash-presets",
-      "version": "0.4.2",
-      "integrity": "sha512-tBueVpCKBnQHxvBeES/M9pH5WgFHF9UBFrlZ4vZJQSTXXCfdoPoQiM8OonVKxF51BXMLGynbudHGJyH7K2W3Kw==",
+      "version": "0.4.3",
+      "integrity": "sha512-smR8XMO7r5c/USJuJ/oPeaJH0Dsn+9esNSLVgLigodTnS7QvkeRXsXojR6kDPykqVycPIz1D0d9dKq2K5ouUBg==",
       "resolution": "registry"
     }
   ],
@@ -2548,13 +2548,13 @@
   "footprintDelta": {
     "entries": [
       {
-        "id": "preset-flash-lean-ptc-v3",
+        "id": "preset-flash-lean-ptc-v3-5",
         "name": "@deepseek-ai/dsh-agent-preset",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "preset-flash-lean-ptc-v3-balance",
+        "id": "preset-flash-lean-ptc-v3-5-balance",
         "name": "@deepseek-ai/dsh-agent-preset",
         "state": 2,
         "disabled": false
@@ -2572,7 +2572,7 @@
         "disabled": false
       },
       {
-        "id": "419bccb7",
+        "id": "67021abe",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

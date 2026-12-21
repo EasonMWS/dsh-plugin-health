@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T13:16:10.669Z",
+  "generatedAt": "2026-12-21T11:11:40.255Z",
   "hostVersion": "0.3.0-rc.4",
-  "plugin": "@michengai/dsh-agency-agents@1.4.9",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-vGDIGh",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-vGDIGh/home",
+  "plugin": "@michengai/dsh-agency-agents@1.6.1",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-8iVur1",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-8iVur1/home",
   "profile": "health-smoke",
   "ok": false,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-17T13:16:11.157Z",
-      "durationMs": 2602,
+      "startedAt": "2026-12-21T11:11:40.850Z",
+      "durationMs": 2182,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @michengai/dsh-agency-agents 1.4.9\n\nPackages: +2\n++\nProgress: resolved 2, reused 0, downloaded 2, added 2, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  @michengai/dsh-agency-agents@1.4.9\nDone in 1.3s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-vGDIGh/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @michengai/dsh-agency-agents 1.6.1\n\nPackages: +2\n++\nProgress: resolved 2, reused 0, downloaded 2, added 2, done\nDone in 1s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-8iVur1/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-17T13:16:13.762Z",
-      "durationMs": 3615,
+      "startedAt": "2026-12-21T11:11:43.042Z",
+      "durationMs": 3108,
       "ok": false,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
       "stdout": "",
-      "stderr": "dsh: warning: 1 entry did not activate\nagency-agents (@michengai/dsh-agency-agents): Error: This host has no live-updating agency-agents config fields, so the plugin cannot save the enabled list.\n    at new apply (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-vGDIGh/home/profiles/health-smoke/node_modules/@michengai/dsh-agency-agents/lib/src-DvLOLH-X.js:5461:42)\n    at Fiber.execute (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:385:24)\n    at file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:460:34\n",
+      "stderr": "dsh: warning: 1 entry did not activate\nagency-agents (@michengai/dsh-agency-agents): Error: This host has no live-updating agency-agents config fields, so the plugin cannot save the enabled list.\n    at new apply (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-8iVur1/home/profiles/health-smoke/node_modules/@michengai/dsh-agency-agents/lib/src-BZNlg5aZ.js:5374:42)\n    at Fiber.execute (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:385:24)\n    at file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:460:34\n",
       "truncated": false,
       "details": {
         "ok": false,
@@ -39,6 +39,12 @@
         "hostCordis": "4.2.1",
         "footprint": {
           "entries": [
+            {
+              "id": "63322575",
+              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+              "state": 2,
+              "disabled": false
+            },
             {
               "id": "include",
               "name": "cordis:include",
@@ -1448,12 +1454,6 @@
               "name": "@deepseek-ai/dsh-agent-preset",
               "state": 2,
               "disabled": false
-            },
-            {
-              "id": "031e1780",
-              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-              "state": 2,
-              "disabled": false
             }
           ],
           "tools": [
@@ -1481,8 +1481,8 @@
   "subjects": [
     {
       "name": "@michengai/dsh-agency-agents",
-      "version": "1.4.9",
-      "integrity": "sha512-9HOSyVWvIf1xFKCsnSZDLX7EziZhBOm8k0fmf8wDnwBmkjg17kuvhT+8DLsu5p5UqeD4Jhp2FXyY9FmxPJUN3A==",
+      "version": "1.6.1",
+      "integrity": "sha512-UOy61Bmi8PGtgxBj82VWPhcwY7MX20Kc0XG9IYixz6ttlbQSlU8azne2C0DoebPMM+mKXEOePGgR8FXqiKsjOA==",
       "resolution": "registry"
     }
   ],
@@ -1512,6 +1512,12 @@
   "footprintDelta": {
     "entries": [
       {
+        "id": "63322575",
+        "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+        "state": 2,
+        "disabled": false
+      },
+      {
         "id": "agency-agents-remote",
         "name": "@michengai/dsh-agency-agents/remote",
         "state": 2,
@@ -1521,12 +1527,6 @@
         "id": "agency-agents",
         "name": "@michengai/dsh-agency-agents",
         "state": 3,
-        "disabled": false
-      },
-      {
-        "id": "031e1780",
-        "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-        "state": 2,
         "disabled": false
       }
     ],

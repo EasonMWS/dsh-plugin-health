@@ -1,44 +1,50 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T20:04:35.387Z",
+  "generatedAt": "2026-12-21T11:13:54.090Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-bloom-theme@0.33.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-JIRnY7",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-JIRnY7/home",
+  "plugin": "dsh-bloom-theme@0.34.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-NZo0NU",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-NZo0NU/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-14T20:04:35.882Z",
-      "durationMs": 1880,
+      "startedAt": "2026-12-21T11:13:54.528Z",
+      "durationMs": 1730,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-bloom-theme 0.33.0\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 968ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-JIRnY7/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-bloom-theme 0.34.0\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 809ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-NZo0NU/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-14T20:04:37.764Z",
-      "durationMs": 2935,
+      "startedAt": "2026-12-21T11:13:56.260Z",
+      "durationMs": 3162,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:37955/?token=Zaogpdr7VRaixJXJvCYxJAOBxrlQ-eaUqgmSC3_Y_iw\n",
+      "stdout": "dsh web: http://127.0.0.1:39157/?token=2Q_7svwUcssiUU1XiClHxmMYUnCtOPH4N6ZbbXf8cNc\n",
       "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0",
+        "hostCordis": "4.2.1",
         "footprint": {
           "entries": [
+            {
+              "id": "65838960",
+              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+              "state": 2,
+              "disabled": false
+            },
             {
               "id": "include",
               "name": "cordis:include",
@@ -1400,12 +1406,6 @@
               "name": "@deepseek-ai/dsh-agent-preset",
               "state": 2,
               "disabled": false
-            },
-            {
-              "id": "2b6675d0",
-              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-              "state": 2,
-              "disabled": false
             }
           ],
           "tools": [
@@ -1423,6 +1423,11 @@
         "assertions": {
           "bootOnly": true,
           "activeEntries": [
+            {
+              "id": "65838960",
+              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+              "state": 2
+            },
             {
               "id": "include",
               "name": "cordis:include",
@@ -2402,11 +2407,6 @@
               "id": "preset-cordis",
               "name": "@deepseek-ai/dsh-agent-preset",
               "state": 2
-            },
-            {
-              "id": "2b6675d0",
-              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-              "state": 2
             }
           ]
         }
@@ -2418,17 +2418,17 @@
     "version": "3.4.0"
   },
   "runtimeEnv": {
-    "node": "v22.23.5",
+    "node": "v22.24.0",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0"
+    "cordis": "4.2.1"
   },
   "subjects": [
     {
       "name": "dsh-bloom-theme",
-      "version": "0.33.0",
-      "integrity": "sha512-RHcvnVdZWAkwtyFepTiTkFFNsp8JtQhgSw21fkS+/aSxP0ZRnKsoL/DThsOFI16at+kkk8rmoCzmnRGC1Lyu7A==",
+      "version": "0.34.0",
+      "integrity": "sha512-VQ9ncbnfxwrGEHigcKgm77jDyEPQC6ir+NMRgc6Ml/tGcXb75qnaX16IUyz24l4IxRkZySmqyS820825Z9L+Ng==",
       "resolution": "registry"
     }
   ],
@@ -2453,14 +2453,14 @@
   "footprintDelta": {
     "entries": [
       {
-        "id": "bloom-theme",
-        "name": "dsh-bloom-theme",
+        "id": "65838960",
+        "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "2b6675d0",
-        "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+        "id": "bloom-theme",
+        "name": "dsh-bloom-theme",
         "state": 2,
         "disabled": false
       }

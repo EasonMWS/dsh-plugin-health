@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T18:05:23.528Z",
+  "generatedAt": "2026-12-21T11:15:01.842Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-prime-memory@0.34.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-3JkQe7",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-3JkQe7/home",
+  "plugin": "dsh-prime-memory@0.36.6",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-5C9xtW",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-5C9xtW/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-16T18:05:23.965Z",
-      "durationMs": 2647,
+      "startedAt": "2026-12-21T11:15:02.145Z",
+      "durationMs": 2181,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-prime-memory 0.34.0\n\nPackages: +11\n+++++++++++\nProgress: resolved 27, reused 3, downloaded 8, added 11, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-prime-memory@0.34.0\nDone in 1.6s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-3JkQe7/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-prime-memory 0.36.6\n\nPackages: +11\n+++++++++++\nProgress: resolved 27, reused 3, downloaded 8, added 11, done\nDone in 1.2s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-5C9xtW/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-16T18:05:26.634Z",
-      "durationMs": 3538,
+      "startedAt": "2026-12-21T11:15:04.336Z",
+      "durationMs": 1866,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:36327/?token=BPTWXuLpG-MZuGPAeqPMu_JP9QAPWpmi7FxK9LIbAGs\n",
-      "stderr": "(node:3430) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:3430) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n",
+      "stdout": "dsh web: http://127.0.0.1:35505/?token=8fCpHD-QciciXqCuMDYnZb823L0niSt-1US26ZjNyiA\n",
+      "stderr": "(node:3027) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:3027) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n",
       "truncated": false,
       "details": {
         "ok": true,
@@ -1402,7 +1402,7 @@
               "disabled": false
             },
             {
-              "id": "c46583ed",
+              "id": "0577cc37",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1416,6 +1416,7 @@
             "memory_migrate_workspace_identity",
             "memory_read_scene",
             "memory_receipts",
+            "memory_redistill_language",
             "memory_resolve_conflict",
             "memory_room_admin",
             "memory_room_review",
@@ -2421,7 +2422,7 @@
               "state": 2
             },
             {
-              "id": "c46583ed",
+              "id": "0577cc37",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2435,7 +2436,7 @@
     "version": "3.4.0"
   },
   "runtimeEnv": {
-    "node": "v22.23.5",
+    "node": "v22.24.0",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
@@ -2444,8 +2445,8 @@
   "subjects": [
     {
       "name": "dsh-prime-memory",
-      "version": "0.34.0",
-      "integrity": "sha512-YpWaNx9NHV0iQP3eoyJ9C6dltVJhLNROcNdcv+Bum0UAw6tReSgF4gsIWnXqwe9kT5ZfAAP6Sm9/XgVvjo/72g==",
+      "version": "0.36.6",
+      "integrity": "sha512-dhcYKANDSf1SzJFv6+kDN/kjMV/GHYqX9VIaNecNqNVQsE+tp8+bILBP86sFH/qAkWgsokEQ1qfYAkyARgXcfQ==",
       "resolution": "registry"
     }
   ],
@@ -2476,7 +2477,7 @@
         "disabled": false
       },
       {
-        "id": "c46583ed",
+        "id": "0577cc37",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
@@ -2490,6 +2491,7 @@
       "memory_migrate_workspace_identity",
       "memory_read_scene",
       "memory_receipts",
+      "memory_redistill_language",
       "memory_resolve_conflict",
       "memory_room_admin",
       "memory_room_review",

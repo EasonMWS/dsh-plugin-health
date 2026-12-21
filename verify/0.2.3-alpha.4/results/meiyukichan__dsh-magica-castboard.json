@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T20:04:14.990Z",
+  "generatedAt": "2026-12-21T11:13:49.121Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "@meiyukichan/dsh-magica-castboard@0.2.1-alpha.3",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-rvPb6P",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-rvPb6P/home",
+  "plugin": "@meiyukichan/dsh-magica-castboard@0.2.1-alpha.10",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-DCCG4S",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-DCCG4S/home",
   "profile": "health-smoke",
   "ok": false,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-14T20:04:15.596Z",
-      "durationMs": 3206,
+      "startedAt": "2026-12-21T11:13:49.623Z",
+      "durationMs": 2813,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @meiyukichan/dsh-magica-castboard 0.2.1-alpha.3\n\nPackages: +55\n+++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 55, reused 1, downloaded 0, added 0\nProgress: resolved 55, reused 2, downloaded 53, added 55, done\nDone in 2.2s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-rvPb6P/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @meiyukichan/dsh-magica-castboard 0.2.1-alpha.10\n\nPackages: +55\n+++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 55, reused 0, downloaded 55, added 17\nProgress: resolved 55, reused 0, downloaded 55, added 55, done\nDone in 1.8s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-DCCG4S/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-14T20:04:18.846Z",
-      "durationMs": 4038,
+      "startedAt": "2026-12-21T11:13:52.479Z",
+      "durationMs": 3732,
       "ok": false,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
       "stdout": "",
-      "stderr": "(node:3323) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\ndsh: warning: 1 entry did not activate\ndsh-magica-agent-dsh (@meiyukichan/dsh-magica-agent-dsh): Error: cannot get property \"root\" without inject\n    at T (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-rvPb6P/home/profiles/health-smoke/node_modules/@meiyukichan/dsh-magica-spellbook/lib/agent.js:1:3331)\n    at y (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-rvPb6P/home/profiles/health-smoke/node_modules/@meiyukichan/dsh-magica-spellbook/lib/agent.js:1:3491)\n    at new Ns (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-rvPb6P/home/profiles/health-smoke/node_modules/@meiyukichan/dsh-magica-agent-dsh/lib/index.js:15:2944)\n    at Fiber.execute (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:385:24)\n    at file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:460:34\n",
+      "stderr": "(node:2882) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\ndsh: warning: 1 entry did not activate\ndsh-magica-agent-dsh (@meiyukichan/dsh-magica-agent-dsh): Error: cannot get property \"root\" without inject\n    at T (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-DCCG4S/home/profiles/health-smoke/node_modules/@meiyukichan/dsh-magica-spellbook/lib/agent.js:1:3331)\n    at y (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-DCCG4S/home/profiles/health-smoke/node_modules/@meiyukichan/dsh-magica-spellbook/lib/agent.js:1:3491)\n    at new Ns (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-DCCG4S/home/profiles/health-smoke/node_modules/@meiyukichan/dsh-magica-agent-dsh/lib/index.js:15:2944)\n    at Fiber.execute (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:385:24)\n    at file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:460:34\n",
       "truncated": false,
       "details": {
         "ok": false,
         "stage": "boot",
-        "hostCordis": "4.2.0",
+        "hostCordis": "4.2.1",
         "footprint": {
           "entries": [
             {
@@ -1408,7 +1408,7 @@
               "disabled": false
             },
             {
-              "id": "a0b00277",
+              "id": "645775f7",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1432,17 +1432,17 @@
     "version": "3.4.0"
   },
   "runtimeEnv": {
-    "node": "v22.23.5",
+    "node": "v22.24.0",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0"
+    "cordis": "4.2.1"
   },
   "subjects": [
     {
       "name": "@meiyukichan/dsh-magica-castboard",
-      "version": "0.2.1-alpha.3",
-      "integrity": "sha512-ZDTO2sgT05X8k+K+AF+OvpH5uF1b2Y3OKFGSVtUeSSVoURPKcLuB7//YCNGP3nK+aOxs5b3NoBNl6ikoTd9ShQ==",
+      "version": "0.2.1-alpha.10",
+      "integrity": "sha512-UkpncKwWUStldS1bzs0lEBmZ00E/Wtk0V34kQb/64r3dCUNeaOY4/m1ZZh8LBHwQ0jiSpCZNKcpVxGtjL5PM6g==",
       "resolution": "registry"
     }
   ],
@@ -1484,7 +1484,7 @@
         "disabled": false
       },
       {
-        "id": "a0b00277",
+        "id": "645775f7",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

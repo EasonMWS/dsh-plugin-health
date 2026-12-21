@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T09:44:20.783Z",
+  "generatedAt": "2026-12-21T11:13:55.266Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-mcp-registry@0.3.93",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-FvfOw2",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-FvfOw2/home",
+  "plugin": "dsh-mcp-registry@0.3.96",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-PE8XMM",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-PE8XMM/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-18T09:44:21.216Z",
-      "durationMs": 1586,
+      "startedAt": "2026-12-21T11:13:55.550Z",
+      "durationMs": 1095,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-mcp-registry 0.3.93\n\nPackages: +4\n++++\nProgress: resolved 4, reused 0, downloaded 4, added 4, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-mcp-registry@0.3.93\nDone in 881ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-FvfOw2/home/profiles/health-smoke\n",
+      "stdout": "[WARN] deprecated dsh-mcp-registry@0.3.96: Known bug: the self-registered family tab borrows the section title, so the settings surface mislabels the connector tab (visible since the host 0.2.13 settings refactor). Please upgrade to 0.3.97. Pinning an old version still works for older hostlines - use the dsh-0.1.x/0.2.x dist-tags.\nProgress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-mcp-registry 0.3.96\n\nPackages: +4\n++++\nProgress: resolved 4, reused 3, downloaded 1, added 4, done\nDone in 495ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-PE8XMM/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-18T09:44:22.806Z",
-      "durationMs": 2090,
+      "startedAt": "2026-12-21T11:13:56.647Z",
+      "durationMs": 1564,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:46585/?token=OwvZetc4zaPRjMJxCaevW6ksgtL3ebXJEU9oFQrm_kQ\n",
+      "stdout": "dsh web: http://127.0.0.1:35901/?token=CteqwwqWjea9OhNnu-pUlJycXGHu5S3ZEsKlgGG_yjE\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1402,7 +1402,7 @@
               "disabled": false
             },
             {
-              "id": "1e2bc872",
+              "id": "911a4611",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2409,7 +2409,7 @@
               "state": 2
             },
             {
-              "id": "1e2bc872",
+              "id": "911a4611",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2432,8 +2432,8 @@
   "subjects": [
     {
       "name": "dsh-mcp-registry",
-      "version": "0.3.93",
-      "integrity": "sha512-7OP2vXfzM5qIYNrwLxs5awosHDrZZJlAiS4pZONefk7TTbrOm1k1L8K4/mItQk3o265sPJrrudBpTQtp39Ye6A==",
+      "version": "0.3.96",
+      "integrity": "sha512-BU/Fxwv3mgl0mhQFW6/+ASsKmVayK4slHf+ThTBLtTSmJt1g7rz4v2QQKgkOhz6sU27BCr5dc3dXwMrYIV5c0w==",
       "resolution": "registry"
     }
   ],
@@ -2464,7 +2464,7 @@
         "disabled": false
       },
       {
-        "id": "1e2bc872",
+        "id": "911a4611",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

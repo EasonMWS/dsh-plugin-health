@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-21T11:13:54.869Z",
+  "hostVersion": "0.2.3-alpha.4",
+  "plugin": "dsh-lark-studio@1.5.2",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-YqTExO",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-YqTExO/home",
+  "profile": "health-smoke",
+  "ok": false,
+  "stages": [
+    {
+      "name": "install",
+      "startedAt": "2026-12-21T11:13:55.525Z",
+      "durationMs": 2035,
+      "ok": false,
+      "exitCode": 1,
+      "signal": null,
+      "timedOut": false,
+      "orphaned": false,
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-lark-studio 1.5.2\n\nPackages: +11\n+++++++++++\nProgress: resolved 11, reused 3, downloaded 8, added 11, done\n[ERR_PNPM_IGNORED_BUILDS] Ignored build scripts: @larksuite/cli@1.0.101\n\nRun \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-YqTExO/home/profiles/health-smoke\nCommand failed with exit code 1: pnpm add 'dsh-lark-studio@1.5.2'dsh: plugin command failed; diagnostics: /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-YqTExO/home/profiles/health-smoke/.plugin-manager/logs/operation-Pymnq5/pnpm.log\n",
+      "truncated": false
+    }
+  ],
+  "tool": {
+    "name": "dsh-plugin-health",
+    "version": "3.4.0"
+  },
+  "runtimeEnv": {
+    "node": "v22.24.0",
+    "platform": "linux",
+    "arch": "x64",
+    "pnpm": "11.7.0",
+    "cordis": null
+  },
+  "subjects": [
+    {
+      "name": "dsh-lark-studio",
+      "version": "1.5.2",
+      "integrity": "sha512-EzHD3R8a4LBEWNVCUkc48ycIC1sd4MahVEjREaXUf//RQqZ8GU+qbEQs/dKp4vGrHMxypkUWh0+et9lL2RjHJA==",
+      "resolution": "registry"
+    }
+  ],
+  "env": {
+    "mode": "clean",
+    "passed": [
+      "XDG_CONFIG_HOME",
+      "PNPM_HOME",
+      "HOME",
+      "LANG",
+      "PATH",
+      "CI",
+      "DSH_HOME",
+      "DSH_TELEMETRY_DISABLED"
+    ]
+  },
+  "failure": {
+    "stage": "install",
+    "kind": "build-scripts-blocked",
+    "detail": "[ERR_PNPM_IGNORED_BUILDS] Ignored build scripts: @larksuite/cli@1.0.101"
+  },
+  "level": "V1",
+  "declared": true,
+  "footprintDelta": null
+}

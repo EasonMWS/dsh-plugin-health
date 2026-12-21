@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T20:05:13.020Z",
+  "generatedAt": "2026-12-21T11:15:12.837Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "sage-mem@3.3.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-l6iaic",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-l6iaic/home",
+  "plugin": "sage-mem@3.5.2",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-meG0Cp",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-meG0Cp/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-14T20:05:13.375Z",
-      "durationMs": 1480,
+      "startedAt": "2026-12-21T11:15:13.149Z",
+      "durationMs": 1427,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ sage-mem 3.3.0\n\nPackages: +2\n++\nProgress: resolved 2, reused 1, downloaded 1, added 2, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  sage-mem@3.3.0\nDone in 761ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-l6iaic/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ sage-mem 3.5.2\n\nPackages: +2\n++\nProgress: resolved 2, reused 0, downloaded 2, added 2, done\nDone in 734ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-meG0Cp/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-14T20:05:14.856Z",
-      "durationMs": 1652,
+      "startedAt": "2026-12-21T11:15:14.578Z",
+      "durationMs": 2329,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:41933/?token=ypo8YnDyWxuYqmvSCfu1kknCvtJj3NMOxcJpudG_6ZY\n",
+      "stdout": "dsh web: http://127.0.0.1:33251/?token=cFZBJJ60U4b0j3jN-05H1YFAPCtCO6quVLgT-S14IAA\n",
       "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0",
+        "hostCordis": "4.2.1",
         "footprint": {
           "entries": [
             {
@@ -1408,7 +1408,7 @@
               "disabled": false
             },
             {
-              "id": "32fed4f4",
+              "id": "13c9649d",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2422,7 +2422,7 @@
               "state": 2
             },
             {
-              "id": "32fed4f4",
+              "id": "13c9649d",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2436,17 +2436,17 @@
     "version": "3.4.0"
   },
   "runtimeEnv": {
-    "node": "v22.23.5",
+    "node": "v22.24.0",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0"
+    "cordis": "4.2.1"
   },
   "subjects": [
     {
       "name": "sage-mem",
-      "version": "3.3.0",
-      "integrity": "sha512-wsc64uZV0Cj2nUyJce6u2gHIKuU2wvcu8nMqOz7QfuizdblvtZ7clduF8dwc6bVZxaGWxb6Ptw3F3w/2BSm5jg==",
+      "version": "3.5.2",
+      "integrity": "sha512-QrC3/SOdDg94PlqeQ3zYuGYHJiWX7jo/gVaSQraaFXc6yZRTJ2yMRA234oBZbeGZV+2zCefKgN6+f32TwoL1gg==",
       "resolution": "registry"
     }
   ],
@@ -2483,7 +2483,7 @@
         "disabled": false
       },
       {
-        "id": "32fed4f4",
+        "id": "13c9649d",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T20:03:57.578Z",
+  "generatedAt": "2026-12-21T11:13:35.323Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-world@0.8.11",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-2cx75c",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-2cx75c/home",
+  "plugin": "dsh-world@0.9.2",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Yrbfh5",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Yrbfh5/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-14T20:03:57.844Z",
-      "durationMs": 2220,
+      "startedAt": "2026-12-21T11:13:35.738Z",
+      "durationMs": 2386,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-world 0.8.11\n\nPackages: +18\n++++++++++++++++++\nProgress: resolved 18, reused 1, downloaded 17, added 18, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-world@0.8.11\nDone in 1.6s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-2cx75c/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-world 0.9.2\n\nPackages: +19\n+++++++++++++++++++\nProgress: resolved 19, reused 0, downloaded 19, added 19, done\nDone in 1.4s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Yrbfh5/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-14T20:04:00.067Z",
-      "durationMs": 2450,
+      "startedAt": "2026-12-21T11:13:38.137Z",
+      "durationMs": 3308,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:33105/?token=VDaaSI73bkqp1U-GyaZ6-wPMONzt0AdA0jbRlIBMtT4\n",
-      "stderr": "(node:4452) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n",
+      "stdout": "dsh web: http://127.0.0.1:38009/?token=iIyxa-njWfXB3gXo4SyPgbX2A9cBCQmqUfqbI0_yco8\n",
+      "stderr": "(node:3292) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0",
+        "hostCordis": "4.2.1",
         "footprint": {
           "entries": [
             {
@@ -1402,7 +1402,7 @@
               "disabled": false
             },
             {
-              "id": "70b1c854",
+              "id": "28d624eb",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2404,7 +2404,7 @@
               "state": 2
             },
             {
-              "id": "70b1c854",
+              "id": "28d624eb",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2418,17 +2418,17 @@
     "version": "3.4.0"
   },
   "runtimeEnv": {
-    "node": "v22.23.5",
+    "node": "v22.24.0",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0"
+    "cordis": "4.2.1"
   },
   "subjects": [
     {
       "name": "dsh-world",
-      "version": "0.8.11",
-      "integrity": "sha512-scZbrEhZzNKSOW+rZHWLz6nfoeSyLcJ6NfAwkKGCtwO4xoffdK3UOyaQeOY00Bip6gYYJhNdhqEXiWmLUzf2eQ==",
+      "version": "0.9.2",
+      "integrity": "sha512-hGKeoD+H1muJGjq8fqsz0tDizmDSkFm2x1y+pv/rTDl9n7VdMaS777FC+oGkOPmnkITFAQ1cmusjLMgxvT3K0Q==",
       "resolution": "registry"
     }
   ],
@@ -2459,7 +2459,7 @@
         "disabled": false
       },
       {
-        "id": "70b1c854",
+        "id": "28d624eb",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

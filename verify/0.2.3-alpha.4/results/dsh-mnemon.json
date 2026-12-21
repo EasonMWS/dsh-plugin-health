@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T13:18:22.116Z",
+  "generatedAt": "2026-12-21T11:13:40.270Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-mnemon@0.5.70",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-bwiGzu",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-bwiGzu/home",
+  "plugin": "dsh-mnemon@0.5.72",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-RF5gYi",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-RF5gYi/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-17T13:18:22.566Z",
-      "durationMs": 2432,
+      "startedAt": "2026-12-21T11:13:41.008Z",
+      "durationMs": 2662,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-mnemon 0.5.70\n\nPackages: +25\n+++++++++++++++++++++++++\nProgress: resolved 25, reused 0, downloaded 25, added 25, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-mnemon@0.5.70\nDone in 1.4s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-bwiGzu/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-mnemon 0.5.72\n\nPackages: +25\n+++++++++++++++++++++++++\nProgress: resolved 25, reused 4, downloaded 21, added 25, done\nDone in 1.5s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-RF5gYi/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-17T13:18:25.016Z",
-      "durationMs": 2985,
+      "startedAt": "2026-12-21T11:13:43.689Z",
+      "durationMs": 3442,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:33147/?token=1f4-KZ161fy8IMBLQYU-Zg1GPVhHM-GTiFF8J4byvt0\n",
+      "stdout": "dsh web: http://127.0.0.1:45773/?token=qwBA8TcOVIv6KYMmh9_vAf62-pTwlevzqLhe1xBO7bo\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -39,6 +39,12 @@
         "hostCordis": "4.2.1",
         "footprint": {
           "entries": [
+            {
+              "id": "58243954",
+              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+              "state": 2,
+              "disabled": false
+            },
             {
               "id": "include",
               "name": "cordis:include",
@@ -1460,12 +1466,6 @@
               "name": "dsh-mnemon-strategy-scoped",
               "state": null,
               "disabled": true
-            },
-            {
-              "id": "d7ccbddc",
-              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-              "state": 2,
-              "disabled": false
             }
           ],
           "tools": [
@@ -1500,6 +1500,11 @@
         "assertions": {
           "bootOnly": true,
           "activeEntries": [
+            {
+              "id": "58243954",
+              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+              "state": 2
+            },
             {
               "id": "include",
               "name": "cordis:include",
@@ -2509,11 +2514,6 @@
               "id": "mnemon-strategy-default-three-tier",
               "name": "dsh-mnemon-strategy-default-three-tier",
               "state": 2
-            },
-            {
-              "id": "d7ccbddc",
-              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-              "state": 2
             }
           ]
         }
@@ -2525,7 +2525,7 @@
     "version": "3.4.0"
   },
   "runtimeEnv": {
-    "node": "v22.23.5",
+    "node": "v22.24.0",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
@@ -2534,8 +2534,8 @@
   "subjects": [
     {
       "name": "dsh-mnemon",
-      "version": "0.5.70",
-      "integrity": "sha512-kSy7TNpoeU60H6SvIpw5uMdrWYgYEF9m4LzaxjrWhdQwR6Nk74q8Cs0SIo7esTv9PmPnQ9+s907saL2YpMUuBQ==",
+      "version": "0.5.72",
+      "integrity": "sha512-JONTW5p9Kh78BTwWPWz7juRHqNZw3Gnf+thBC18kjfhxBk/XzkSUxvBWFPvq6lLMzSDEygkBfZPqOOY5m77+Pw==",
       "resolution": "registry"
     }
   ],
@@ -2559,6 +2559,12 @@
   "declared": true,
   "footprintDelta": {
     "entries": [
+      {
+        "id": "58243954",
+        "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+        "state": 2,
+        "disabled": false
+      },
       {
         "id": "mnemon-bundle",
         "name": "dsh-mnemon/bundle",
@@ -2624,12 +2630,6 @@
         "name": "dsh-mnemon-strategy-scoped",
         "state": null,
         "disabled": true
-      },
-      {
-        "id": "d7ccbddc",
-        "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-        "state": 2,
-        "disabled": false
       }
     ],
     "tools": [

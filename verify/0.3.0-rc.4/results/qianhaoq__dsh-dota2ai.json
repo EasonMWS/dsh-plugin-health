@@ -1,50 +1,50 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T13:16:17.696Z",
+  "generatedAt": "2026-12-21T11:11:46.572Z",
   "hostVersion": "0.3.0-rc.4",
-  "plugin": "@qianhaoq/dsh-dota2ai@0.2.208",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-9FACmp",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-9FACmp/home",
+  "plugin": "@qianhaoq/dsh-dota2ai@0.2.250",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-2U7ceF",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-2U7ceF/home",
   "profile": "health-smoke",
   "ok": false,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-12-17T13:16:18.264Z",
-      "durationMs": 203,
+      "startedAt": "2026-12-21T11:11:47.009Z",
+      "durationMs": 151,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed @qianhaoq/dsh-dota2ai@0.2.208 for DSH 0.3.0-rc.4\n",
+      "stdout": "dsh: allowed @qianhaoq/dsh-dota2ai@0.2.250 for DSH 0.3.0-rc.4\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-12-17T13:16:18.467Z",
-      "durationMs": 2400,
+      "startedAt": "2026-12-21T11:11:47.177Z",
+      "durationMs": 2449,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @qianhaoq/dsh-dota2ai 0.2.208\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 1.2s using pnpm v11.7.0\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @qianhaoq/dsh-dota2ai 0.2.250\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 1.3s using pnpm v11.7.0\n",
       "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-17T13:16:20.869Z",
-      "durationMs": 3179,
+      "startedAt": "2026-12-21T11:11:49.633Z",
+      "durationMs": 2415,
       "ok": false,
       "exitCode": 1,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:37279/?token=LHPKvmn9401w9OPmHS7hPe4yyAx58EEuVhf07ogCcM8\n",
-      "stderr": "dsh: fatal load failure: Error: cannot get property \"llm\" without inject\n    at file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-9FACmp/home/profiles/health-smoke/node_modules/@qianhaoq/dsh-dota2ai/lib/index.js:38568:41\n    at Object.refresh (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-9FACmp/home/profiles/health-smoke/node_modules/@qianhaoq/dsh-dota2ai/lib/index.js:38599:7)\n    at file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-9FACmp/home/profiles/health-smoke/node_modules/@qianhaoq/dsh-dota2ai/lib/index.js:40487:23\n    at Object.apply (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:1356:20)\n    at file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:896:19\n    at Proxy.emitAdaptersUpdated (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-llm/lib/index.js:1863:22)\n    at Object.apply (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:124:36)\n    at file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-llm/lib/index.js:1992:11\n",
+      "stdout": "dsh web: http://127.0.0.1:37483/?token=LhICZs_7_Y2DQlZQPZaz7C757XwKt1qyRJpPCpZ0XTA\n",
+      "stderr": "dsh: fatal load failure: Error: cannot get property \"llm\" without inject\n    at file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-2U7ceF/home/profiles/health-smoke/node_modules/@qianhaoq/dsh-dota2ai/lib/index.js:41991:41\n    at Object.refresh (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-2U7ceF/home/profiles/health-smoke/node_modules/@qianhaoq/dsh-dota2ai/lib/index.js:42022:7)\n    at file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-2U7ceF/home/profiles/health-smoke/node_modules/@qianhaoq/dsh-dota2ai/lib/index.js:44162:23\n    at Object.apply (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:1356:20)\n    at file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:896:19\n    at Proxy.emitAdaptersUpdated (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-llm/lib/index.js:1863:22)\n    at Object.apply (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:124:36)\n    at file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-llm/lib/index.js:1992:11\n",
       "truncated": false,
       "details": {
         "ok": true,
@@ -1457,7 +1457,7 @@
               "disabled": false
             },
             {
-              "id": "48e4123e",
+              "id": "6ba19310",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1471,6 +1471,7 @@
             "dota2ai_player_coach",
             "dota2ai_player_history",
             "dota2ai_player_trends",
+            "dota2ai_pve_coach",
             "dota2ai_recent_matches",
             "dota2ai_replay_ask",
             "dota2ai_replay_review",
@@ -2500,7 +2501,7 @@
               "state": 2
             },
             {
-              "id": "48e4123e",
+              "id": "6ba19310",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2523,8 +2524,8 @@
   "subjects": [
     {
       "name": "@qianhaoq/dsh-dota2ai",
-      "version": "0.2.208",
-      "integrity": "sha512-SSYNaHsPqSHZkc0zzmuCbrvUUL9Xs4k+PDnHCXmHfFox65Au5M5Geenxo8VeY0vtEZ5I/pxnfrJAbeenDnQUSQ==",
+      "version": "0.2.250",
+      "integrity": "sha512-COnq+gk50mDOk+0xE9yvic4x8pBRejlo+pit1XSbVt0edXoAQYgj9JaklOvrUjntx4E6QGJlB6FDK1GA2y9DAg==",
       "resolution": "registry"
     }
   ],
@@ -2560,7 +2561,7 @@
         "disabled": false
       },
       {
-        "id": "48e4123e",
+        "id": "6ba19310",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
@@ -2574,6 +2575,7 @@
       "dota2ai_player_coach",
       "dota2ai_player_history",
       "dota2ai_player_trends",
+      "dota2ai_pve_coach",
       "dota2ai_recent_matches",
       "dota2ai_replay_ask",
       "dota2ai_replay_review",

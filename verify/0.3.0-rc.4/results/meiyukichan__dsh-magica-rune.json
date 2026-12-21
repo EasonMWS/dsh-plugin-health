@@ -1,49 +1,49 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T13:17:06.679Z",
+  "generatedAt": "2026-12-21T11:11:22.116Z",
   "hostVersion": "0.3.0-rc.4",
-  "plugin": "@meiyukichan/dsh-magica-rune@0.2.0-alpha.9",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-4V8soW",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-4V8soW/home",
+  "plugin": "@meiyukichan/dsh-magica-rune@0.2.0-alpha.10",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-FnlXZW",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-FnlXZW/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-12-17T13:17:07.051Z",
-      "durationMs": 155,
+      "startedAt": "2026-12-21T11:11:22.479Z",
+      "durationMs": 115,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed @meiyukichan/dsh-magica-rune@0.2.0-alpha.9 for DSH 0.3.0-rc.4\n",
+      "stdout": "dsh: allowed @meiyukichan/dsh-magica-rune@0.2.0-alpha.10 for DSH 0.3.0-rc.4\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-12-17T13:17:07.206Z",
-      "durationMs": 1568,
+      "startedAt": "2026-12-21T11:11:22.594Z",
+      "durationMs": 1423,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @meiyukichan/dsh-magica-rune 0.2.0-alpha.9\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 835ms using pnpm v11.7.0\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @meiyukichan/dsh-magica-rune 0.2.0-alpha.10\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 888ms using pnpm v11.7.0\n",
       "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-17T13:17:08.777Z",
-      "durationMs": 3191,
+      "startedAt": "2026-12-21T11:11:24.025Z",
+      "durationMs": 2597,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:39167/?token=QIUso13rXyRfGNVDRAmiNcya8gXk2XxQe1TeQD7618I\n",
+      "stdout": "dsh web: http://127.0.0.1:36927/?token=goOm-76g7VjKwKEcyEP6ci1cAbxyrqfDTolpxyR5sNw\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -103,8 +103,8 @@
             {
               "id": "session-log-deepseek",
               "name": "@deepseek-ai/dsh-session-log-deepseek",
-              "state": 2,
-              "disabled": false
+              "state": null,
+              "disabled": true
             },
             {
               "id": "typert",
@@ -1457,7 +1457,7 @@
               "disabled": false
             },
             {
-              "id": "5223bbf7",
+              "id": "a541256c",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1472,8 +1472,8 @@
           "toolsUnavailable": false
         },
         "hostContract": {
-          "checked": 201,
-          "active": 201
+          "checked": 200,
+          "active": 200
         },
         "assertions": {
           "bootOnly": true,
@@ -1511,11 +1511,6 @@
             {
               "id": "session",
               "name": "@deepseek-ai/dsh-session-store",
-              "state": 2
-            },
-            {
-              "id": "session-log-deepseek",
-              "name": "@deepseek-ai/dsh-session-log-deepseek",
               "state": 2
             },
             {
@@ -2489,7 +2484,7 @@
               "state": 2
             },
             {
-              "id": "5223bbf7",
+              "id": "a541256c",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2503,7 +2498,7 @@
     "version": "3.4.0"
   },
   "runtimeEnv": {
-    "node": "v22.23.5",
+    "node": "v22.24.0",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
@@ -2512,8 +2507,8 @@
   "subjects": [
     {
       "name": "@meiyukichan/dsh-magica-rune",
-      "version": "0.2.0-alpha.9",
-      "integrity": "sha512-ghRocnwBdvVpG1hH0myYUT9c+bS2qg+p5fRpL6M2Vg4v/9pwIjP0xh/5dmy5jGXc+2bG+KjZYdMkYTMsaeZnTA==",
+      "version": "0.2.0-alpha.10",
+      "integrity": "sha512-Ey1Zg11wV5Fvr6LSIuhfPppzlPsVn7R2ALXnN0fEJX4PSh9AR3rZWAoFNml6Hc+cvdQNq/bWwy7d+ofYGQdckw==",
       "resolution": "registry"
     }
   ],
@@ -2544,7 +2539,7 @@
         "disabled": false
       },
       {
-        "id": "5223bbf7",
+        "id": "a541256c",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

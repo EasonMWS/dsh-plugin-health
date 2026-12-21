@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T13:18:13.946Z",
+  "generatedAt": "2026-12-21T11:13:16.923Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "@wjj865-code/dsh-orchestrator@2.2.1",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-yS0loV",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-yS0loV/home",
+  "plugin": "@wjj865-code/dsh-orchestrator@2.5.2",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-NQNWrV",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-NQNWrV/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-17T13:18:14.618Z",
-      "durationMs": 2289,
+      "startedAt": "2026-12-21T11:13:17.366Z",
+      "durationMs": 2184,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @wjj865-code/dsh-orchestrator 2.2.1\n\nPackages: +7\n+++++++\nProgress: resolved 7, reused 0, downloaded 7, added 7, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  @wjj865-code/dsh-orchestrator@2.2.1\nDone in 1.2s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-yS0loV/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @wjj865-code/dsh-orchestrator 2.5.2\n\nPackages: +7\n+++++++\nProgress: resolved 7, reused 0, downloaded 7, added 7, done\nDone in 1.1s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-NQNWrV/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-17T13:18:16.914Z",
-      "durationMs": 4110,
+      "startedAt": "2026-12-21T11:13:19.562Z",
+      "durationMs": 4087,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:44157/?token=VzB7r4q4x8XSMymbfnVCSN_FClEFFd-o1EmAwW55qLQ\n",
+      "stdout": "dsh web: http://127.0.0.1:41703/?token=28ERoYv1vXHUPBiqNcfJa1he40LT8L9l3VaKNRRZGgs\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1427,7 +1427,7 @@
             },
             {
               "id": "orch-auto-memory",
-              "name": "@wjj865-code/dsh-orchestrator/auto-memory",
+              "name": "dsh-auto-memory",
               "state": 2,
               "disabled": false
             },
@@ -1474,7 +1474,7 @@
               "disabled": false
             },
             {
-              "id": "4bcb05c6",
+              "id": "c2374343",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2506,7 +2506,7 @@
             },
             {
               "id": "orch-auto-memory",
-              "name": "@wjj865-code/dsh-orchestrator/auto-memory",
+              "name": "dsh-auto-memory",
               "state": 2
             },
             {
@@ -2545,7 +2545,7 @@
               "state": 2
             },
             {
-              "id": "4bcb05c6",
+              "id": "c2374343",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2559,7 +2559,7 @@
     "version": "3.4.0"
   },
   "runtimeEnv": {
-    "node": "v22.23.5",
+    "node": "v22.24.0",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
@@ -2568,8 +2568,8 @@
   "subjects": [
     {
       "name": "@wjj865-code/dsh-orchestrator",
-      "version": "2.2.1",
-      "integrity": "sha512-VXY0MxYI8fCRCJexYeMF/RclmqeJ/oaQPJD5a574Kx1182GwFX+oOfkk1+y4vEzR2A3gYoU9E8mqSQPnn2GNZw==",
+      "version": "2.5.2",
+      "integrity": "sha512-IKdnF/qXLXbgF+JpCRQmldz5+mY+Cb5PCeBlCEe0pIoaITtGIurqaiz1+X7uSDH9ZZqkTlCb/hs9QGe/F2nqxw==",
       "resolution": "registry"
     }
   ],
@@ -2625,7 +2625,7 @@
       },
       {
         "id": "orch-auto-memory",
-        "name": "@wjj865-code/dsh-orchestrator/auto-memory",
+        "name": "dsh-auto-memory",
         "state": 2,
         "disabled": false
       },
@@ -2672,7 +2672,7 @@
         "disabled": false
       },
       {
-        "id": "4bcb05c6",
+        "id": "c2374343",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
