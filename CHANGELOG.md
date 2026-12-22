@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+### Faster profile scans
+
+Each `doctor` scan now parses the profile patch once, lists the module directory once and reads
+each plugin manifest at most once. The runtime check and plugin counts use the same list of installed
+packages. A new scan reads the current files, including edits made since the last scan.
+
 ## 3.4.1
 
 ### Keep DSH writer locks in place

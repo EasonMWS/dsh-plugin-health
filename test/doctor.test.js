@@ -1,5 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
+import fs from 'node:fs'
+import { syncBuiltinESMExports } from 'node:module'
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
@@ -196,6 +198,64 @@ function exemptFixture() {
   }))
   return { home, profile }
 }
+
+test('a scan reads its patch, module directory and plugin manifest once, then picks up edits on rescan', (t) => {
+  const { home, profile } = exemptFixture()
+  t.after(() => rmSync(home, { recursive: true, force: true }))
+  const patch = join(profile, 'cordis.patch.yml')
+  const modules = join(profile, 'node_modules')
+  const plugin = join(modules, 'legacy-plugin', 'package.json')
+  const scan = () => inspectDshHome({ home, profile: 'desktop', runtimeVersion: '0.2.1-rc.4' })
+  writeFileSync(patch, '- insert:\n    - insert:\n        - { id: first, name: legacy-plugin }\n- { id: second, name: legacy-plugin }\n')
+
+  // Count actual filesystem calls instead of setting a timing threshold in CI.
+  const reads = new Map([[patch, 0], [modules, 0], [plugin, 0]])
+  for (const method of ['readFileSync', 'readdirSync']) {
+    const original = fs[method]
+    t.mock.method(fs, method, (path, ...args) => {
+      if (reads.has(path)) reads.set(path, reads.get(path) + 1)
+      return original(path, ...args)
+    })
+  }
+  syncBuiltinESMExports()
+  try {
+    const result = scan()
+    assert.deepEqual(result.scannedPlugins, { total: 1, thirdParty: 1 })
+    assert.deepEqual(result.incompatiblePlugins.map(p => p.id), ['first'])
+    for (const [path, calls] of reads) assert.equal(calls, 1, path)
+  } finally {
+    t.mock.restoreAll()
+    syncBuiltinESMExports()
+  }
+
+  writeFileSync(patch, '- insert:\n    - { name: legacy-plugin, disabled: true }\n')
+  assert.deepEqual(scan().incompatiblePlugins, [])
+  writeFileSync(patch, '[]\n')
+  writeFileSync(plugin, JSON.stringify({ name: 'legacy-plugin', version: '1.0.1' }))
+  mkdirSync(join(modules, '@scope', 'dsh-new'), { recursive: true })
+  const updated = scan()
+  assert.deepEqual(updated.incompatiblePlugins, [])
+  assert.equal(updated.scannedPlugins.total, 2)
+  assert.ok(updated.findings.some(f => f.id === 'package-dir-broken' && f.title.includes('@scope/dsh-new')))
+})
+
+test('a malformed insert can reveal a package but cannot disable it or supply a rescue id', (t) => {
+  const { home, profile } = exemptFixture()
+  t.after(() => rmSync(home, { recursive: true, force: true }))
+  writeFileSync(join(profile, 'package.json'), JSON.stringify({ dsh: { profile: { bundles: ['@deepseek-ai/dsh-base'] } } }))
+  writeFileSync(join(profile, 'cordis.patch.yml'), '- insert: { name: legacy-plugin, disabled: true, id: bad }\n')
+  const result = inspectDshHome({ home, profile: 'desktop', runtimeVersion: '0.2.1-rc.4' })
+  assert.deepEqual(result.incompatiblePlugins.map(({ name, id }) => [name, id]), [['legacy-plugin', null]])
+})
+
+test('a recursive YAML alias does not repeat a patch entry or its compatibility check', (t) => {
+  const { home, profile } = exemptFixture()
+  t.after(() => rmSync(home, { recursive: true, force: true }))
+  writeFileSync(join(profile, 'cordis.patch.yml'), '- &outer\n  name: legacy-plugin\n  id: x\n  insert: [*outer]\n')
+  const result = inspectDshHome({ home, profile: 'desktop', runtimeVersion: '0.2.1-rc.4' })
+  assert.deepEqual(result.incompatiblePlugins.map(p => p.id), ['x'])
+  assert.equal(result.scannedPlugins.total, 1)
+})
 
 test('the scan stops reporting a plugin once an exact-version exemption covers the host', () => {
   const { home, profile } = exemptFixture()

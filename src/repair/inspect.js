@@ -147,6 +147,13 @@ export function inspectDshHome({ home, profile, runtimeVersion } = {}) {
     }
   }
 
+  // Bundle, directory and compatibility checks often need the same package.
+  // Keep both successful and failed reads local to this inspection.
+  const packages = new Map()
+  const readPackage = (path) => {
+    if (!packages.has(path)) packages.set(path, existsSync(path) ? safeReadJson(path) : { missing: true })
+    return packages.get(path)
+  }
   const bundles = Array.isArray(manifest?.dsh?.profile?.bundles) ? manifest.dsh.profile.bundles : []
   if (manifest !== undefined && bundles.length === 0) {
     findings.push(finding('profile-bundles-empty', 'warn', 'Profile declares no bundles', 'The profile may not boot; check dsh.profile.bundles in package.json.'))
@@ -157,12 +164,12 @@ export function inspectDshHome({ home, profile, runtimeVersion } = {}) {
     if (name.startsWith('@deepseek-ai/')) continue
     const directory = nodeModulesPath(profileDir, name)
     const packageJson = join(directory, 'package.json')
-    if (!existsSync(packageJson)) {
+    const read = readPackage(packageJson)
+    if (read.missing) {
       findings.push(finding('bundle-missing', 'error', `Declared bundle is not installed: ${name}`,
         `Expected ${packageJson}.`, { fix: { kind: 'manual', description: `Install it with: dsh plugin --profile ${selected} add ${name}` } }))
       continue
     }
-    const read = safeReadJson(packageJson)
     if (read.error !== undefined) {
       findings.push(finding('bundle-manifest-invalid', 'error', `Bundle has an unreadable package.json: ${name}`, `${packageJson}: ${read.error}`,
         { fix: { kind: 'quarantine', auto: true, target: directory, description: 'Move the broken bundle directory to quarantine.' } }))
@@ -191,20 +198,22 @@ export function inspectDshHome({ home, profile, runtimeVersion } = {}) {
     }
   }
 
-  inspectPatch(profileDir, findings)
-  inspectNodeModules(profileDir, manifest, findings)
-  inspectResidue(profileDir, findings)
+  const patch = readPatch(profileDir, findings)
+  const modulesDir = join(profileDir, 'node_modules')
+  const entries = existsSync(modulesDir) ? readdirSync(modulesDir, { withFileTypes: true }) : []
+  const candidates = listPackageDirectories(modulesDir, entries)
+  inspectNodeModules(candidates, manifest, findings, readPackage)
+  inspectResidue(profileDir, entriesIfReadable(profileDir), findings)
+  inspectResidue(modulesDir, entries, findings)
   inspectLogs(profileDir, findings)
   inspectEnvironment(resolvedHome, profileDir, findings)
-  const incompatiblePlugins = []
-  inspectRuntime(profileDir, bundles, runtimeVersion, findings, manifest, incompatiblePlugins)
-  inspectProfileDrift(resolvedHome, selected, findings)
-  result.incompatiblePlugins = incompatiblePlugins
+  const installed = manifest === undefined ? [] : collectPlugins(profileDir, manifest, patch, candidates)
+  result.incompatiblePlugins = inspectRuntime({ profileDir, installed, runtimeVersion, patch, readPackage }, findings)
+  inspectProfileDrift(result, bundles)
 
   // How many plugins were actually checked, so the UI can say "checked N" instead of implying a
   // sample. Host packages are reported separately because they are the reference, not the subject.
   if (manifest !== undefined) {
-    const installed = listInstalledPlugins(profileDir, manifest)
     result.scannedPlugins = {
       total: installed.length,
       thirdParty: installed.filter((item) => !item.name.startsWith('@deepseek-ai/')).length,
@@ -214,25 +223,26 @@ export function inspectDshHome({ home, profile, runtimeVersion } = {}) {
   return withSummary(result)
 }
 
-function inspectPatch(profileDir, findings) {
+function readPatch(profileDir, findings) {
   const patchPath = join(profileDir, 'cordis.patch.yml')
-  if (!existsSync(patchPath)) return
+  if (!existsSync(patchPath)) return []
   let parsed
   try {
-    const patchText1 = readFileSync(patchPath, 'utf8')
-    const complexity1 = yamlComplexityProblem(patchText1)
-    if (complexity1 !== undefined) throw new Error(complexity1)
-    parsed = parseYaml(patchText1)
+    const text = readFileSync(patchPath, 'utf8')
+    const problem = yamlComplexityProblem(text)
+    if (problem !== undefined) throw new Error(problem)
+    parsed = parseYaml(text)
   } catch (error) {
-    findings.push(finding('patch-invalid', 'error', 'cordis.patch.yml cannot be parsed', `${patchPath}: ${error instanceof Error ? error.message : String(error)}`,
+    findings?.push(finding('patch-invalid', 'error', 'cordis.patch.yml cannot be parsed', `${patchPath}: ${error instanceof Error ? error.message : String(error)}`,
       { fix: { kind: 'manual', description: 'Fix the YAML or restore the file from a backup before starting DSH.' } }))
-    return
+    return []
   }
   if (!Array.isArray(parsed)) {
-    findings.push(finding('patch-not-array', 'error', 'cordis.patch.yml must contain a YAML array of patch entries', patchPath,
+    findings?.push(finding('patch-not-array', 'error', 'cordis.patch.yml must contain a YAML array of patch entries', patchPath,
       { fix: { kind: 'manual', description: 'Restore a known-good patch file; DSH expects a top-level array.' } }))
-    return
+    return []
   }
+  if (!findings) return parsed
   const emptyEntries = parsed.filter((entry) => Array.isArray(entry) && entry.length === 0)
   if (emptyEntries.length > 0) {
     findings.push(finding('patch-empty-entry', 'warn', 'cordis.patch.yml contains empty [] patch entries',
@@ -244,42 +254,25 @@ function inspectPatch(profileDir, findings) {
     findings.push(finding('patch-invalid-entry', 'warn', 'cordis.patch.yml contains non-object patch entries', `${invalid.length} entries are not objects.`,
       { fix: { kind: 'manual', description: 'Remove the non-object entries by hand.' } }))
   }
+  return parsed
 }
 
-function inspectNodeModules(profileDir, manifest, findings) {
-  const directory = join(profileDir, 'node_modules')
-  if (!existsSync(directory)) return
+function inspectNodeModules(candidates, manifest, findings, readPackage) {
   const referenced = new Set([
     ...(Array.isArray(manifest?.dsh?.profile?.bundles) ? manifest.dsh.profile.bundles : []),
     ...Object.keys(manifest?.dependencies ?? {}),
   ])
-  const candidates = []
-  for (const entry of readdirSync(directory, { withFileTypes: true })) {
-    if (entry.name.startsWith('.')) continue
-    if (!entry.isDirectory() && !entry.isSymbolicLink()) continue
-    if (entry.name.startsWith('@')) {
-      const scopeDir = join(directory, entry.name)
-      let children = []
-      try { children = readdirSync(scopeDir, { withFileTypes: true }) } catch { continue }
-      for (const child of children) {
-        if (!child.isDirectory() && !child.isSymbolicLink()) continue
-        candidates.push({ name: `${entry.name}/${child.name}`, directory: join(scopeDir, child.name) })
-      }
-      continue
-    }
-    candidates.push({ name: entry.name, directory: join(directory, entry.name) })
-  }
   for (const candidate of candidates) {
     const relevant = referenced.has(candidate.name) || /dsh/i.test(candidate.name)
     if (!relevant) continue
     const packageJson = join(candidate.directory, 'package.json')
-    if (!existsSync(packageJson)) {
+    const read = readPackage(packageJson)
+    if (read.missing) {
       findings.push(finding('package-dir-broken', 'warn', `Package directory has no package.json: ${candidate.name}`,
         candidate.directory,
         { fix: { kind: 'quarantine', auto: true, target: candidate.directory, description: 'Move the partial directory to quarantine, then reinstall the package.' } }))
       continue
     }
-    const read = safeReadJson(packageJson)
     if (read.error !== undefined) {
       findings.push(finding('package-dir-broken', 'warn', `Package directory has an unreadable package.json: ${candidate.name}`,
         `${packageJson}: ${read.error}`,
@@ -288,23 +281,17 @@ function inspectNodeModules(profileDir, manifest, findings) {
   }
 }
 
-function inspectResidue(profileDir, findings) {
-  const roots = [profileDir, join(profileDir, 'node_modules')]
+function inspectResidue(root, entries, findings) {
   const patterns = [/\.bak-/u, /\.lock$/u, /\.lock\.takeover-/u]
   // This tool's own backups look like residue to a pattern that only knows `.bak-`. Flagging the file
   // we just wrote, and offering to quarantine it, would destroy the only copy of what replaced the
   // user's `cordis.patch.yml` — the recovery path for the write that needed the backup.
   const ours = new Set(['cordis.patch.yml.bak-plugin-health', `${EXEMPTION_FILE}.bak-plugin-health`])
-  for (const root of roots) {
-    if (!existsSync(root)) continue
-    let entries = []
-    try { entries = readdirSync(root, { withFileTypes: true }) } catch { continue }
-    for (const entry of entries) {
-      if (ours.has(entry.name) || isDshWriterLock(entry.name)) continue
-      if (patterns.some((pattern) => pattern.test(entry.name))) {
-        findings.push(finding('residue', 'warn', `Stale residue file: ${entry.name}`, join(root, entry.name),
-          { fix: { kind: 'quarantine', auto: true, target: join(root, entry.name), description: 'Move the residue file to quarantine; it can be restored from there.' } }))
-      }
+  for (const entry of entries) {
+    if (ours.has(entry.name) || isDshWriterLock(entry.name)) continue
+    if (patterns.some((pattern) => pattern.test(entry.name))) {
+      findings.push(finding('residue', 'warn', `Stale residue file: ${entry.name}`, join(root, entry.name),
+        { fix: { kind: 'quarantine', auto: true, target: join(root, entry.name), description: 'Move the residue file to quarantine; it can be restored from there.' } }))
     }
   }
 }
@@ -377,97 +364,78 @@ function inspectEnvironment(home, profileDir, findings) {
  * @returns {{name: string, directory: string, source: string}[]} installed plugins, de-duplicated.
  */
 export function listInstalledPlugins(profileDir, manifest) {
-  /** @type {Map<string, {name: string, directory: string, source: string}>} */
-  const found = new Map()
-
-  const add = (name, directory, source) => {
-    if (typeof name !== 'string' || name === '') return
-    if (found.has(name)) return
-    found.set(name, { name, directory, source })
-  }
-
-  const bundles = Array.isArray(manifest?.dsh?.profile?.bundles) ? manifest.dsh.profile.bundles : []
-  for (const name of bundles) add(name, nodeModulesPath(profileDir, name), 'bundle')
-
-  // Dependencies of the profile package: what pnpm actually installed for this profile.
-  for (const name of Object.keys(manifest?.dependencies ?? {})) {
-    add(name, nodeModulesPath(profileDir, name), 'dependency')
-  }
-
-  // Plugins wired in through the patch layer, which the bundle list does not have to mention.
-  for (const name of readPatchPluginNames(profileDir)) {
-    add(name, nodeModulesPath(profileDir, name), 'patch')
-  }
-
-  // Anything else that looks like a dsh plugin and is physically present.
   const directory = join(profileDir, 'node_modules')
-  if (existsSync(directory)) {
-    for (const candidate of listPackageDirectories(directory)) {
-      if (!/dsh/i.test(candidate.name)) continue
-      add(candidate.name, candidate.directory, 'node_modules')
+  const candidates = listPackageDirectories(directory, entriesIfReadable(directory))
+  return collectPlugins(profileDir, manifest, readPatch(profileDir), candidates)
+}
+
+function collectPlugins(profileDir, manifest, patch, candidates) {
+  const found = new Map()
+  const add = (name, source, directory) => {
+    if (typeof name !== 'string' || name === '' || found.has(name)) return
+    found.set(name, { name, directory: directory ?? nodeModulesPath(profileDir, name), source })
+  }
+
+  // Preserve the most specific source when a package is mentioned more than once.
+  const bundles = Array.isArray(manifest?.dsh?.profile?.bundles) ? manifest.dsh.profile.bundles : []
+  for (const name of bundles) add(name, 'bundle')
+  for (const name of Object.keys(manifest?.dependencies ?? {})) add(name, 'dependency')
+  // Discovery accepts a name even inside a malformed insert. YAML aliases
+  // can refer back to a previous node, so visit each object at most once.
+  const seen = new WeakSet()
+  const visit = (node) => {
+    if (!node || typeof node !== 'object' || seen.has(node)) return
+    seen.add(node)
+    if (Array.isArray(node)) {
+      for (const child of node) visit(child)
+    } else {
+      add(node.name, 'patch')
+      visit(node.insert)
     }
   }
+  visit(patch)
 
+  for (const candidate of candidates) {
+    if (/dsh/i.test(candidate.name)) add(candidate.name, 'node_modules', candidate.directory)
+  }
   return [...found.values()]
 }
 
-/**
- * Package names referenced by `cordis.patch.yml`, including nested insert lists.
- * @param {string} profileDir - profile directory.
- * @returns {string[]} package names mentioned by the patch layer.
- */
-function readPatchPluginNames(profileDir) {
-  const patchPath = join(profileDir, 'cordis.patch.yml')
-  if (!existsSync(patchPath)) return []
-  let parsed
-  try {
-    const patchText2 = readFileSync(patchPath, 'utf8')
-    const complexity2 = yamlComplexityProblem(patchText2)
-    if (complexity2 !== undefined) throw new Error(complexity2)
-    parsed = parseYaml(patchText2)
-  } catch {
-    return []
-  }
-  if (!Array.isArray(parsed)) return []
-  const names = []
-  const visit = (node) => {
-    if (Array.isArray(node)) {
-      for (const child of node) visit(child)
-      return
+// Only rows in actual patch lists can disable a plugin or identify it for rescue.
+function patchOverrides(entries) {
+  const idByName = new Map()
+  const disabled = new Set()
+  const seen = new WeakSet()
+  const visit = (list) => {
+    if (!Array.isArray(list) || seen.has(list)) return
+    seen.add(list)
+    for (const entry of list) {
+      if (!entry || typeof entry !== 'object') continue
+      const { name, id } = entry
+      if (typeof name === 'string' && name !== '') {
+        if (typeof id === 'string' && !idByName.has(name)) idByName.set(name, id)
+        if (entry.disabled === true) disabled.add(name)
+      }
+      visit(entry.insert)
     }
-    if (node === null || typeof node !== 'object') return
-    if (typeof node.name === 'string' && node.name !== '') names.push(node.name)
-    if (node.insert !== undefined) visit(node.insert)
   }
-  visit(parsed)
-  return names
+  visit(entries)
+  return { idByName, disabled }
 }
 
-/**
- * Walk `node_modules`, expanding scope directories, without following links into other trees.
- * @param {string} directory - a node_modules directory.
- * @returns {{name: string, directory: string}[]} package directories.
- */
-function listPackageDirectories(directory) {
+function entriesIfReadable(directory) {
+  try { return readdirSync(directory, { withFileTypes: true }) } catch { return [] }
+}
+
+// Expand one level for scoped packages, retaining pnpm's symlinked entries.
+function listPackageDirectories(directory, entries) {
   const out = []
-  let entries = []
-  try {
-    entries = readdirSync(directory, { withFileTypes: true })
-  } catch {
-    return out
-  }
   for (const entry of entries) {
     if (entry.name.startsWith('.')) continue
     if (!entry.isDirectory() && !entry.isSymbolicLink()) continue
     if (entry.name.startsWith('@')) {
       const scopeDir = join(directory, entry.name)
-      let children = []
-      try {
-        children = readdirSync(scopeDir, { withFileTypes: true })
-      } catch {
-        continue
-      }
-      for (const child of children) {
+      for (const child of entriesIfReadable(scopeDir)) {
         if (!child.isDirectory() && !child.isSymbolicLink()) continue
         out.push({ name: `${entry.name}/${child.name}`, directory: join(scopeDir, child.name) })
       }
@@ -478,107 +446,16 @@ function listPackageDirectories(directory) {
   return out
 }
 
-/**
- * Map package name → the id its patch-layer entry uses, including nested `insert` lists.
- *
- * The profile registers a bundle as `{ id: <short-name>, name: <package> }`, and disabling it
- * later has to address the entry by that id. Nested inserts appear in real profiles, so the
- * walk is recursive rather than one level deep.
- * @param {string} profileDir
- * @returns {Map<string, string>}
- */
-/**
- * Names of plugins switched off in the profile's patch layer.
- *
- * `disablePlugin` appends `{ name, disabled: true, ... }` (with the entry's own id when it has one),
- * and `enablePlugin` removes it, so presence in this set means "the user already dealt with this".
- * @param {string} profileDir
- * @returns {Set<string>}
- */
-function patchDisabledNames(profileDir) {
-  const names = new Set()
-  const path = join(profileDir, 'cordis.patch.yml')
-  if (!existsSync(path)) return names
-  let parsed
-  try {
-    const patchText3 = readFileSync(path, 'utf8')
-    const complexity3 = yamlComplexityProblem(patchText3)
-    if (complexity3 !== undefined) throw new Error(complexity3)
-    parsed = parseYaml(patchText3)
-  } catch {
-    return names
-  }
-  const visit = (list) => {
-    if (!Array.isArray(list)) return
-    for (const entry of list) {
-      if (typeof entry !== 'object' || entry === null) continue
-      if (entry.disabled === true && typeof entry.name === 'string' && entry.name !== '') {
-        names.add(entry.name)
-      }
-      // Inserts may nest their overrides one level down.
-      if (entry.insert !== undefined) visit(entry.insert)
-    }
-  }
-  visit(parsed)
-  return names
-}
-
-function patchEntryIds(profileDir) {
-  const ids = new Map()
-  const path = join(profileDir, 'cordis.patch.yml')
-  if (!existsSync(path)) return ids
-  let parsed
-  try {
-    const patchText4 = readFileSync(path, 'utf8')
-    const complexity4 = yamlComplexityProblem(patchText4)
-    if (complexity4 !== undefined) throw new Error(complexity4)
-    parsed = parseYaml(patchText4)
-  } catch {
-    return ids
-  }
-  const visit = (list) => {
-    if (!Array.isArray(list)) return
-    for (const entry of list) {
-      if (typeof entry !== 'object' || entry === null) continue
-      if (typeof entry.name === 'string' && typeof entry.id === 'string') {
-        if (!ids.has(entry.name)) ids.set(entry.name, entry.id)
-      }
-      visit(entry.insert)
-    }
-  }
-  visit(parsed)
-  return ids
-}
-
-function inspectRuntime(profileDir, bundles, runtimeVersion, findings, manifest, incompatible = []) {
-  if (runtimeVersion === undefined || runtimeVersion === '') return
-  // The host honours exact-version exemptions from this file, so a scan that ignores it
-  // reports a plugin as broken after the user already fixed it — exactly the kind of
-  // "the checker lies" behaviour this tool exists to avoid.
+function inspectRuntime({ profileDir, installed, runtimeVersion, patch, readPackage }, findings) {
+  if (runtimeVersion === undefined || runtimeVersion === '') return []
+  const incompatible = []
   const exemptions = readExemptions(profileDir)
-  // The patch-layer id, so switching a plugin off can target the entry the profile actually
-  // registers. A bundle inserted as `id: plugin-health` has a name that is not that id.
-  const idByName = patchEntryIds(profileDir)
-  // Plugins this tool has already switched off. Without this the panel keeps reporting a plugin the
-  // user just disabled and offers the same fix again — the scan contradicting the action the same
-  // panel just performed.
-  const disabled = patchDisabledNames(profileDir)
-  const installed = manifest === undefined
-    ? bundles.map((name) => ({ name, directory: nodeModulesPath(profileDir, name) }))
-    : listInstalledPlugins(profileDir, manifest)
-  const seen = new Set()
-  for (const plugin of installed) {
-    const name = plugin.name
-    if (typeof name !== 'string' || name === '') continue
-    if (seen.has(name)) continue
-    seen.add(name)
-    if (name.startsWith('@deepseek-ai/')) continue // host packages are the reference, not plugins
-    // Switched off on purpose: it cannot load here, and that is already the decision.
-    if (disabled.has(name)) continue
-    const manifestPath = join(plugin.directory ?? nodeModulesPath(profileDir, name), 'package.json')
-    if (!existsSync(manifestPath)) continue
-    const read = safeReadJson(manifestPath)
-    if (read.error !== undefined) continue
+  const { disabled, idByName } = patchOverrides(patch)
+  for (const { name, directory } of installed) {
+    if (name.startsWith('@deepseek-ai/') || disabled.has(name)) continue
+    const manifestPath = join(directory, 'package.json')
+    const read = readPackage(manifestPath)
+    if (read.missing || read.error !== undefined) continue
     try {
       const issue = evaluatePluginCompatibility(read.value, { runtimeVersion, exemptions })
       if (issue !== undefined && !issue.exempted) {
@@ -593,10 +470,10 @@ function inspectRuntime(profileDir, bundles, runtimeVersion, findings, manifest,
       findings.push(finding('plugin-manifest-invalid', 'warn', `Cannot evaluate requirements for ${name}`, manifestPath))
     }
   }
+  return incompatible
 }
 
-function inspectProfileDrift(home, selected, findings) {
-  const profiles = listProfiles(home)
+function inspectProfileDrift({ home, profile: selected, profiles, findings }, bundles) {
   if (profiles.length < 2) return
   const readBundles = (name) => {
     try {
@@ -606,7 +483,7 @@ function inspectProfileDrift(home, selected, findings) {
       return []
     }
   }
-  const selectedBundles = new Set(readBundles(selected))
+  const selectedBundles = new Set(bundles)
   const others = profiles.filter((name) => name !== selected)
   for (const other of others) {
     const otherBundles = new Set(readBundles(other))
