@@ -8,6 +8,7 @@ import { createHash, randomBytes } from 'node:crypto'
 import { existsSync, lstatSync, mkdirSync, readFileSync, realpathSync, renameSync, rmSync, writeFileSync } from 'node:fs'
 import { basename, dirname, isAbsolute, join, relative, resolve, sep } from 'node:path'
 import { parse as parseYaml } from 'yaml'
+import { isDshWriterLock } from './writer-lock.js'
 
 const hash = (data) => createHash('sha256').update(data).digest('hex')
 const repairRoot = (home) => join(home, '.plugin-health', 'quarantine')
@@ -65,7 +66,12 @@ export function planRepairs(findings) {
   const auto = []
   const manual = []
   for (const finding of findings) {
-    if (finding.fix?.auto === true) auto.push(finding)
+    // The public API also accepts findings saved by earlier versions.
+    const target = finding.fix?.target ?? finding.path
+    if (finding.fix?.kind === 'quarantine' && typeof target === 'string' && isDshWriterLock(basename(target))) {
+      const reason = 'DSH manages this writer lock. Leave it in place.'
+      manual.push({ ...finding, fix: { kind: 'manual', description: reason }, skipReason: reason })
+    } else if (finding.fix?.auto === true) auto.push(finding)
     else manual.push(finding)
   }
   return { auto, manual }
@@ -208,6 +214,7 @@ export function restoreRepairs({ home, run, dryRun = true }) {
           !inside(root, backup) || relative(root, backup) !== relative(home, target) ||
           !inside(realpathSync(root), realpathSync(dirname(backup)))) throw new Error('invalid journal action')
       assertProfileTarget(home, target, patch)
+      if (!patch && isDshWriterLock(basename(target))) throw new Error('cannot restore a DSH writer lock')
       if (patch) {
         if (!fileInfo(backup)?.isFile()) throw new Error('patch backup missing')
         const original = readFileSync(backup)
