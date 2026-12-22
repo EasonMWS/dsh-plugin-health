@@ -727,6 +727,9 @@ dsh-plugin-health repair --home C:\Users\me\.dsh --profile desktop --apply --yes
 `.bak-*` / `.lock` / `.lock.takeover-*` 残留、过大的插件管理器日志、WSL 与 Windows 长路径、
 按 `--runtime` 检查已装插件是否兼容、以及 desktop/web 等 profile 之间的插件集差异。
 
+DSH 自行管理 `package.json.lock`、`compatibility.json.lock` 和对应的 `.takeover-*` 文件。
+扫描会忽略这些文件，修复时不会移动它们，恢复时也会跳过隔离区里的旧锁。
+
 修复必须显式 `--apply`，默认 dry-run，且**只隔离不删除**：
 
 - 文件和目录移到 `<home>/.plugin-health/quarantine/<时间戳>/`，`repair-log.json` 记录每一步；

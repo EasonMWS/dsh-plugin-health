@@ -11,6 +11,7 @@ import { parse as parseYaml } from 'yaml'
 import { evaluatePluginCompatibility } from '../compat/evaluate.js'
 import { EXEMPTION_FILE, readExemptions } from '../rescue/rescue.js'
 import { yamlComplexityProblem } from '../util/yaml-guard.js'
+import { isDshWriterLock } from './writer-lock.js'
 
 const SEVERITY_ORDER = { error: 0, warn: 1, info: 2 }
 
@@ -299,7 +300,7 @@ function inspectResidue(profileDir, findings) {
     let entries = []
     try { entries = readdirSync(root, { withFileTypes: true }) } catch { continue }
     for (const entry of entries) {
-      if (ours.has(entry.name)) continue
+      if (ours.has(entry.name) || isDshWriterLock(entry.name)) continue
       if (patterns.some((pattern) => pattern.test(entry.name))) {
         findings.push(finding('residue', 'warn', `Stale residue file: ${entry.name}`, join(root, entry.name),
           { fix: { kind: 'quarantine', auto: true, target: join(root, entry.name), description: 'Move the residue file to quarantine; it can be restored from there.' } }))

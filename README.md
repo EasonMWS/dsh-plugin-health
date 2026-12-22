@@ -814,6 +814,9 @@ dependencies, broken or empty `cordis.patch.yml` entries, `.bak-*` / `.lock` / `
 residue, large plugin-manager logs, WSL and long Windows paths, installed-plugin incompatibility
 against `--runtime`, and plugin-set drift between profiles.
 
+DSH manages `package.json.lock`, `compatibility.json.lock` and their `.takeover-*` files.
+Scans ignore them. Repair leaves them in place and restore skips old copies in quarantine.
+
 Repairs are opt-in (`--apply`), default to a dry run, and never delete:
 
 - files/directories move to `<home>/.plugin-health/quarantine/<timestamp>/` (a `repair-log.json`

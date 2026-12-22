@@ -112,12 +112,16 @@ test('confirmed run applies the repair and quarantines the file', async () => {
     await handler(fakeRequest({ key: 'k'.repeat(48), body: { dryRun: true } }), preview)
     assert.equal(preview.statusCode, 200)
     const planToken = JSON.parse(preview.body).planToken
+    // DSH can start writing after preview. Its lock must not change the plan or move.
+    const lock = join(profileDir, 'package.json.lock')
+    writeFileSync(lock, `${process.pid}\n`)
     const response = fakeResponse()
     await handler(fakeRequest({ key: 'k'.repeat(48), body: { dryRun: false, planToken } }), response)
     assert.equal(response.statusCode, 200)
     const body = JSON.parse(response.body)
     assert.equal(body.dryRun, false)
-    assert.ok(body.actions.length >= 1)
+    assert.deepEqual(body.actions.map(action => action.from), [residue])
+    assert.equal(readFileSync(lock, 'utf8'), `${process.pid}\n`)
     assert.equal(existsSync(residue), false, 'residue should move out of the profile')
     const quarantine = body.actions[0].to
     assert.equal(existsSync(quarantine), true, 'quarantine target should exist')
