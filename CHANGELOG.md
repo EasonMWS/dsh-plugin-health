@@ -1,5 +1,17 @@
 # Changelog
 
+## 3.4.1
+
+### Keep DSH writer locks in place
+
+Thanks to [@5485456](https://github.com/5485456) for reporting [#9](https://github.com/EasonMWS/dsh-plugin-health/issues/9).
+While DSH was writing a profile, a scan could flag its lock as stale. Applying the suggested repair
+could let a second writer in before the first one finished.
+
+Scans now ignore `package.json.lock`, `compatibility.json.lock` and their `.takeover-*` files, even
+when the PID has yet to be written. Repair also skips these targets in older findings, and restore
+leaves any previously quarantined locks in quarantine. DSH manages their lifetime.
+
 ## 3.4.0
 
 ### DSH 0.3.x is supported
