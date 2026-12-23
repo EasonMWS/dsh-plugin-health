@@ -1,49 +1,49 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T10:17:54.869Z",
+  "generatedAt": "2026-12-23T17:30:59.815Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-auto-archive-cleaner@1.12.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-DPbAHt",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-DPbAHt/home",
+  "plugin": "dsh-auto-archive-cleaner@1.14.2",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-lNlfQ5",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-lNlfQ5/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-12-23T10:17:55.362Z",
-      "durationMs": 153,
+      "startedAt": "2026-12-23T17:31:00.346Z",
+      "durationMs": 180,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed dsh-auto-archive-cleaner@1.12.0 for DSH 0.2.3-alpha.4\n",
+      "stdout": "dsh: allowed dsh-auto-archive-cleaner@1.14.2 for DSH 0.2.3-alpha.4\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-12-23T10:17:55.515Z",
-      "durationMs": 1395,
+      "startedAt": "2026-12-23T17:31:00.527Z",
+      "durationMs": 2137,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-auto-archive-cleaner 1.12.0\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-auto-archive-cleaner@1.12.0\nDone in 580ms using pnpm v11.7.0\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-auto-archive-cleaner 1.14.2\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-auto-archive-cleaner@1.14.2\nDone in 1s using pnpm v11.7.0\n",
       "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-23T10:17:56.911Z",
-      "durationMs": 1863,
+      "startedAt": "2026-12-23T17:31:02.667Z",
+      "durationMs": 4460,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:34973/?token=R2aGYx3jkB7ZIa1ObgAlga6rs_-YSoAEHKHwH5FvAoA\n",
+      "stdout": "dsh web: http://127.0.0.1:40781/?token=ABj0Ovs26vwASwzCEFFoLBUpgeo86Z0zDVDXJvQ260M\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1415,7 +1415,7 @@
               "disabled": false
             },
             {
-              "id": "adbba059",
+              "id": "b466be3d",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2417,7 +2417,7 @@
               "state": 2
             },
             {
-              "id": "adbba059",
+              "id": "b466be3d",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2440,8 +2440,8 @@
   "subjects": [
     {
       "name": "dsh-auto-archive-cleaner",
-      "version": "1.12.0",
-      "integrity": "sha512-3InE4q5q3ZFhujGB9sNWNjijZhGsFadrcdvssN/LvA0weSmPfagugfqAS5GKIxd5Or/oN+utj2rS10hgaGAsXg==",
+      "version": "1.14.2",
+      "integrity": "sha512-K0baji7Gfr2cAzClp4jlfq87Ee5E2lDZ9lj/fpT0TIFv347f4D4WEiYpCDe3pmTpp2RzjGZCtz/W3TKOb/xLrw==",
       "resolution": "registry"
     }
   ],
@@ -2472,7 +2472,7 @@
         "disabled": false
       },
       {
-        "id": "adbba059",
+        "id": "b466be3d",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

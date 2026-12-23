@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T11:11:56.069Z",
+  "generatedAt": "2026-12-23T17:24:15.742Z",
   "hostVersion": "0.3.0-rc.4",
-  "plugin": "@kenz1117/dsh-ui-usage-billing@1.8.16",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-4Ul4cc",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-4Ul4cc/home",
+  "plugin": "@kenz1117/dsh-ui-usage-billing@1.8.17",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-w0cXww",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-w0cXww/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-21T11:11:56.731Z",
-      "durationMs": 1894,
+      "startedAt": "2026-12-23T17:24:16.067Z",
+      "durationMs": 1424,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @kenz1117/dsh-ui-usage-billing 1.8.16\n\nPackages: +2\n++\nProgress: resolved 2, reused 0, downloaded 2, added 2, done\nDone in 938ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-4Ul4cc/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @kenz1117/dsh-ui-usage-billing 1.8.17\n\nPackages: +2\n++\nProgress: resolved 2, reused 0, downloaded 2, added 2, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  @kenz1117/dsh-ui-usage-billing@1.8.17\nDone in 767ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-w0cXww/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-21T11:11:58.640Z",
-      "durationMs": 3813,
+      "startedAt": "2026-12-23T17:24:17.494Z",
+      "durationMs": 2922,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "[usage-billing] swallowed: reconcile-ref-missing\ndsh web: http://127.0.0.1:41109/?token=esoI-XC9Oo7NRSfZA33E_R86YE-Aj9o8CJpRjsz-jbk\n[usage-billing] swallowed: ledger-main-unreadable\n",
-      "stderr": "[usage-billing] the host llm service is not registered; plugin-registered adapter channels (e.g. commandcode) stay in the unknown bucket and are billed at 0 (issue #91). Channel grouping falls back to llm-pi-ai routes only.\n[usage-billing] reprice fold after pricing refresh failed; next aggregate retries: Error: cannot get required service \"settings\" in inactive context\n    at Object.resolveRoutes (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-4Ul4cc/home/profiles/health-smoke/node_modules/@kenz1117/dsh-ui-usage-billing/lib/index.js:13017:51)\n    at routesOf (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-4Ul4cc/home/profiles/health-smoke/node_modules/@kenz1117/dsh-ui-usage-billing/lib/index.js:6473:46)\n    at aggregateOnce (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-4Ul4cc/home/profiles/health-smoke/node_modules/@kenz1117/dsh-ui-usage-billing/lib/index.js:6591:23)\n",
+      "stdout": "[usage-billing] swallowed: reconcile-ref-missing\ndsh web: http://127.0.0.1:42995/?token=8UEDmfcVnHcHEVxU4dy6UzOi16hHXBqrFJ6S9Qxml7Q\n[usage-billing] swallowed: ledger-main-unreadable\n",
+      "stderr": "[usage-billing] the host llm service is not registered; plugin-registered adapter channels (e.g. commandcode) stay in the unknown bucket and are billed at 0 (issue #91). Channel grouping falls back to llm-pi-ai routes only.\n[usage-billing] reprice fold after pricing refresh failed; next aggregate retries: Error: cannot get required service \"settings\" in inactive context\n    at Object.resolveRoutes (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-w0cXww/home/profiles/health-smoke/node_modules/@kenz1117/dsh-ui-usage-billing/lib/index.js:13058:51)\n    at routesOf (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-w0cXww/home/profiles/health-smoke/node_modules/@kenz1117/dsh-ui-usage-billing/lib/index.js:6473:46)\n    at aggregateOnce (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-w0cXww/home/profiles/health-smoke/node_modules/@kenz1117/dsh-ui-usage-billing/lib/index.js:6591:23)\n",
       "truncated": false,
       "details": {
         "ok": true,
@@ -1444,7 +1444,7 @@
               "disabled": false
             },
             {
-              "id": "2de8a3a2",
+              "id": "c1c6c8e5",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2476,7 +2476,7 @@
               "state": 2
             },
             {
-              "id": "2de8a3a2",
+              "id": "c1c6c8e5",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2487,7 +2487,7 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.4.0"
+    "version": "3.4.1"
   },
   "runtimeEnv": {
     "node": "v22.24.0",
@@ -2499,8 +2499,8 @@
   "subjects": [
     {
       "name": "@kenz1117/dsh-ui-usage-billing",
-      "version": "1.8.16",
-      "integrity": "sha512-WEseq0vQS0/pWufCYfnQ6C9XVWIx2vLSN6VrYnoIQl6uVZbUUGNxfPgCzhvan5tIipHYvjpCn1ozhiQRApLimQ==",
+      "version": "1.8.17",
+      "integrity": "sha512-VRl1xyGw5HRE24x94R6qR/uRmMLIRrnyNE2434BFCiwCCz1kQ31qi06/01bcV5rpdNJIsq+tc8aaPu9m2odtRg==",
       "resolution": "registry"
     }
   ],
@@ -2531,7 +2531,7 @@
         "disabled": false
       },
       {
-        "id": "2de8a3a2",
+        "id": "c1c6c8e5",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

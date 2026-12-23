@@ -1,50 +1,44 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T20:05:04.578Z",
+  "generatedAt": "2026-12-23T17:31:51.842Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-wechat@0.17.2",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-KXYCZG",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-KXYCZG/home",
+  "plugin": "dsh-wechat@0.18.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-2TNTPe",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-2TNTPe/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-14T20:05:04.944Z",
-      "durationMs": 1364,
+      "startedAt": "2026-12-23T17:31:52.138Z",
+      "durationMs": 1322,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-wechat 0.17.2\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-wechat@0.17.2\nDone in 617ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-KXYCZG/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-wechat 0.18.0\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-wechat@0.18.0\nDone in 733ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-2TNTPe/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-14T20:05:06.309Z",
-      "durationMs": 2500,
+      "startedAt": "2026-12-23T17:31:53.468Z",
+      "durationMs": 2361,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "[dsh-wechat] session/event listener attached\n[dsh-wechat] approval/question waterfall answerers attached\n[dsh-wechat] Starting WeChat QR login...\n[dsh-wechat] 原生命令层已挂载 (/plan、/goal 等通过 ctx.commands 分发)\n[dsh-wechat] Settings UI available: 设置 → WeChat；扫码页 http://127.0.0.1:36867/wechat/qr\ndsh web: http://127.0.0.1:36867/?token=EHYoW1GBX5A-SI6C-cT1YkRBtaDKnE8xlB8w_2-J8aU\n",
+      "stdout": "[dsh-wechat] session/event listener attached\n[dsh-wechat] approval/question waterfall answerers attached\n[dsh-wechat] Starting WeChat QR login...\n[dsh-wechat] 原生命令层已挂载 (/plan、/goal 等通过 ctx.commands 分发)\n[dsh-wechat] Settings UI available: 设置 → WeChat；扫码页 http://127.0.0.1:41303/wechat/qr\ndsh web: http://127.0.0.1:41303/?token=TyeQOfc_fWGaL2At-EB2nPDhchYe7Rty1ilgFAk6OSc\n",
       "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0",
+        "hostCordis": "4.2.1",
         "footprint": {
           "entries": [
-            {
-              "id": "22046155",
-              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-              "state": 2,
-              "disabled": false
-            },
             {
               "id": "include",
               "name": "cordis:include",
@@ -1406,6 +1400,12 @@
               "name": "@deepseek-ai/dsh-agent-preset",
               "state": 2,
               "disabled": false
+            },
+            {
+              "id": "96e0d7a3",
+              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+              "state": 2,
+              "disabled": false
             }
           ],
           "tools": [
@@ -1424,11 +1424,6 @@
         "assertions": {
           "bootOnly": true,
           "activeEntries": [
-            {
-              "id": "22046155",
-              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-              "state": 2
-            },
             {
               "id": "include",
               "name": "cordis:include",
@@ -2408,6 +2403,11 @@
               "id": "preset-cordis",
               "name": "@deepseek-ai/dsh-agent-preset",
               "state": 2
+            },
+            {
+              "id": "96e0d7a3",
+              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+              "state": 2
             }
           ]
         }
@@ -2416,20 +2416,20 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.4.0"
+    "version": "3.4.1"
   },
   "runtimeEnv": {
-    "node": "v22.23.5",
+    "node": "v22.24.0",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0"
+    "cordis": "4.2.1"
   },
   "subjects": [
     {
       "name": "dsh-wechat",
-      "version": "0.17.2",
-      "integrity": "sha512-cm7vQTjcRZ1aK44mZITrgUch83co+UcEsoXazVUb+FlVZvkOCQxm9jon2qbopsQ4LX2WYCPBjSeFiP7oEUI6VQ==",
+      "version": "0.18.0",
+      "integrity": "sha512-RFD3F8es64hlGDneiSbzXxv1+lMGw25cmi8twLQ/HMosXwdM00LiUPpttxnRB1FdVuYx7zo9pTPhmYMITZiF2A==",
       "resolution": "registry"
     }
   ],
@@ -2454,14 +2454,14 @@
   "footprintDelta": {
     "entries": [
       {
-        "id": "22046155",
-        "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+        "id": "dsh-wechat",
+        "name": "dsh-wechat",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "dsh-wechat",
-        "name": "dsh-wechat",
+        "id": "96e0d7a3",
+        "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }

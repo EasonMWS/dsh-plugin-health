@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T10:15:47.438Z",
+  "generatedAt": "2026-12-23T17:29:12.550Z",
   "hostVersion": "0.3.0-rc.5",
-  "plugin": "dsh-xdpool@3.5.7",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-oBfdcV",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-oBfdcV/home",
+  "plugin": "dsh-xdpool@3.5.8",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-JV9Lmc",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-JV9Lmc/home",
   "profile": "health-smoke",
   "ok": false,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-23T10:15:47.849Z",
-      "durationMs": 1886,
+      "startedAt": "2026-12-23T17:29:13.030Z",
+      "durationMs": 2269,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-xdpool 3.5.7\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 702ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-oBfdcV/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-xdpool 3.5.8\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-xdpool@3.5.8\nDone in 1s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-JV9Lmc/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-23T10:15:49.737Z",
-      "durationMs": 2307,
+      "startedAt": "2026-12-23T17:29:15.302Z",
+      "durationMs": 2603,
       "ok": false,
       "exitCode": 1,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:41445/?token=YqQkTuwHp-Na1Hb-KBIL8Yyr8JtPkMuNKdCNa_iD48c\n",
-      "stderr": "dsh: fatal load failure: Error: workbuddy shim has no listening address\n    at Object.baseUrl (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-oBfdcV/home/profiles/health-smoke/node_modules/dsh-xdpool/lib/index.js:44851:62)\n    at buildModels (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-oBfdcV/home/profiles/health-smoke/node_modules/dsh-xdpool/lib/index.js:34088:27)\n    at makeProvider (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-oBfdcV/home/profiles/health-smoke/node_modules/dsh-xdpool/lib/index.js:34139:13)\n    at Object.invalidate (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-oBfdcV/home/profiles/health-smoke/node_modules/dsh-xdpool/lib/index.js:34169:65)\n    at invalidateCatalog (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-oBfdcV/home/profiles/health-smoke/node_modules/dsh-xdpool/lib/index.js:51060:32)\n    at file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-oBfdcV/home/profiles/health-smoke/node_modules/dsh-xdpool/lib/index.js:51150:5\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n",
+      "stdout": "dsh web: http://127.0.0.1:43905/?token=3mBhGX62yq-icwDrNBoR4cgDJ6588vCXTWc4uxnCapM\n",
+      "stderr": "dsh: fatal load failure: Error: workbuddy shim has no listening address\n    at Object.baseUrl (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-JV9Lmc/home/profiles/health-smoke/node_modules/dsh-xdpool/lib/index.js:46245:62)\n    at buildModels (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-JV9Lmc/home/profiles/health-smoke/node_modules/dsh-xdpool/lib/index.js:35449:27)\n    at makeProvider (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-JV9Lmc/home/profiles/health-smoke/node_modules/dsh-xdpool/lib/index.js:35500:13)\n    at Object.invalidate (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-JV9Lmc/home/profiles/health-smoke/node_modules/dsh-xdpool/lib/index.js:35530:65)\n    at invalidateCatalog (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-JV9Lmc/home/profiles/health-smoke/node_modules/dsh-xdpool/lib/index.js:52482:32)\n    at file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-JV9Lmc/home/profiles/health-smoke/node_modules/dsh-xdpool/lib/index.js:52572:5\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n",
       "truncated": false,
       "details": {
         "ok": true,
@@ -1444,7 +1444,7 @@
               "disabled": false
             },
             {
-              "id": "dc504ba5",
+              "id": "e280957d",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2476,7 +2476,7 @@
               "state": 2
             },
             {
-              "id": "dc504ba5",
+              "id": "e280957d",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2499,8 +2499,8 @@
   "subjects": [
     {
       "name": "dsh-xdpool",
-      "version": "3.5.7",
-      "integrity": "sha512-JYmf8x61nLcuoto+c75hWQkmpps/N+gPueMSdRdnODclo1mVimc6AsKVN0gOfU5bleqfLklW2vJ5bxvoOqProQ==",
+      "version": "3.5.8",
+      "integrity": "sha512-J2zjzn8GRdB5gGTI8ENjk985ZRBw+N0Xi06Qn9vFE9Y41bC4IpZz+uES907pAoMFlEB98pjBiBJv7Tht3FGteQ==",
       "resolution": "registry"
     }
   ],
@@ -2536,7 +2536,7 @@
         "disabled": false
       },
       {
-        "id": "dc504ba5",
+        "id": "e280957d",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

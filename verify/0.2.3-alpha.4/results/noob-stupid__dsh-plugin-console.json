@@ -1,49 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T10:17:35.681Z",
+  "generatedAt": "2026-12-23T17:30:36.055Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "@noob-stupid/dsh-plugin-console@0.5.135",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-IrXQdP",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-IrXQdP/home",
+  "plugin": "@noob-stupid/dsh-plugin-console@0.5.136",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-BMDwm8",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-BMDwm8/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
-      "name": "allow-version",
-      "startedAt": "2026-12-23T10:17:36.157Z",
-      "durationMs": 202,
-      "ok": true,
-      "exitCode": 0,
-      "signal": null,
-      "timedOut": false,
-      "orphaned": false,
-      "stdout": "dsh: allowed @noob-stupid/dsh-plugin-console@0.5.135 for DSH 0.2.3-alpha.4\n",
-      "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
-      "truncated": false
-    },
-    {
       "name": "install",
-      "startedAt": "2026-12-23T10:17:36.359Z",
-      "durationMs": 2484,
+      "startedAt": "2026-12-23T17:30:36.740Z",
+      "durationMs": 2029,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ @noob-stupid/dsh-plugin-console 0.5.135\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 1.1s using pnpm v11.7.0\n",
-      "stderr": "",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ @noob-stupid/dsh-plugin-console 0.5.136\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 1s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-BMDwm8/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-23T10:17:38.849Z",
-      "durationMs": 5632,
+      "startedAt": "2026-12-23T17:30:38.782Z",
+      "durationMs": 3803,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:37445/?token=aW9RijBG9dgGep84cAw7PWoo5-a9g8GBtmD6EGrd1bs\n",
+      "stdout": "dsh web: http://127.0.0.1:42023/?token=aCIA4xSkfJolFr_wmOyOWKmb3baRxqQeHoiRAOQfuKE\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1415,7 +1402,7 @@
               "disabled": false
             },
             {
-              "id": "f06a83f4",
+              "id": "eded6327",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2417,7 +2404,7 @@
               "state": 2
             },
             {
-              "id": "f06a83f4",
+              "id": "eded6327",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2440,8 +2427,8 @@
   "subjects": [
     {
       "name": "@noob-stupid/dsh-plugin-console",
-      "version": "0.5.135",
-      "integrity": "sha512-pSJjqEdQ6Jkir/+dVMaH0S8RCp/2j92SE1RAkuQ88etCKHNCGfJokI9G5kfjXsCSeT4UwnkJ+AD89epUlmTp8Q==",
+      "version": "0.5.136",
+      "integrity": "sha512-17AetWlYyxhIbib4Vatn6n46rpS6JMGzx1nxXBUj03vjvSTZDBSyi6vI6F1ZR8ry0hJ5ug7lr7NGCxZfUi7isQ==",
       "resolution": "registry"
     }
   ],
@@ -2461,8 +2448,8 @@
   "hostBundles": [
     "@deepseek-ai/dsh-web-app"
   ],
-  "level": null,
-  "declared": false,
+  "level": "V3",
+  "declared": true,
   "footprintDelta": {
     "entries": [
       {
@@ -2472,7 +2459,7 @@
         "disabled": false
       },
       {
-        "id": "f06a83f4",
+        "id": "eded6327",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
@@ -2481,10 +2468,5 @@
     "tools": [],
     "toolsUnavailable": false,
     "baseline": "host"
-  },
-  "bypassed": true,
-  "bypass": {
-    "level": "V3",
-    "failure": null
   }
 }

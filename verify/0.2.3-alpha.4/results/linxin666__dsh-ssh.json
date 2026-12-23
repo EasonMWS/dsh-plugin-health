@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T10:18:07.386Z",
+  "generatedAt": "2026-12-23T17:31:39.005Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "@linxin666/dsh-ssh@0.4.33",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-mIVkBZ",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-mIVkBZ/home",
+  "plugin": "@linxin666/dsh-ssh@0.4.34",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-qGJVK0",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-qGJVK0/home",
   "profile": "health-smoke",
   "ok": false,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-12-23T10:18:07.792Z",
-      "durationMs": 162,
+      "startedAt": "2026-12-23T17:31:39.541Z",
+      "durationMs": 195,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed @linxin666/dsh-ssh@0.4.33 for DSH 0.2.3-alpha.4\n",
+      "stdout": "dsh: allowed @linxin666/dsh-ssh@0.4.34 for DSH 0.2.3-alpha.4\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-12-23T10:18:07.954Z",
-      "durationMs": 1745,
+      "startedAt": "2026-12-23T17:31:39.737Z",
+      "durationMs": 2524,
       "ok": false,
       "exitCode": 1,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @linxin666/dsh-ssh 0.4.33\n\nPackages: +17\n+++++++++++++++++\nProgress: resolved 28, reused 4, downloaded 13, added 17, done\n[ERR_PNPM_IGNORED_BUILDS] Ignored build scripts: cpu-features@0.0.10, ssh2@1.17.0\n\nRun \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.\n",
-      "stderr": "Command failed with exit code 1: pnpm add '@linxin666/dsh-ssh@0.4.33'dsh: plugin command failed; diagnostics: /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-mIVkBZ/home/profiles/health-smoke/.plugin-manager/logs/operation-ap3zaD/pnpm.log\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @linxin666/dsh-ssh 0.4.34\n\nPackages: +17\n+++++++++++++++++\nProgress: resolved 28, reused 0, downloaded 17, added 17, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  @linxin666/dsh-ssh@0.4.34\n[ERR_PNPM_IGNORED_BUILDS] Ignored build scripts: cpu-features@0.0.10, ssh2@1.17.0\n\nRun \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.\n",
+      "stderr": "Command failed with exit code 1: pnpm add '@linxin666/dsh-ssh@0.4.34'dsh: plugin command failed; diagnostics: /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-qGJVK0/home/profiles/health-smoke/.plugin-manager/logs/operation-etIiZR/pnpm.log\n",
       "truncated": false
     }
   ],
@@ -49,8 +49,8 @@
   "subjects": [
     {
       "name": "@linxin666/dsh-ssh",
-      "version": "0.4.33",
-      "integrity": "sha512-xpDUF+tVtvw5CMtLsWCwHKkHmWHBowPz4PFTCLXSDq1okefxgGmGFfzz/rr/oZQGFy+Mu+9za+UEgnDW0dUhIg==",
+      "version": "0.4.34",
+      "integrity": "sha512-r8uSRD8l4KZP6jyMnfm6Ww/Y7c1BtOecrfus2kSPYV5sRixo2JOiHeL4Zm3OogodXvTI+cQq5I2MtVnDEaVAVg==",
       "resolution": "registry"
     }
   ],

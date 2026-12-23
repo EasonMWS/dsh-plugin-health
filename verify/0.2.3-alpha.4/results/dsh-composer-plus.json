@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T10:18:21.344Z",
+  "generatedAt": "2026-12-23T17:31:49.564Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-composer-plus@1.52.1",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-7JqMfd",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-7JqMfd/home",
+  "plugin": "dsh-composer-plus@1.52.2",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-rIiC6I",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-rIiC6I/home",
   "profile": "health-smoke",
-  "ok": false,
+  "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-23T10:18:21.797Z",
-      "durationMs": 2271,
+      "startedAt": "2026-12-23T17:31:50.159Z",
+      "durationMs": 2455,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-composer-plus 1.52.1\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 1s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-7JqMfd/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-composer-plus 1.52.2\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 1.2s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-rIiC6I/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-23T10:18:24.215Z",
-      "durationMs": 2506,
-      "ok": false,
-      "exitCode": 1,
+      "startedAt": "2026-12-23T17:31:52.616Z",
+      "durationMs": 3699,
+      "ok": true,
+      "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:40633/?token=7ZyDnq8SuLOaXl8c6xBqh8VE4ul_YFNSFpXL6mDGpEg\n",
-      "stderr": "dsh: fatal load failure: CordisError: cannot create effect on inactive context\n    at Fiber.assertActive (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:451:9)\n    at Proxy.plugin (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:1894:18)\n    at Proxy.inject (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:1873:15)\n    at apply (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-7JqMfd/home/profiles/health-smoke/node_modules/dsh-composer-plus/index.js:12147:84) {\n  code: 'INACTIVE_EFFECT'\n}\n",
+      "stdout": "dsh web: http://127.0.0.1:35921/?token=ZVwDri9dO6ANACsPpd3pUF8F089xCGZZTykQrC-hhKo\n",
+      "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
@@ -39,6 +39,12 @@
         "hostCordis": "4.2.1",
         "footprint": {
           "entries": [
+            {
+              "id": "64947500",
+              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+              "state": 2,
+              "disabled": false
+            },
             {
               "id": "include",
               "name": "cordis:include",
@@ -1400,15 +1406,13 @@
               "name": "@deepseek-ai/dsh-agent-preset",
               "state": 2,
               "disabled": false
-            },
-            {
-              "id": "f26a7507",
-              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-              "state": 2,
-              "disabled": false
             }
           ],
           "tools": [
+            "memory_forget",
+            "memory_recall",
+            "memory_remember",
+            "request_secret",
             "team_task_create",
             "team_task_get",
             "team_task_list",
@@ -1423,6 +1427,11 @@
         "assertions": {
           "bootOnly": true,
           "activeEntries": [
+            {
+              "id": "64947500",
+              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+              "state": 2
+            },
             {
               "id": "include",
               "name": "cordis:include",
@@ -2402,11 +2411,6 @@
               "id": "preset-cordis",
               "name": "@deepseek-ai/dsh-agent-preset",
               "state": 2
-            },
-            {
-              "id": "f26a7507",
-              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-              "state": 2
             }
           ]
         }
@@ -2427,8 +2431,8 @@
   "subjects": [
     {
       "name": "dsh-composer-plus",
-      "version": "1.52.1",
-      "integrity": "sha512-qyKEPffXFSlkOeQpQblIl+dZ6k8XbbyAi+EBPJp0C0c3PblzIP0C9UnGhOhWQ4Bu9xkorn8UjMFEf5D/l8TQdg==",
+      "version": "1.52.2",
+      "integrity": "sha512-MVdUJN5aTP4PmaNcbH3StAycyd+NBtxEQyKUHAMZl8sRnVZT6XeFcZIE3HTvIouq4itgMk54Bv5cVc0qQ9/Jwg==",
       "resolution": "registry"
     }
   ],
@@ -2448,29 +2452,29 @@
   "hostBundles": [
     "@deepseek-ai/dsh-web-app"
   ],
-  "failure": {
-    "stage": "runtime",
-    "kind": "unknown",
-    "detail": "dsh: fatal load failure: CordisError: cannot create effect on inactive context"
-  },
-  "level": "V2",
+  "level": "V3",
   "declared": true,
   "footprintDelta": {
     "entries": [
+      {
+        "id": "64947500",
+        "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+        "state": 2,
+        "disabled": false
+      },
       {
         "id": "composer-plus",
         "name": "dsh-composer-plus",
         "state": 2,
         "disabled": false
-      },
-      {
-        "id": "f26a7507",
-        "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-        "state": 2,
-        "disabled": false
       }
     ],
-    "tools": [],
+    "tools": [
+      "memory_forget",
+      "memory_recall",
+      "memory_remember",
+      "request_secret"
+    ],
     "toolsUnavailable": false,
     "baseline": "host"
   }

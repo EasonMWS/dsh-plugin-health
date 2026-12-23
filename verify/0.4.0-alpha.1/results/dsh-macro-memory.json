@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-23T17:26:34.426Z",
+  "hostVersion": "0.4.0-alpha.1",
+  "plugin": "dsh-macro-memory@0.80.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-P6XxWs",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-P6XxWs/home",
+  "profile": "health-smoke",
+  "ok": false,
+  "stages": [
+    {
+      "name": "install",
+      "startedAt": "2026-12-23T17:26:34.815Z",
+      "durationMs": 7967,
+      "ok": false,
+      "exitCode": 1,
+      "signal": null,
+      "timedOut": false,
+      "orphaned": false,
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-macro-memory 0.80.0\n\nPackages: +46\n++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 72, reused 8, downloaded 34, added 39\nProgress: resolved 72, reused 8, downloaded 35, added 42\nProgress: resolved 72, reused 8, downloaded 36, added 44\nProgress: resolved 72, reused 8, downloaded 38, added 44\nProgress: resolved 72, reused 8, downloaded 38, added 45\nProgress: resolved 72, reused 8, downloaded 38, added 46, done\n[ERR_PNPM_IGNORED_BUILDS] Ignored build scripts: onnxruntime-node@1.30.0, onnxruntime-node@1.31.1, protobufjs@7.6.6\n\nRun \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-P6XxWs/home/profiles/health-smoke\nCommand failed with exit code 1: pnpm add 'dsh-macro-memory@0.80.0'dsh: plugin command failed; diagnostics: /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-P6XxWs/home/profiles/health-smoke/.plugin-manager/logs/operation-ifsaSL/pnpm.log\n",
+      "truncated": false
+    }
+  ],
+  "tool": {
+    "name": "dsh-plugin-health",
+    "version": "3.4.1"
+  },
+  "runtimeEnv": {
+    "node": "v22.24.0",
+    "platform": "linux",
+    "arch": "x64",
+    "pnpm": "11.7.0",
+    "cordis": null
+  },
+  "subjects": [
+    {
+      "name": "dsh-macro-memory",
+      "version": "0.80.0",
+      "integrity": "sha512-NpnGZ2JSsyrjgRdGChdZmBW9yk/QXVX2VNAiA5d6085mujS8Ao2eiBw7ZIZYuh+2rdCaYnyVEC5bK6gIxurXbQ==",
+      "resolution": "registry"
+    }
+  ],
+  "env": {
+    "mode": "clean",
+    "passed": [
+      "XDG_CONFIG_HOME",
+      "PNPM_HOME",
+      "HOME",
+      "LANG",
+      "PATH",
+      "CI",
+      "DSH_HOME",
+      "DSH_TELEMETRY_DISABLED"
+    ]
+  },
+  "failure": {
+    "stage": "install",
+    "kind": "build-scripts-blocked",
+    "detail": "[ERR_PNPM_IGNORED_BUILDS] Ignored build scripts: onnxruntime-node@1.30.0, onnxruntime-node@1.31.1, protobufjs@7.6.6"
+  },
+  "level": "V1",
+  "declared": true,
+  "footprintDelta": null
+}

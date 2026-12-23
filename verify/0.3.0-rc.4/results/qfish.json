@@ -1,49 +1,49 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T11:12:40.415Z",
+  "generatedAt": "2026-12-23T17:24:56.070Z",
   "hostVersion": "0.3.0-rc.4",
-  "plugin": "qfish@0.3.39",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-I5VDaN",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-I5VDaN/home",
+  "plugin": "qfish@0.3.40",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-hiiNlo",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-hiiNlo/home",
   "profile": "health-smoke",
   "ok": false,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-12-21T11:12:40.796Z",
-      "durationMs": 155,
+      "startedAt": "2026-12-23T17:24:56.580Z",
+      "durationMs": 232,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed qfish@0.3.39 for DSH 0.3.0-rc.4\n",
+      "stdout": "dsh: allowed qfish@0.3.40 for DSH 0.3.0-rc.4\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-12-21T11:12:40.951Z",
-      "durationMs": 1460,
+      "startedAt": "2026-12-23T17:24:56.812Z",
+      "durationMs": 2204,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ qfish 0.3.39\n\nPackages: +6\n++++++\nProgress: resolved 6, reused 2, downloaded 4, added 6, done\nDone in 709ms using pnpm v11.7.0\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ qfish 0.3.40\n\nPackages: +6\n++++++\nProgress: resolved 6, reused 3, downloaded 3, added 6, done\nDone in 1.1s using pnpm v11.7.0\n",
       "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-21T11:12:42.413Z",
-      "durationMs": 61011,
+      "startedAt": "2026-12-23T17:24:59.021Z",
+      "durationMs": 61006,
       "ok": false,
       "exitCode": 0,
       "signal": null,
       "timedOut": true,
       "orphaned": false,
-      "stdout": "[onebot] 访问控制未配置（白名单为空），所有消息都会被忽略；请在配置里填 userIds / groupIds，或显式改成 blocklist\n[onebot] 控制台已启动：http://undefined:8090/?t=PUF00ZCUfzJAt2XNVnuegg\ndsh web: http://127.0.0.1:39199/?token=2bdMx9V3FCvB7CQG5NS-IzeoQzYiKw2-OAwNKyPkzs0\n",
+      "stdout": "[onebot] 访问控制未配置（白名单为空），所有消息都会被忽略；请在配置里填 userIds / groupIds，或显式改成 blocklist\n[onebot] 控制台已启动：http://undefined:8090/?t=nBpYQlupCiUP9qDkr2poPA\ndsh web: http://127.0.0.1:45513/?token=AI6Wzo050kbe1cK3bAhUOk0jZMJBpln5JDrjqHjSiso\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1457,7 +1457,7 @@
               "disabled": false
             },
             {
-              "id": "e4996118",
+              "id": "41055c57",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2489,7 +2489,7 @@
               "state": 2
             },
             {
-              "id": "e4996118",
+              "id": "41055c57",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2500,7 +2500,7 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.4.0"
+    "version": "3.4.1"
   },
   "runtimeEnv": {
     "node": "v22.24.0",
@@ -2512,8 +2512,8 @@
   "subjects": [
     {
       "name": "qfish",
-      "version": "0.3.39",
-      "integrity": "sha512-QSgc5Qco60CSIo9kF7HhtkE1Hk8yTYSw004rrKl+tU4tGUB6YuB5IBJISxVITlKjcCQImt2U9DBTb8tbUcLWJw==",
+      "version": "0.3.40",
+      "integrity": "sha512-UrR/HC6zG/gK4MZMEf4npUsuGPiH1OGx0s9eONZE86DxSDTgUzR8rc6HlJs4FJ/sXyz3mrMRS4urgQvhUP9Tmw==",
       "resolution": "registry"
     }
   ],
@@ -2549,7 +2549,7 @@
         "disabled": false
       },
       {
-        "id": "e4996118",
+        "id": "41055c57",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-23T17:26:28.322Z",
+  "hostVersion": "0.4.0-alpha.1",
+  "plugin": "@meiyukichan/dsh-magica-castboard@0.2.1-alpha.11",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-nShBOg",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-nShBOg/home",
+  "profile": "health-smoke",
+  "ok": false,
+  "stages": [
+    {
+      "name": "install",
+      "startedAt": "2026-12-23T17:26:28.771Z",
+      "durationMs": 5464,
+      "ok": false,
+      "exitCode": 1,
+      "signal": null,
+      "timedOut": false,
+      "orphaned": false,
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\nProgress: resolved 17, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @meiyukichan/dsh-magica-castboard 0.2.1-alpha.11\n\nPackages: +68\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 68, reused 0, downloaded 0, added 0\nProgress: resolved 68, reused 2, downloaded 66, added 68, done\nDone in 3.2s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-nShBOg/home/profiles/health-smoke\n\ndsh: installation rejected: Plugin @meiyukichan/dsh-magica-agent-dsh@0.2.1-alpha.11 is incompatible with dsh 0.4.0-alpha.1: requirements {\"@deepseek-ai/dsh-agent\":\">=0.2.0-rc.2 <0.3.0-0 || >=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0\",\"@deepseek-ai/dsh-agent-preset-registry\":\">=0.2.0-rc.2 <0.3.0-0 || >=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0\",\"@deepseek-ai/dsh-home-paths\":\">=0.2.0-rc.2 <0.3.0-0 || >=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0\",\"@deepseek-ai/dsh-llm\":\">=0.2.0-rc.2 <0.3.0-0 || >=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0\",\"@deepseek-ai/dsh-permission-presets\":\">=0.2.0-rc.2 <0.3.0-0 || >=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0\",\"@deepseek-ai/dsh-plan-mode\":\">=0.2.0-rc.2 <0.3.0-0 || >=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0\",\"@deepseek-ai/dsh-sandbox-policy\":\">=0.2.0-rc.2 <0.3.0-0 || >=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0\",\"@deepseek-ai/dsh-session\":\">=0.2.0-rc.2 <0.3.0-0 || >=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0\",\"@deepseek-ai/dsh-session-title\":\">=0.2.0-rc.2 <0.3.0-0 || >=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0\",\"@deepseek-ai/dsh-user-approval\":\">=0.2.0-rc.2 <0.3.0-0 || >=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0\",\"@deepseek-ai/dsh-user-questions\":\">=0.2.0-rc.2 <0.3.0-0 || >=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0\",\"@deepseek-ai/dsh-workspace\":\">=0.2.0-rc.2 <0.3.0-0 || >=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for @meiyukichan/dsh-magica-agent-dsh@0.2.1-alpha.11 on dsh 0.4.0-alpha.1 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\nPlugin @meiyukichan/dsh-magica-teamwork-login@0.2.1-alpha.11 is incompatible with dsh 0.4.0-alpha.1: requirements {\"@deepseek-ai/dsh-client-locale\":\">=0.2.0-rc.2 <0.3.0-0 || >=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0\",\"@deepseek-ai/dsh-client-ui-primitives\":\">=0.2.0-rc.2 <0.3.0-0 || >=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0\",\"@deepseek-ai/dsh-client-ui-slots\":\">=0.2.0-rc.2 <0.3.0-0 || >=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for @meiyukichan/dsh-magica-teamwork-login@0.2.1-alpha.11 on dsh 0.4.0-alpha.1 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\nPlugin @meiyukichan/dsh-magica-teamwork-client@0.2.1-alpha.11 is incompatible with dsh 0.4.0-alpha.1: requirements {\"@deepseek-ai/dsh-client-locale\":\">=0.2.0-rc.2 <0.3.0-0 || >=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0\",\"@deepseek-ai/dsh-client-ui-primitives\":\">=0.2.0-rc.2 <0.3.0-0 || >=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0\",\"@deepseek-ai/dsh-client-ui-slots\":\">=0.2.0-rc.2 <0.3.0-0 || >=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for @meiyukichan/dsh-magica-teamwork-client@0.2.1-alpha.11 on dsh 0.4.0-alpha.1 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\nPlugin @meiyukichan/dsh-magica-imp@0.2.1-alpha.11 is incompatible with dsh 0.4.0-alpha.1: requirements {\"@deepseek-ai/dsh-client-locale\":\">=0.2.0-rc.2 <0.3.0-0 || >=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0\",\"@deepseek-ai/dsh-client-ui-slots\":\">=0.2.0-rc.2 <0.3.0-0 || >=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0\",\"@deepseek-ai/dsh-tools\":\">=0.2.0-rc.2 <0.3.0-0 || >=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for @meiyukichan/dsh-magica-imp@0.2.1-alpha.11 on dsh 0.4.0-alpha.1 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\nPlugin @meiyukichan/dsh-magica-castboard-host@0.2.1-alpha.11 is incompatible with dsh 0.4.0-alpha.1: requirements {\"@deepseek-ai/dsh-host-webserver\":\">=0.2.0-rc.2 <0.3.0-0 || >=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0\",\"@deepseek-ai/dsh-system-prompt\":\">=0.2.0-rc.2 <0.3.0-0 || >=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0\",\"@deepseek-ai/dsh-tools\":\">=0.2.0-rc.2 <0.3.0-0 || >=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0\",\"@deepseek-ai/dsh-workspace\":\">=0.2.0-rc.2 <0.3.0-0 || >=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for @meiyukichan/dsh-magica-castboard-host@0.2.1-alpha.11 on dsh 0.4.0-alpha.1 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\nPlugin @meiyukichan/dsh-magica-castboard-client@0.2.1-alpha.11 is incompatible with dsh 0.4.0-alpha.1: requirements {\"@deepseek-ai/dsh-api-session-controller\":\">=0.2.0-rc.2 <0.3.0-0 || >=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0\",\"@deepseek-ai/dsh-api-workspace-controller\":\">=0.2.0-rc.2 <0.3.0-0 || >=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0\",\"@deepseek-ai/dsh-client-locale\":\">=0.2.0-rc.2 <0.3.0-0 || >=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0\",\"@deepseek-ai/dsh-client-ui-conversation\":\">=0.2.0-rc.2 <0.3.0-0 || >=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0\",\"@deepseek-ai/dsh-client-ui-layout\":\">=0.2.0-rc.2 <0.3.0-0 || >=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0\",\"@deepseek-ai/dsh-client-ui-primitives\":\">=0.2.0-rc.2 <0.3.0-0 || >=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0\",\"@deepseek-ai/dsh-client-ui-session\":\">=0.2.0-rc.2 <0.3.0-0 || >=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0\",\"@deepseek-ai/dsh-client-ui-sidebar\":\">=0.2.0-rc.2 <0.3.0-0 || >=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0\",\"@deepseek-ai/dsh-client-ui-slots\":\">=0.2.0-rc.2 <0.3.0-0 || >=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0\",\"@deepseek-ai/dsh-client-ui-workspace\":\">=0.2.0-rc.2 <0.3.0-0 || >=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for @meiyukichan/dsh-magica-castboard-client@0.2.1-alpha.11 on dsh 0.4.0-alpha.1 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\ndsh: restored package.json, pnpm-lock.yaml, and node_modules.\ndsh: to accept the risk, run: dsh plugin --profile health-smoke allow-version @meiyukichan/dsh-magica-agent-dsh@0.2.1-alpha.11 --dsh-version 0.4.0-alpha.1 --accept-risk\ndsh: to accept the risk, run: dsh plugin --profile health-smoke allow-version @meiyukichan/dsh-magica-teamwork-login@0.2.1-alpha.11 --dsh-version 0.4.0-alpha.1 --accept-risk\ndsh: to accept the risk, run: dsh plugin --profile health-smoke allow-version @meiyukichan/dsh-magica-teamwork-client@0.2.1-alpha.11 --dsh-version 0.4.0-alpha.1 --accept-risk\ndsh: to accept the risk, run: dsh plugin --profile health-smoke allow-version @meiyukichan/dsh-magica-imp@0.2.1-alpha.11 --dsh-version 0.4.0-alpha.1 --accept-risk\ndsh: to accept the risk, run: dsh plugin --profile health-smoke allow-version @meiyukichan/dsh-magica-castboard-host@0.2.1-alpha.11 --dsh-version 0.4.0-alpha.1 --accept-risk\ndsh: to accept the risk, run: dsh plugin --profile health-smoke allow-version @meiyukichan/dsh-magica-castboard-client@0.2.1-alpha.11 --dsh-version 0.4.0-alpha.1 --accept-risk\ndsh: plugin command failed; diagnostics: /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-nShBOg/home/profiles/health-smoke/.plugin-manager/logs/operation-E3jNnl/pnpm.log\n",
+      "truncated": false
+    }
+  ],
+  "tool": {
+    "name": "dsh-plugin-health",
+    "version": "3.4.1"
+  },
+  "runtimeEnv": {
+    "node": "v22.24.0",
+    "platform": "linux",
+    "arch": "x64",
+    "pnpm": "11.7.0",
+    "cordis": null
+  },
+  "subjects": [],
+  "env": {
+    "mode": "clean",
+    "passed": [
+      "XDG_CONFIG_HOME",
+      "PNPM_HOME",
+      "HOME",
+      "LANG",
+      "PATH",
+      "CI",
+      "DSH_HOME",
+      "DSH_TELEMETRY_DISABLED"
+    ]
+  },
+  "failure": {
+    "stage": "install",
+    "kind": "gate-rejected",
+    "detail": "dsh: installation rejected: Plugin @meiyukichan/dsh-magica-agent-dsh@0.2.1-alpha.11 is incompatible with dsh 0.4.0-alpha.1: requirements {\"@deepseek-ai/dsh-agent\":\">=0.2.0-rc.2 <0.3.0-0 || >=0.2.1-rc.5 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0\",\"@deepseek-ai/dsh-agent-preset-registry\":\">=0.2.0-rc.2 <0.3.0-0"
+  },
+  "level": "V1",
+  "declared": true,
+  "footprintDelta": null
+}
