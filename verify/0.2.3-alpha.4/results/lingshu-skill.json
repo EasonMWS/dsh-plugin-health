@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T11:14:19.783Z",
+  "generatedAt": "2026-12-23T10:19:01.995Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "lingshu-skill@6.41.45",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-UXgXtD",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-UXgXtD/home",
+  "plugin": "lingshu-skill@6.41.60",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-EQRWBS",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-EQRWBS/home",
   "profile": "health-smoke",
   "ok": false,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-21T11:14:20.292Z",
-      "durationMs": 2014,
+      "startedAt": "2026-12-23T10:19:02.556Z",
+      "durationMs": 2094,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ lingshu-skill 6.41.45\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 954ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-UXgXtD/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ lingshu-skill 6.41.60\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 1s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-EQRWBS/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-21T11:14:22.309Z",
-      "durationMs": 61010,
+      "startedAt": "2026-12-23T10:19:04.652Z",
+      "durationMs": 61006,
       "ok": false,
       "exitCode": 0,
       "signal": null,
       "timedOut": true,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:44113/?token=xWJ7s76yzVb1OzywvIHwtN7pAD1VE0pbF_VvR7xs7cc\n",
+      "stdout": "dsh web: http://127.0.0.1:37249/?token=5ML3WXwDjMg540yP0k5BiNPGuEbtuBccsyf3qOv6C8s\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -39,12 +39,6 @@
         "hostCordis": "4.2.1",
         "footprint": {
           "entries": [
-            {
-              "id": "59508850",
-              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-              "state": 2,
-              "disabled": false
-            },
             {
               "id": "include",
               "name": "cordis:include",
@@ -1406,6 +1400,12 @@
               "name": "@deepseek-ai/dsh-agent-preset",
               "state": 2,
               "disabled": false
+            },
+            {
+              "id": "2fe2a18c",
+              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+              "state": 2,
+              "disabled": false
             }
           ],
           "tools": [
@@ -1423,11 +1423,6 @@
         "assertions": {
           "bootOnly": true,
           "activeEntries": [
-            {
-              "id": "59508850",
-              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-              "state": 2
-            },
             {
               "id": "include",
               "name": "cordis:include",
@@ -2407,6 +2402,11 @@
               "id": "preset-cordis",
               "name": "@deepseek-ai/dsh-agent-preset",
               "state": 2
+            },
+            {
+              "id": "2fe2a18c",
+              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+              "state": 2
             }
           ]
         }
@@ -2415,7 +2415,7 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.4.0"
+    "version": "3.4.1"
   },
   "runtimeEnv": {
     "node": "v22.24.0",
@@ -2427,8 +2427,8 @@
   "subjects": [
     {
       "name": "lingshu-skill",
-      "version": "6.41.45",
-      "integrity": "sha512-MXt11nB1K8PL1DhQBEbl/lihypNA87VOCicHglWGgU4BOg+Ys9wzrTyVSrGJYOf+oHT9E+vSQojCLr9t1pyVzQ==",
+      "version": "6.41.60",
+      "integrity": "sha512-z88kn/v1nrllI9L7n/Mchsje2G3sDDU71MU4vSwDzlQgH92+CAi3tPDOFurORIp6eF1UPW1YrIPAIACoFsFlYw==",
       "resolution": "registry"
     }
   ],
@@ -2451,21 +2451,21 @@
   "failure": {
     "stage": "runtime",
     "kind": "shutdown-hang",
-    "detail": "dsh web: http://127.0.0.1:44113/?token=xWJ7s76yzVb1OzywvIHwtN7pAD1VE0pbF_VvR7xs7cc"
+    "detail": "dsh web: http://127.0.0.1:37249/?token=5ML3WXwDjMg540yP0k5BiNPGuEbtuBccsyf3qOv6C8s"
   },
   "level": "V2",
   "declared": true,
   "footprintDelta": {
     "entries": [
       {
-        "id": "59508850",
-        "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+        "id": "lingshu",
+        "name": "lingshu-skill",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "lingshu",
-        "name": "lingshu-skill",
+        "id": "2fe2a18c",
+        "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }

@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T20:03:48.413Z",
+  "generatedAt": "2026-12-23T10:17:38.329Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "ds-harness-remote@0.6.11",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-cWNS8L",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-cWNS8L/home",
+  "plugin": "ds-harness-remote@0.6.12",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Rzn7b8",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Rzn7b8/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-14T20:03:48.870Z",
-      "durationMs": 2343,
+      "startedAt": "2026-12-23T10:17:38.966Z",
+      "durationMs": 4572,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] 1 deprecated subdependencies found: domexception@4.0.0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ ds-harness-remote 0.6.11\n\nPackages: +41\n+++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 45, reused 2, downloaded 39, added 41, done\nDone in 1.3s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-cWNS8L/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] 1 deprecated subdependencies found: domexception@4.0.0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ ds-harness-remote 0.6.12\n\nPackages: +41\n+++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 45, reused 3, downloaded 0, added 0\nProgress: resolved 45, reused 3, downloaded 38, added 41, done\nDone in 3s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Rzn7b8/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-14T20:03:51.234Z",
-      "durationMs": 3172,
+      "startedAt": "2026-12-23T10:17:43.597Z",
+      "durationMs": 5163,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:39597/?token=bocxdQ8Mkp10Zq1ckcZqXUdO-8KUomuIawHg_ZDzHXg\n",
+      "stdout": "dsh web: http://127.0.0.1:41065/?token=PAuQd42EIEWqyoEN3gCRQH69n70FVZX-iUQg-_kbov0\n",
       "stderr": "[ds-harness-remote] Remote plugin startup failed {\"code\":\"INTERNAL_ERROR\",\"message\":\"Remote plugin failed to start.\"}\n",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0",
+        "hostCordis": "4.2.1",
         "footprint": {
           "entries": [
             {
@@ -1402,7 +1402,7 @@
               "disabled": false
             },
             {
-              "id": "c608b35e",
+              "id": "616b83ef",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2404,7 +2404,7 @@
               "state": 2
             },
             {
-              "id": "c608b35e",
+              "id": "616b83ef",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2415,20 +2415,20 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.4.0"
+    "version": "3.4.1"
   },
   "runtimeEnv": {
-    "node": "v22.23.5",
+    "node": "v22.24.0",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0"
+    "cordis": "4.2.1"
   },
   "subjects": [
     {
       "name": "ds-harness-remote",
-      "version": "0.6.11",
-      "integrity": "sha512-WBwP+SpYZGESsQrFNYSvRJKViGHhOIuFwTWY1pVaiep0DOFncc1zW/wLqsJ4K6OW9al6vsloY6IHXD2pFFpdqA==",
+      "version": "0.6.12",
+      "integrity": "sha512-x8+pLVI8o/rP9kNGhQN5/gsqhRZOyC+dEUTzKtfX9uX/QJ8Yn8bEJm1OsYdt9PFxTat4AbTURcw2v5Eo3Lp69g==",
       "resolution": "registry"
     }
   ],
@@ -2459,7 +2459,7 @@
         "disabled": false
       },
       {
-        "id": "c608b35e",
+        "id": "616b83ef",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T13:15:56.982Z",
+  "generatedAt": "2026-12-23T10:13:26.749Z",
   "hostVersion": "0.3.0-rc.4",
-  "plugin": "dsh-auto-memory@1.13.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-dg5WAU",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-dg5WAU/home",
+  "plugin": "dsh-auto-memory@1.13.1",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-C2RKl7",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-C2RKl7/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-17T13:15:57.399Z",
-      "durationMs": 1454,
+      "startedAt": "2026-12-23T10:13:27.241Z",
+      "durationMs": 1992,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-auto-memory 1.13.0\n\nPackages: +5\n+++++\nProgress: resolved 5, reused 5, downloaded 0, added 5, done\nDone in 595ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-dg5WAU/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-auto-memory 1.13.1\n\nPackages: +5\n+++++\nProgress: resolved 5, reused 1, downloaded 4, added 5, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-auto-memory@1.13.1\nDone in 1s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-C2RKl7/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-17T13:15:58.857Z",
-      "durationMs": 3059,
+      "startedAt": "2026-12-23T10:13:29.238Z",
+      "durationMs": 3374,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:42839/?token=QHtHbEwurf6rnKsl_6Ab6Ou90VqaitCJ6uvG_Jh_Dq0\n",
+      "stdout": "dsh web: http://127.0.0.1:37107/?token=QZIKh_jDGqMEsO0aOGTAN8yUZLZ5kTgGk5nuIk-Ct08\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1444,7 +1444,7 @@
               "disabled": false
             },
             {
-              "id": "05a6d0b9",
+              "id": "83d57b08",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2483,7 +2483,7 @@
               "state": 2
             },
             {
-              "id": "05a6d0b9",
+              "id": "83d57b08",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2494,10 +2494,10 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.4.0"
+    "version": "3.4.1"
   },
   "runtimeEnv": {
-    "node": "v22.23.5",
+    "node": "v22.24.0",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
@@ -2506,8 +2506,8 @@
   "subjects": [
     {
       "name": "dsh-auto-memory",
-      "version": "1.13.0",
-      "integrity": "sha512-kXFY4Kb99hPwRYiN0GS7rY7/bMloQjFATDeKatYhYUGFLlnexDILxlnW0AjCpipKL1XxJeJSiRn9QySBvrL56A==",
+      "version": "1.13.1",
+      "integrity": "sha512-4lR0qTR9xA2I4fZJuZCWtJK3Poz2fKL0xekGCIxVmyuNq+lpNs5bjq1CIGSlTEiZvVJcEK7dIQl3SMiI/Q2N8g==",
       "resolution": "registry"
     }
   ],
@@ -2538,7 +2538,7 @@
         "disabled": false
       },
       {
-        "id": "05a6d0b9",
+        "id": "83d57b08",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

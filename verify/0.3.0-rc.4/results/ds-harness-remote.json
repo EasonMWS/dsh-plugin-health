@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T13:15:55.454Z",
+  "generatedAt": "2026-12-23T10:13:19.126Z",
   "hostVersion": "0.3.0-rc.4",
-  "plugin": "ds-harness-remote@0.6.11",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-OyRB3h",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-OyRB3h/home",
+  "plugin": "ds-harness-remote@0.6.12",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-hZFJ63",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-hZFJ63/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-17T13:15:55.715Z",
-      "durationMs": 2447,
+      "startedAt": "2026-12-23T10:13:19.557Z",
+      "durationMs": 2923,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] 1 deprecated subdependencies found: domexception@4.0.0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ ds-harness-remote 0.6.11\n\nPackages: +41\n+++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 45, reused 3, downloaded 37, added 40\nProgress: resolved 45, reused 3, downloaded 38, added 41, done\nDone in 1.5s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-OyRB3h/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] 1 deprecated subdependencies found: domexception@4.0.0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ ds-harness-remote 0.6.12\n\nPackages: +41\n+++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 45, reused 3, downloaded 35, added 19\nProgress: resolved 45, reused 3, downloaded 38, added 41, done\nDone in 2s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-hZFJ63/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-17T13:15:58.176Z",
-      "durationMs": 2405,
+      "startedAt": "2026-12-23T10:13:22.505Z",
+      "durationMs": 3866,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:39601/?token=X3hQLioB2rD05zL6KVKko_iNgf3cqIgwiUrl9E4gYrY\n[ds-harness-remote] host identity ready {\"deviceId\":\"01a28425…a455\",\"fingerprint\":\"D31B 808E 4B4C\",\"server\":\"https://dsh.r2049.cn\"}\n[ds-harness-remote] client remote-mode identity ready {\"deviceId\":\"01a28425…53fa\",\"fingerprint\":\"F802 1828 E662\"}\n[ds-harness-remote] host runtime stopped\n",
-      "stderr": "[ds-harness-remote] Remote control route registration failed {\"code\":\"INTERNAL_ERROR\",\"message\":\"Remote plugin failed to start.\"}\n[ds-harness-remote] Codex App Server communication failed {\"code\":\"CODEX_BINARY_UNAVAILABLE\"}\n[ds-harness-remote] Codex Remote domain unavailable {\"code\":\"CODEX_BINARY_UNAVAILABLE\"}\n[ds-harness-remote] Pi ACP communication failed {\"code\":\"PI_BINARY_UNAVAILABLE\"}\n[ds-harness-remote] Claude ACP communication failed {\"code\":\"CLAUDE_BINARY_UNAVAILABLE\"}\n[ds-harness-remote] Antigravity binary error {\"message\":\"spawn /home/runner/.local/bin/agy ENOENT\"}\n[ds-harness-remote] Antigravity binary error {\"message\":\"spawn agy ENOENT\"}\n[ds-harness-remote] ACP Remote domain unavailable {\"code\":\"ANTIGRAVITY_BINARY_UNAVAILABLE\"}\n",
+      "stdout": "dsh web: http://127.0.0.1:36709/?token=UKtSLqtJuaAqnqA0SYy8nRy86PHOPyLag-B2lz9zq68\n[ds-harness-remote] host identity ready {\"deviceId\":\"01a2a264…34b5\",\"fingerprint\":\"3284 E399 66CF\",\"server\":\"https://dsh.r2049.cn\"}\n[ds-harness-remote] client remote-mode identity ready {\"deviceId\":\"01a2a264…802a\",\"fingerprint\":\"28D1 46DD EECA\"}\n[ds-harness-remote] host runtime stopped\n",
+      "stderr": "[ds-harness-remote] Remote control route registration failed {\"code\":\"INTERNAL_ERROR\",\"message\":\"Remote plugin failed to start.\"}\n",
       "truncated": false,
       "details": {
         "ok": true,
@@ -1444,7 +1444,7 @@
               "disabled": false
             },
             {
-              "id": "b872cca0",
+              "id": "be203860",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2476,7 +2476,7 @@
               "state": 2
             },
             {
-              "id": "b872cca0",
+              "id": "be203860",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2487,10 +2487,10 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.4.0"
+    "version": "3.4.1"
   },
   "runtimeEnv": {
-    "node": "v22.23.5",
+    "node": "v22.24.0",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
@@ -2499,8 +2499,8 @@
   "subjects": [
     {
       "name": "ds-harness-remote",
-      "version": "0.6.11",
-      "integrity": "sha512-WBwP+SpYZGESsQrFNYSvRJKViGHhOIuFwTWY1pVaiep0DOFncc1zW/wLqsJ4K6OW9al6vsloY6IHXD2pFFpdqA==",
+      "version": "0.6.12",
+      "integrity": "sha512-x8+pLVI8o/rP9kNGhQN5/gsqhRZOyC+dEUTzKtfX9uX/QJ8Yn8bEJm1OsYdt9PFxTat4AbTURcw2v5Eo3Lp69g==",
       "resolution": "registry"
     }
   ],
@@ -2531,7 +2531,7 @@
         "disabled": false
       },
       {
-        "id": "b872cca0",
+        "id": "be203860",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

@@ -1,49 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T13:16:30.523Z",
+  "generatedAt": "2026-12-23T10:13:28.359Z",
   "hostVersion": "0.3.0-rc.4",
-  "plugin": "dsh-auto-archive-cleaner@1.11.3",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-TIOYrg",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-TIOYrg/home",
+  "plugin": "dsh-auto-archive-cleaner@1.12.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-4x7pnQ",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-4x7pnQ/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
-      "name": "allow-version",
-      "startedAt": "2026-12-17T13:16:30.965Z",
-      "durationMs": 191,
-      "ok": true,
-      "exitCode": 0,
-      "signal": null,
-      "timedOut": false,
-      "orphaned": false,
-      "stdout": "dsh: allowed dsh-auto-archive-cleaner@1.11.3 for DSH 0.3.0-rc.4\n",
-      "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
-      "truncated": false
-    },
-    {
       "name": "install",
-      "startedAt": "2026-12-17T13:16:31.156Z",
-      "durationMs": 1762,
+      "startedAt": "2026-12-23T10:13:29.007Z",
+      "durationMs": 1921,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-auto-archive-cleaner 1.11.3\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 925ms using pnpm v11.7.0\n",
-      "stderr": "",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-auto-archive-cleaner 1.12.0\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-auto-archive-cleaner@1.12.0\nDone in 922ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-4x7pnQ/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-17T13:16:32.922Z",
-      "durationMs": 3463,
+      "startedAt": "2026-12-23T10:13:30.931Z",
+      "durationMs": 2961,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:36665/?token=npVgLKnLdKyPcRgZ1475ifzdW85Ws4txK-nDNN_5rH0\n",
+      "stdout": "dsh web: http://127.0.0.1:37849/?token=8TnRl19IbslGIavDqngulxf-fUD1zd7MSGdep4MhLLU\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1457,7 +1444,7 @@
               "disabled": false
             },
             {
-              "id": "59bb6cfd",
+              "id": "9866757b",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2489,7 +2476,7 @@
               "state": 2
             },
             {
-              "id": "59bb6cfd",
+              "id": "9866757b",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2500,7 +2487,7 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.4.0"
+    "version": "3.4.1"
   },
   "runtimeEnv": {
     "node": "v22.24.0",
@@ -2512,8 +2499,8 @@
   "subjects": [
     {
       "name": "dsh-auto-archive-cleaner",
-      "version": "1.11.3",
-      "integrity": "sha512-r8bXUDfwQVLesc+0rxOTncLCsLDEfZFlYY0CqwfbMzkkMVH7T0vZY+PKZPBLxd4id4j46mYq4aovXpRdJntcAw==",
+      "version": "1.12.0",
+      "integrity": "sha512-3InE4q5q3ZFhujGB9sNWNjijZhGsFadrcdvssN/LvA0weSmPfagugfqAS5GKIxd5Or/oN+utj2rS10hgaGAsXg==",
       "resolution": "registry"
     }
   ],
@@ -2533,8 +2520,8 @@
   "hostBundles": [
     "@deepseek-ai/dsh-web-app"
   ],
-  "level": null,
-  "declared": false,
+  "level": "V3",
+  "declared": true,
   "footprintDelta": {
     "entries": [
       {
@@ -2544,7 +2531,7 @@
         "disabled": false
       },
       {
-        "id": "59bb6cfd",
+        "id": "9866757b",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
@@ -2553,10 +2540,5 @@
     "tools": [],
     "toolsUnavailable": false,
     "baseline": "host"
-  },
-  "bypassed": true,
-  "bypass": {
-    "level": "V3",
-    "failure": null
   }
 }

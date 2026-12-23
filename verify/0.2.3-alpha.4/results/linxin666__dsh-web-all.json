@@ -1,43 +1,43 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T11:13:37.650Z",
+  "generatedAt": "2026-12-23T10:17:16.223Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "@linxin666/dsh-web-all@0.4.32",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-xpluTi",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-xpluTi/home",
+  "plugin": "@linxin666/dsh-web-all@0.4.33",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-XjGlE5",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-XjGlE5/home",
   "profile": "health-smoke",
   "ok": false,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-12-21T11:13:38.294Z",
-      "durationMs": 214,
+      "startedAt": "2026-12-23T10:17:16.565Z",
+      "durationMs": 104,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed @linxin666/dsh-web-all@0.4.32 for DSH 0.2.3-alpha.4\n",
+      "stdout": "dsh: allowed @linxin666/dsh-web-all@0.4.33 for DSH 0.2.3-alpha.4\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-12-21T11:13:38.527Z",
-      "durationMs": 3703,
+      "startedAt": "2026-12-23T10:17:16.670Z",
+      "durationMs": 3043,
       "ok": false,
       "exitCode": 1,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @linxin666/dsh-web-all 0.4.32\n\nPackages: +51\n+++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 72, reused 0, downloaded 2, added 0\nProgress: resolved 72, reused 0, downloaded 51, added 51, done\n[ERR_PNPM_IGNORED_BUILDS] Ignored build scripts: cloudflared@0.7.3, cpu-features@0.0.10, ssh2@1.17.0\n\nRun \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.\n",
-      "stderr": "Command failed with exit code 1: pnpm add '@linxin666/dsh-web-all@0.4.32'dsh: plugin command failed; diagnostics: /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-xpluTi/home/profiles/health-smoke/.plugin-manager/logs/operation-zy9mF1/pnpm.log\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @linxin666/dsh-web-all 0.4.33\n\nPackages: +55\n+++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 76, reused 0, downloaded 0, added 0\nProgress: resolved 76, reused 2, downloaded 53, added 55, done\n[ERR_PNPM_IGNORED_BUILDS] Ignored build scripts: cloudflared@0.7.3, cpu-features@0.0.10, ssh2@1.17.0\n\nRun \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.\n",
+      "stderr": "Command failed with exit code 1: pnpm add '@linxin666/dsh-web-all@0.4.33'dsh: plugin command failed; diagnostics: /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-XjGlE5/home/profiles/health-smoke/.plugin-manager/logs/operation-YBqzH4/pnpm.log\n",
       "truncated": false
     }
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.4.0"
+    "version": "3.4.1"
   },
   "runtimeEnv": {
     "node": "v22.24.0",
@@ -49,8 +49,8 @@
   "subjects": [
     {
       "name": "@linxin666/dsh-web-all",
-      "version": "0.4.32",
-      "integrity": "sha512-t1gB/sP/8WlGXVsgJkj/O8CpkxpOFiwBf8JBqy/FbMRNgi23hPM+7F6YGcmZhueUg3nF1AB/INayukN1KlXksg==",
+      "version": "0.4.33",
+      "integrity": "sha512-8dBUr90jd5hsUx84xXM/cI3Wy73gXdU2INNt42AFlQXRK5vCX2EuSpe5CqLr2WlvZP3RS50hPhTM0QJQkRX1aw==",
       "resolution": "registry"
     }
   ],

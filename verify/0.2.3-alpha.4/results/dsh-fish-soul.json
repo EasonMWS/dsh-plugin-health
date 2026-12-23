@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T11:13:22.856Z",
+  "generatedAt": "2026-12-23T10:17:16.555Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-fish-soul@0.19.61",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-mKCtTC",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-mKCtTC/home",
+  "plugin": "dsh-fish-soul@0.20.3",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-3BCtam",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-3BCtam/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-21T11:13:23.305Z",
-      "durationMs": 1723,
+      "startedAt": "2026-12-23T10:17:16.905Z",
+      "durationMs": 1563,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-fish-soul 0.19.61\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 888ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-mKCtTC/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-fish-soul 0.20.3\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-fish-soul@0.20.3\nDone in 801ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-3BCtam/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-21T11:13:25.030Z",
-      "durationMs": 3577,
+      "startedAt": "2026-12-23T10:17:18.474Z",
+      "durationMs": 2371,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:36665/?token=7CThSw_3Nj9-Bv6NsBvG0KY75A2oETkRdQ6FGXqTcr4\n",
-      "stderr": "(node:3027) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n",
+      "stdout": "dsh web: http://127.0.0.1:36719/?token=R9OI2U_a3O929O__yhDCtnsgrlVd7_aJ2-w5Drbei5Y\n",
+      "stderr": "(node:2706) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n",
       "truncated": false,
       "details": {
         "ok": true,
@@ -1402,7 +1402,7 @@
               "disabled": false
             },
             {
-              "id": "6e5a0bf3",
+              "id": "8a73f3d9",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1417,6 +1417,7 @@
             "recall",
             "relay_to_friend",
             "remember",
+            "say_in_group",
             "scheduled_tasks_list",
             "scheduled_tasks_update",
             "send_elsewhere",
@@ -2415,7 +2416,7 @@
               "state": 2
             },
             {
-              "id": "6e5a0bf3",
+              "id": "8a73f3d9",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2426,7 +2427,7 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.4.0"
+    "version": "3.4.1"
   },
   "runtimeEnv": {
     "node": "v22.24.0",
@@ -2438,8 +2439,8 @@
   "subjects": [
     {
       "name": "dsh-fish-soul",
-      "version": "0.19.61",
-      "integrity": "sha512-yAH40z/ft0vzwmjdooHCj28nvTvP377bsSM3rXUvSpNDFYWgBRGbirmtafyODGvkWXAzk1RTxb1lT0N1g88gcg==",
+      "version": "0.20.3",
+      "integrity": "sha512-yPqF97wrQLO7fB4HvsE6n648SpCbaRE5NgLVPaDbQsxGZNRNXP5QxUfdSs0zqs/Aqvpl8VEH5QplgaeEMcJpBQ==",
       "resolution": "registry"
     }
   ],
@@ -2470,7 +2471,7 @@
         "disabled": false
       },
       {
-        "id": "6e5a0bf3",
+        "id": "8a73f3d9",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
@@ -2485,6 +2486,7 @@
       "recall",
       "relay_to_friend",
       "remember",
+      "say_in_group",
       "scheduled_tasks_list",
       "scheduled_tasks_update",
       "send_elsewhere"

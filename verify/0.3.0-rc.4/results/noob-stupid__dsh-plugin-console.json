@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T13:15:51.250Z",
+  "generatedAt": "2026-12-23T10:13:18.507Z",
   "hostVersion": "0.3.0-rc.4",
-  "plugin": "@noob-stupid/dsh-plugin-console@0.5.134",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-V4efJw",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-V4efJw/home",
+  "plugin": "@noob-stupid/dsh-plugin-console@0.5.135",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-q4vlN6",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-q4vlN6/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-17T13:15:51.585Z",
-      "durationMs": 1860,
+      "startedAt": "2026-12-23T10:13:18.945Z",
+      "durationMs": 1730,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ @noob-stupid/dsh-plugin-console 0.5.134\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  @noob-stupid/dsh-plugin-console@0.5.134\nDone in 1s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-V4efJw/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ @noob-stupid/dsh-plugin-console 0.5.135\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 963ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-q4vlN6/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-17T13:15:53.447Z",
-      "durationMs": 1915,
+      "startedAt": "2026-12-23T10:13:20.677Z",
+      "durationMs": 3315,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:36933/?token=2c4f-A86gRQZfHOy2zEFcp_yYlNfAYhPDud-FfdtnoE\n",
+      "stdout": "dsh web: http://127.0.0.1:33729/?token=XYsTq-wan3hVebd4uKbNlelK6qvUsDUUuh_NnRqCyig\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1444,16 +1444,13 @@
               "disabled": false
             },
             {
-              "id": "2b0e74d0",
+              "id": "0cafac9c",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
           "tools": [
-            "plugin_console_auto_plan",
-            "plugin_console_tool_activate",
-            "plugin_console_tool_search",
             "team_task_create",
             "team_task_get",
             "team_task_list",
@@ -2479,7 +2476,7 @@
               "state": 2
             },
             {
-              "id": "2b0e74d0",
+              "id": "0cafac9c",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2490,10 +2487,10 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.4.0"
+    "version": "3.4.1"
   },
   "runtimeEnv": {
-    "node": "v22.23.5",
+    "node": "v22.24.0",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
@@ -2502,8 +2499,8 @@
   "subjects": [
     {
       "name": "@noob-stupid/dsh-plugin-console",
-      "version": "0.5.134",
-      "integrity": "sha512-roruo+Y03+n979LOfIDYxqcUN368J7xuAknpgl/NvWJz2btn/T0QecH3lFvf6ssXWD2/9uR1nCR0SoEta+lARQ==",
+      "version": "0.5.135",
+      "integrity": "sha512-pSJjqEdQ6Jkir/+dVMaH0S8RCp/2j92SE1RAkuQ88etCKHNCGfJokI9G5kfjXsCSeT4UwnkJ+AD89epUlmTp8Q==",
       "resolution": "registry"
     }
   ],
@@ -2534,17 +2531,13 @@
         "disabled": false
       },
       {
-        "id": "2b0e74d0",
+        "id": "0cafac9c",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
-    "tools": [
-      "plugin_console_auto_plan",
-      "plugin_console_tool_activate",
-      "plugin_console_tool_search"
-    ],
+    "tools": [],
     "toolsUnavailable": false,
     "baseline": "host"
   }
