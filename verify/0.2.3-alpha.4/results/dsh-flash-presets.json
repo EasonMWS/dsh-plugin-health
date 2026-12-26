@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T17:31:23.853Z",
+  "generatedAt": "2026-12-26T13:20:50.572Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-flash-presets@0.4.4",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-lDEfbz",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-lDEfbz/home",
+  "plugin": "dsh-flash-presets@0.4.5-alpha2",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-fZtzEa",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-fZtzEa/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-23T17:31:24.133Z",
-      "durationMs": 1429,
+      "startedAt": "2026-12-26T13:20:50.883Z",
+      "durationMs": 1148,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-flash-presets 0.4.4\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 773ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-lDEfbz/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-flash-presets 0.4.5-alpha2\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 596ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-fZtzEa/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-23T17:31:25.569Z",
-      "durationMs": 2773,
+      "startedAt": "2026-12-26T13:20:52.033Z",
+      "durationMs": 2597,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "[flash-presets] 单行组合 flash-presets｜core=mounted promptCache=mounted planMode=mounted alias=mounted preferFlBash=off hybridGuidance=mounted deliveryGate=mounted(默认关)｜compaction=eager(auto=true,ratio=0.25,v3.5-balance=0.35,retain=20000,src=default)｜旧行覆盖 0 处\n[preset-alias] 已启用 9 个历史 preset id 的解析兜底（resolve/retain/acquireScope/readDocument/mount/select/recompose/presetForSession）\n[fl-bash] fl-bash 已启用，但 fl_bash 只在 Windows x64 上可用（本机 linux-x64）；跳过，不加载 fl-bash。\n[fl-bash] 组件 fl-bash｜skipped: linux-x64\n[plan-mode-ui] host ready (two-phase)\n[composition-check] 已启用：每 120s 扫一次已挂载会话（期望命令 自适应：会话里出现过的 compact/goal；执行器每次都查，自动重挂 关）\ndsh web: http://127.0.0.1:36169/?token=jS4twYGArYiy3iMA5KOtSCNjmtezjzUBxejrLKZMIVQ\n",
+      "stdout": "[flash-presets] 单行组合 flash-presets｜core=mounted promptCache=mounted planMode=mounted alias=mounted preferFlBash=off hybridGuidance=mounted deliveryGate=mounted(默认关)｜compaction=eager(auto=true,ratio=0.25,v3.5-balance=0.35,retain=20000,src=default)｜旧行覆盖 0 处\n[preset-alias] 已启用 9 个历史 preset id 的解析兜底（resolve/retain/acquireScope/readDocument/mount/select/recompose/presetForSession）\n[fl-bash] fl-bash 已启用，但 fl_bash 只在 Windows x64 上可用（本机 linux-x64）；跳过，不加载 fl-bash。\n[fl-bash] 组件 fl-bash｜skipped: linux-x64\n[plan-mode-ui] host ready (two-phase)\n[composition-check] 已启用：每 120s 扫一次已挂载会话（期望命令 自适应：会话里出现过的 compact/goal；执行器每次都查，自动重挂 关）\ndsh web: http://127.0.0.1:34987/?token=tGv0b0hA3UbqZWdHXs1eGJAQ2y9i2FGmpH_xD2PwiLw\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1420,7 +1420,7 @@
               "disabled": false
             },
             {
-              "id": "7e6e82d2",
+              "id": "32de64bb",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2427,7 +2427,7 @@
               "state": 2
             },
             {
-              "id": "7e6e82d2",
+              "id": "32de64bb",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2450,8 +2450,8 @@
   "subjects": [
     {
       "name": "dsh-flash-presets",
-      "version": "0.4.4",
-      "integrity": "sha512-ElmbTwM2cXHLIexIPj0SnHNabxuTnY7dDAxBmLH0odOQeWFf3AXpFf0ek/VD12l55Ik2mM/P7dkkJMqPgOLOPQ==",
+      "version": "0.4.5-alpha2",
+      "integrity": "sha512-7H+2YeWJhy2B/eISPaRMqznP/6U0skWvW1Q8cX9DEGgYuaAJhU/th/B4Pms8or8dW4pADtAkNPwSQ7jsZkSF+w==",
       "resolution": "registry"
     }
   ],
@@ -2500,7 +2500,7 @@
         "disabled": false
       },
       {
-        "id": "7e6e82d2",
+        "id": "32de64bb",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

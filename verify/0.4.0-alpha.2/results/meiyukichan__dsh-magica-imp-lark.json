@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-26T13:17:31.028Z",
+  "hostVersion": "0.4.0-alpha.2",
+  "plugin": "@meiyukichan/dsh-magica-imp-lark@0.2.1-alpha.12",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-GJVrdH",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-GJVrdH/home",
+  "profile": "health-smoke",
+  "ok": false,
+  "stages": [
+    {
+      "name": "install",
+      "startedAt": "2026-12-26T13:17:31.484Z",
+      "durationMs": 2556,
+      "ok": false,
+      "exitCode": 1,
+      "signal": null,
+      "timedOut": false,
+      "orphaned": false,
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @meiyukichan/dsh-magica-imp-lark 0.2.1-alpha.12\n\nPackages: +84\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 84, reused 0, downloaded 83, added 71\nProgress: resolved 84, reused 0, downloaded 84, added 84, done\n[ERR_PNPM_IGNORED_BUILDS] Ignored build scripts: protobufjs@7.6.6\n\nRun \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-GJVrdH/home/profiles/health-smoke\nCommand failed with exit code 1: pnpm add '@meiyukichan/dsh-magica-imp-lark@0.2.1-alpha.12'dsh: plugin command failed; diagnostics: /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-GJVrdH/home/profiles/health-smoke/.plugin-manager/logs/operation-lDIbe7/pnpm.log\n",
+      "truncated": false
+    }
+  ],
+  "tool": {
+    "name": "dsh-plugin-health",
+    "version": "3.4.1"
+  },
+  "runtimeEnv": {
+    "node": "v22.24.0",
+    "platform": "linux",
+    "arch": "x64",
+    "pnpm": "11.7.0",
+    "cordis": null
+  },
+  "subjects": [
+    {
+      "name": "@meiyukichan/dsh-magica-imp-lark",
+      "version": "0.2.1-alpha.12",
+      "integrity": "sha512-zXRw39lh+ev4WyqONApcak4CrFaqSIDFJ3x+OPFqwOpVTRBu9ExF6R1ud2GzE1HTdwjDq+hyS9N2+PFjHkbMeA==",
+      "resolution": "registry"
+    }
+  ],
+  "env": {
+    "mode": "clean",
+    "passed": [
+      "XDG_CONFIG_HOME",
+      "PNPM_HOME",
+      "HOME",
+      "LANG",
+      "PATH",
+      "CI",
+      "DSH_HOME",
+      "DSH_TELEMETRY_DISABLED"
+    ]
+  },
+  "failure": {
+    "stage": "install",
+    "kind": "build-scripts-blocked",
+    "detail": "[ERR_PNPM_IGNORED_BUILDS] Ignored build scripts: protobufjs@7.6.6"
+  },
+  "level": "V1",
+  "declared": true,
+  "footprintDelta": null
+}

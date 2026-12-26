@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T17:29:45.156Z",
+  "generatedAt": "2026-12-26T13:15:56.374Z",
   "hostVersion": "0.3.0-rc.5",
-  "plugin": "dsh-composer-plus@1.52.2",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-VLukMe",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-VLukMe/home",
+  "plugin": "dsh-composer-plus@1.55.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-4Ah00f",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-4Ah00f/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-23T17:29:45.630Z",
-      "durationMs": 2260,
+      "startedAt": "2026-12-26T13:15:56.724Z",
+      "durationMs": 1856,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-composer-plus 1.52.2\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 1.1s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-VLukMe/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-composer-plus 1.55.0\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-composer-plus@1.55.0\nDone in 837ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-4Ah00f/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-23T17:29:47.894Z",
-      "durationMs": 3484,
+      "startedAt": "2026-12-26T13:15:58.582Z",
+      "durationMs": 2732,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:35871/?token=WOIUw6vYWkc5EgeU4nar8Ddqr1KOpKDGs3vq2Ni1WNY\n",
+      "stdout": "dsh web: http://127.0.0.1:46681/?token=ioAi9OeR7_8_cIqNtBzfbn1WU3LImmsU0aLGEtCs11U\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1444,7 +1444,7 @@
               "disabled": false
             },
             {
-              "id": "8bd5b52e",
+              "id": "de0257ad",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1454,6 +1454,7 @@
             "memory_forget",
             "memory_recall",
             "memory_remember",
+            "plan_next_steps",
             "request_secret",
             "team_task_create",
             "team_task_get",
@@ -2480,7 +2481,7 @@
               "state": 2
             },
             {
-              "id": "8bd5b52e",
+              "id": "de0257ad",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2503,8 +2504,8 @@
   "subjects": [
     {
       "name": "dsh-composer-plus",
-      "version": "1.52.2",
-      "integrity": "sha512-MVdUJN5aTP4PmaNcbH3StAycyd+NBtxEQyKUHAMZl8sRnVZT6XeFcZIE3HTvIouq4itgMk54Bv5cVc0qQ9/Jwg==",
+      "version": "1.55.0",
+      "integrity": "sha512-fdKBLwvGI/UKGu+2N41yVpc0mVnHl07qS6oJjqymsx6G6YxYucrFl7ZWlJ9rIw6UOuuLtXII7MvT1qgJQcGdrw==",
       "resolution": "registry"
     }
   ],
@@ -2535,7 +2536,7 @@
         "disabled": false
       },
       {
-        "id": "8bd5b52e",
+        "id": "de0257ad",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
@@ -2545,6 +2546,7 @@
       "memory_forget",
       "memory_recall",
       "memory_remember",
+      "plan_next_steps",
       "request_secret"
     ],
     "toolsUnavailable": false,

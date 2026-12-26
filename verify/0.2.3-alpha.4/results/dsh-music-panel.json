@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T20:03:34.523Z",
+  "generatedAt": "2026-12-26T13:19:47.692Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-music-panel@0.51.1",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-FwD1Tk",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-FwD1Tk/home",
+  "plugin": "dsh-music-panel@0.53.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-zKRYmC",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-zKRYmC/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-14T20:03:34.812Z",
-      "durationMs": 4456,
+      "startedAt": "2026-12-26T13:19:48.045Z",
+      "durationMs": 3897,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\nProgress: resolved 197, reused 0, downloaded 0, added 0\n[WARN] 4 deprecated subdependencies found: @neteasecloudmusicapienhanced/api@4.41.1, crypto-js@4.2.0, koa-router@7.4.0, whatwg-encoding@3.1.1\n\ndependencies:\n+ dsh-music-panel 0.51.1\n\nPackages: +361\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 340, reused 81, downloaded 66, added 8\nProgress: resolved 340, reused 81, downloaded 259, added 361, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-music-panel@0.51.1\nDone in 3.3s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-FwD1Tk/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\nProgress: resolved 158, reused 0, downloaded 0, added 0\n[WARN] 3 deprecated subdependencies found: crypto-js@4.2.0, koa-router@7.4.0, whatwg-encoding@3.1.1\n\ndependencies:\n+ dsh-music-panel 0.53.0\n\nPackages: +349\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 352, reused 0, downloaded 95, added 4\nProgress: resolved 352, reused 0, downloaded 327, added 349, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-music-panel@0.53.0\nDone in 3.1s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-zKRYmC/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-14T20:03:39.322Z",
-      "durationMs": 2773,
+      "startedAt": "2026-12-26T13:19:52.030Z",
+      "durationMs": 2845,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "[Netease API] upstream address order set to ipv4first (was verbatim), attempt timeout 1000ms (was 250ms)\ndsh web: http://127.0.0.1:39467/?token=hejeFgbhfe2gWg0ncSar_eBMyUpmxZyP3DHFxuUfPuM\n[Netease API] worker thread stopped\n",
-      "stderr": "",
+      "stdout": "dsh web: http://127.0.0.1:39473/?token=FLQk4pmrPvK6VgB9SiJKUmzB6QoY4LoYsLFMtIuxbOE\n",
+      "stderr": "(node:3298) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.0",
+        "hostCordis": "4.2.1",
         "footprint": {
           "entries": [
             {
@@ -1402,7 +1402,7 @@
               "disabled": false
             },
             {
-              "id": "38fefdcb",
+              "id": "586ec5c6",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2406,7 +2406,7 @@
               "state": 2
             },
             {
-              "id": "38fefdcb",
+              "id": "586ec5c6",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2417,20 +2417,20 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.4.0"
+    "version": "3.4.1"
   },
   "runtimeEnv": {
-    "node": "v22.23.5",
+    "node": "v22.24.0",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.0"
+    "cordis": "4.2.1"
   },
   "subjects": [
     {
       "name": "dsh-music-panel",
-      "version": "0.51.1",
-      "integrity": "sha512-v+nZ0kwkCqoo5BuWxvItvE+8mvx11nyHF1uBAjfs9Ek7hvGkJoNdRA8sv4JasmI54VP9lySWPuL5BJTM20ZVoQ==",
+      "version": "0.53.0",
+      "integrity": "sha512-aJPAHFZOGyUK9/ZR48TzgevU9ZbTHFdyxzXTQrFcPMMiijCLCKV1aEWh+z7LuXwi/4u1I5QU2yBzZah4NeH78Q==",
       "resolution": "registry"
     }
   ],
@@ -2461,7 +2461,7 @@
         "disabled": false
       },
       {
-        "id": "38fefdcb",
+        "id": "586ec5c6",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

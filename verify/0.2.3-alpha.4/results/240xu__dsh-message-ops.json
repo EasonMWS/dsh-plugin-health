@@ -1,36 +1,49 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T17:31:32.088Z",
+  "generatedAt": "2026-12-26T13:20:46.035Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "@240xu/dsh-message-ops@0.79.1",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-9wXPom",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-9wXPom/home",
+  "plugin": "@240xu/dsh-message-ops@0.80.5",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-7qS031",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-7qS031/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
-      "name": "install",
-      "startedAt": "2026-12-23T17:31:32.747Z",
-      "durationMs": 2097,
+      "name": "allow-version",
+      "startedAt": "2026-12-26T13:20:46.703Z",
+      "durationMs": 180,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @240xu/dsh-message-ops 0.79.1\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 1.1s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-9wXPom/home/profiles/health-smoke\n",
+      "stdout": "dsh: allowed @240xu/dsh-message-ops@0.80.5 for DSH 0.2.3-alpha.4\n",
+      "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
+      "truncated": false
+    },
+    {
+      "name": "install",
+      "startedAt": "2026-12-26T13:20:46.883Z",
+      "durationMs": 2310,
+      "ok": true,
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "orphaned": false,
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @240xu/dsh-message-ops 0.80.5\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  @240xu/dsh-message-ops@0.80.5\nDone in 1.3s using pnpm v11.7.0\n",
+      "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-23T17:31:34.856Z",
-      "durationMs": 3865,
+      "startedAt": "2026-12-26T13:20:49.208Z",
+      "durationMs": 3694,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "[message-ops] agent tool disabled (config.exposeAgentTool=false)\ndsh web: http://127.0.0.1:38379/?token=PSP5ZWYkgEaIBqr9uUgLmlz470YwEFvKQFCU8VmX_Vo\n",
+      "stdout": "[message-ops] agent tool disabled (config.exposeAgentTool=false)\ndsh web: http://127.0.0.1:33359/?token=ko2lUlsGt9bTeOUmqj0_KOrGhDB673BeAfq1_ND2PC0\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1402,7 +1415,7 @@
               "disabled": false
             },
             {
-              "id": "5aaae3da",
+              "id": "4b94bf9f",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2404,7 +2417,7 @@
               "state": 2
             },
             {
-              "id": "5aaae3da",
+              "id": "4b94bf9f",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2427,8 +2440,8 @@
   "subjects": [
     {
       "name": "@240xu/dsh-message-ops",
-      "version": "0.79.1",
-      "integrity": "sha512-asntl4vvTySK5omT76fzyaweVOV6fGqu1u9Ks6tWzJVOSelIr9PAjyKyRXPoLGH3uYOxUpZt9DpAaVRD+/qylA==",
+      "version": "0.80.5",
+      "integrity": "sha512-NDyh8c8ADcus1Dp7FyukEvpUngdycYiZNqYur974hA21bPql4apkNxXpQQWu29gg9aJrx2ToSNoDrG9Q+fpLuA==",
       "resolution": "registry"
     }
   ],
@@ -2448,8 +2461,8 @@
   "hostBundles": [
     "@deepseek-ai/dsh-web-app"
   ],
-  "level": "V3",
-  "declared": true,
+  "level": null,
+  "declared": false,
   "footprintDelta": {
     "entries": [
       {
@@ -2459,7 +2472,7 @@
         "disabled": false
       },
       {
-        "id": "5aaae3da",
+        "id": "4b94bf9f",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
@@ -2468,5 +2481,10 @@
     "tools": [],
     "toolsUnavailable": false,
     "baseline": "host"
+  },
+  "bypassed": true,
+  "bypass": {
+    "level": "V3",
+    "failure": null
   }
 }

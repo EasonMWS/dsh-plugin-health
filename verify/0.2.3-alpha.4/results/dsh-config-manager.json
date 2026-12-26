@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T11:13:12.002Z",
+  "generatedAt": "2026-12-26T13:20:00.042Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-config-manager@0.17.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-9D6XdL",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-9D6XdL/home",
+  "plugin": "dsh-config-manager@0.18.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-mb6FUe",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-mb6FUe/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-21T11:13:12.298Z",
-      "durationMs": 1714,
+      "startedAt": "2026-12-26T13:20:00.474Z",
+      "durationMs": 2272,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-config-manager 0.17.0\n\nPackages: +3\n+++\nProgress: resolved 3, reused 0, downloaded 3, added 3, done\nDone in 1s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-9D6XdL/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-config-manager 0.18.0\n\nPackages: +3\n+++\nProgress: resolved 3, reused 2, downloaded 1, added 3, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-config-manager@0.18.0\nDone in 1.4s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-mb6FUe/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-21T11:13:14.015Z",
-      "durationMs": 2624,
+      "startedAt": "2026-12-26T13:20:02.752Z",
+      "durationMs": 3566,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:36877/?token=3yxnI_D7Pyx0CZPSFrda6Dv4YYxSg4G9-WuNIYcPxww\n",
+      "stdout": "dsh web: http://127.0.0.1:34075/?token=Az9OOFcvV0GpZox2QenP_9zEsPQmh9FTt2n-Wth_SEA\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1402,7 +1402,7 @@
               "disabled": false
             },
             {
-              "id": "08036531",
+              "id": "bcf8c02b",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2413,7 +2413,7 @@
               "state": 2
             },
             {
-              "id": "08036531",
+              "id": "bcf8c02b",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2424,7 +2424,7 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.4.0"
+    "version": "3.4.1"
   },
   "runtimeEnv": {
     "node": "v22.24.0",
@@ -2436,8 +2436,8 @@
   "subjects": [
     {
       "name": "dsh-config-manager",
-      "version": "0.17.0",
-      "integrity": "sha512-k4rtn4hFJUXKN6TxOIhGZ7yZIHUqyLzK+2FXpTVA9++9OWmAuHvehs5H5raz1KRLzvoKHoJ6Cs77cPVUJfqkOA==",
+      "version": "0.18.0",
+      "integrity": "sha512-wN4CDnsQV53UxPNWzlWle6nIFbTIcIBcrkaiv80RoP67tEB3rlSeiZb7qrOoWwKD3rjb4PkYMM2k94XwQEYBfw==",
       "resolution": "registry"
     }
   ],
@@ -2468,7 +2468,7 @@
         "disabled": false
       },
       {
-        "id": "08036531",
+        "id": "bcf8c02b",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

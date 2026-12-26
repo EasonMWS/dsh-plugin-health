@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T11:13:35.323Z",
+  "generatedAt": "2026-12-26T13:19:55.066Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-world@0.9.2",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Yrbfh5",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Yrbfh5/home",
+  "plugin": "dsh-world@0.9.7",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-2kQGN5",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-2kQGN5/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-21T11:13:35.738Z",
-      "durationMs": 2386,
+      "startedAt": "2026-12-26T13:19:55.408Z",
+      "durationMs": 2085,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-world 0.9.2\n\nPackages: +19\n+++++++++++++++++++\nProgress: resolved 19, reused 0, downloaded 19, added 19, done\nDone in 1.4s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Yrbfh5/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-world 0.9.7\n\nPackages: +19\n+++++++++++++++++++\nProgress: resolved 19, reused 1, downloaded 18, added 19, done\nAdded 2 entries to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-world-core@0.9.7\n  dsh-world@0.9.7\nDone in 1.3s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-2kQGN5/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-21T11:13:38.137Z",
-      "durationMs": 3308,
+      "startedAt": "2026-12-26T13:19:57.500Z",
+      "durationMs": 2790,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:38009/?token=iIyxa-njWfXB3gXo4SyPgbX2A9cBCQmqUfqbI0_yco8\n",
-      "stderr": "(node:3292) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n",
+      "stdout": "dsh web: http://127.0.0.1:35657/?token=Hh-C_sZE_NrnRXralDqpXWcx5e6lUhHEfq7L-_711HQ\n",
+      "stderr": "(node:3451) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n",
       "truncated": false,
       "details": {
         "ok": true,
@@ -1402,7 +1402,7 @@
               "disabled": false
             },
             {
-              "id": "28d624eb",
+              "id": "186faac7",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2404,7 +2404,7 @@
               "state": 2
             },
             {
-              "id": "28d624eb",
+              "id": "186faac7",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2415,7 +2415,7 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.4.0"
+    "version": "3.4.1"
   },
   "runtimeEnv": {
     "node": "v22.24.0",
@@ -2427,8 +2427,8 @@
   "subjects": [
     {
       "name": "dsh-world",
-      "version": "0.9.2",
-      "integrity": "sha512-hGKeoD+H1muJGjq8fqsz0tDizmDSkFm2x1y+pv/rTDl9n7VdMaS777FC+oGkOPmnkITFAQ1cmusjLMgxvT3K0Q==",
+      "version": "0.9.7",
+      "integrity": "sha512-h0vFJcE9gWa4sydRv62pzYcbLbCCRXWpN2z02yX8/9vPihI6iealsWwwzBNJIVY+8QrQOb3AIru77/iD7HYxTA==",
       "resolution": "registry"
     }
   ],
@@ -2459,7 +2459,7 @@
         "disabled": false
       },
       {
-        "id": "28d624eb",
+        "id": "186faac7",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

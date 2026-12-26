@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T17:28:45.600Z",
+  "generatedAt": "2026-12-26T13:16:02.958Z",
   "hostVersion": "0.3.0-rc.5",
-  "plugin": "dsh-mnemon@1.0.1",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Qlrw8O",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Qlrw8O/home",
+  "plugin": "dsh-mnemon@1.0.6",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-8Zgd8n",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-8Zgd8n/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-23T17:28:46.016Z",
-      "durationMs": 2379,
+      "startedAt": "2026-12-26T13:16:03.461Z",
+      "durationMs": 3034,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-mnemon 1.0.1\n\nPackages: +27\n+++++++++++++++++++++++++++\nProgress: resolved 27, reused 3, downloaded 24, added 27, done\nAdded 12 entries to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-mneko@1.1.2\n  dsh-mnemon-source-documents@0.6.14\n  dsh-mnemon-source-memory-spaces@0.5.44\n  dsh-mnemon-source-mneko@0.1.1\n  dsh-mnemon-source-runtime@0.5.31\n  dsh-mnemon-source-skills@0.6.5\n  dsh-mnemon-strategy-auto-capture@0.5.11\n  dsh-mnemon-strategy-default-three-tier@0.5.22\n  dsh-mnemon-strategy-general@0.5.9\n  dsh-mnemon-strategy-light-context@0.5.11\n  dsh-mnemon-strategy-scoped@0.5.11\n  dsh-mnemon@1.0.1\nDone in 1.4s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Qlrw8O/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-mnemon 1.0.6\n\nPackages: +27\n+++++++++++++++++++++++++++\nProgress: resolved 27, reused 4, downloaded 17, added 5\nProgress: resolved 27, reused 4, downloaded 23, added 27, done\nAdded 2 entries to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-mnemon-provider-byterover@0.5.14\n  dsh-mnemon@1.0.6\nDone in 1.9s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-8Zgd8n/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-23T17:28:48.410Z",
-      "durationMs": 3962,
+      "startedAt": "2026-12-26T13:16:06.515Z",
+      "durationMs": 4288,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:45829/?token=LH_5k-b1LZaAJd5MS-IOyC2K3YBZYtdNsNABwSjcxqM\n",
+      "stdout": "dsh web: http://127.0.0.1:38303/?token=TgPHQgr2WS2Ci40IWvBUVoe5hgcknB6hhbm-ABs5wGA\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1476,8 +1476,8 @@
             {
               "id": "mnemon-source-mneko",
               "name": "dsh-mnemon-source-mneko",
-              "state": 2,
-              "disabled": false
+              "state": null,
+              "disabled": true
             },
             {
               "id": "mnemon-strategy-default-three-tier",
@@ -1512,11 +1512,11 @@
             {
               "id": "mneko",
               "name": "dsh-mneko",
-              "state": 2,
-              "disabled": false
+              "state": null,
+              "disabled": true
             },
             {
-              "id": "d64322e6",
+              "id": "39842a96",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2590,22 +2590,12 @@
               "state": 2
             },
             {
-              "id": "mnemon-source-mneko",
-              "name": "dsh-mnemon-source-mneko",
-              "state": 2
-            },
-            {
               "id": "mnemon-strategy-default-three-tier",
               "name": "dsh-mnemon-strategy-default-three-tier",
               "state": 2
             },
             {
-              "id": "mneko",
-              "name": "dsh-mneko",
-              "state": 2
-            },
-            {
-              "id": "d64322e6",
+              "id": "39842a96",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2628,8 +2618,8 @@
   "subjects": [
     {
       "name": "dsh-mnemon",
-      "version": "1.0.1",
-      "integrity": "sha512-JvKqPx8VH2A3IMkl0JSIHUA7RsuEyGdUbqSiLRt7TG4qgVM3vy1Px0MBmNtKu+X0mAwFW7JL6e95QPto+r/PzA==",
+      "version": "1.0.6",
+      "integrity": "sha512-OYHRG+fH4gF/PmQELtW1b1W5jazKl1Sg3fadG5WtdwVFwb3ObfuQL8HVSzJqoeGVAHrJLkwjEMOPYgw87UAU/w==",
       "resolution": "registry"
     }
   ],
@@ -2692,8 +2682,8 @@
       {
         "id": "mnemon-source-mneko",
         "name": "dsh-mnemon-source-mneko",
-        "state": 2,
-        "disabled": false
+        "state": null,
+        "disabled": true
       },
       {
         "id": "mnemon-strategy-default-three-tier",
@@ -2728,11 +2718,11 @@
       {
         "id": "mneko",
         "name": "dsh-mneko",
-        "state": 2,
-        "disabled": false
+        "state": null,
+        "disabled": true
       },
       {
-        "id": "d64322e6",
+        "id": "39842a96",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

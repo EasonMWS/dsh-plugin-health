@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T17:29:55.435Z",
+  "generatedAt": "2026-12-26T13:20:40.414Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-vision-router@3.7.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-WLxDoI",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-WLxDoI/home",
+  "plugin": "dsh-vision-router@3.8.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-wsBO2t",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-wsBO2t/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-23T17:29:55.752Z",
-      "durationMs": 1913,
+      "startedAt": "2026-12-26T13:20:41.014Z",
+      "durationMs": 2325,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-vision-router 3.7.0\n\nPackages: +31\n+++++++++++++++++++++++++++++++\nProgress: resolved 31, reused 3, downloaded 28, added 31, done\nDone in 1.3s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-WLxDoI/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-vision-router 3.8.0\n\nPackages: +31\n+++++++++++++++++++++++++++++++\nProgress: resolved 31, reused 27, downloaded 4, added 31, done\nDone in 1.3s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-wsBO2t/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-23T17:29:57.676Z",
-      "durationMs": 2455,
+      "startedAt": "2026-12-26T13:20:43.352Z",
+      "durationMs": 3837,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:32913/?token=oAliUqL9JVB5IKcUMTmjLjCTpQpo0YCpUYJZ5f_Mtww\n",
+      "stdout": "dsh web: http://127.0.0.1:36029/?token=5ELdtVbY1doA0LlV9S46ddJALsEH2UfyDwWoMx_1Lns\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1402,7 +1402,7 @@
               "disabled": false
             },
             {
-              "id": "53bd981c",
+              "id": "4af22047",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1426,6 +1426,7 @@
             "vision_ocr",
             "vision_pixel_diff",
             "vision_present",
+            "vision_read_pixels",
             "vision_trace"
           ],
           "toolsUnavailable": false
@@ -2418,7 +2419,7 @@
               "state": 2
             },
             {
-              "id": "53bd981c",
+              "id": "4af22047",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2441,8 +2442,8 @@
   "subjects": [
     {
       "name": "dsh-vision-router",
-      "version": "3.7.0",
-      "integrity": "sha512-ZHwci48jL+0fzdoL3RFyzQ66Z5CGjhbJlu5gsHukhqo+iKnyO4OOBxD8uLzFzzRvrcPxjnqKLn74KJmf3weqpQ==",
+      "version": "3.8.0",
+      "integrity": "sha512-SR4IEUQEeU2dKkG6pb7ZujvtYQJGr4Fcj9cbv+st2NP5C2yanJk8JPC+i3rxEgc4HDAzywSNGj9a93kXCvnAUA==",
       "resolution": "registry"
     }
   ],
@@ -2473,7 +2474,7 @@
         "disabled": false
       },
       {
-        "id": "53bd981c",
+        "id": "4af22047",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
@@ -2493,6 +2494,7 @@
       "vision_ocr",
       "vision_pixel_diff",
       "vision_present",
+      "vision_read_pixels",
       "vision_trace"
     ],
     "toolsUnavailable": false,

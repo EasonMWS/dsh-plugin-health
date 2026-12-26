@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T10:16:31.089Z",
+  "generatedAt": "2026-12-26T13:16:04.539Z",
   "hostVersion": "0.3.0-rc.5",
-  "plugin": "dsh-plugin-wallpaper-engine@1.5.4",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-CRRz5W",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-CRRz5W/home",
+  "plugin": "dsh-plugin-wallpaper-engine@1.5.6",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-8Ub7ts",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-8Ub7ts/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-23T10:16:31.798Z",
-      "durationMs": 2659,
+      "startedAt": "2026-12-26T13:16:05.080Z",
+      "durationMs": 2712,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-plugin-wallpaper-engine 1.5.4\n\nPackages: +14\n++++++++++++++\nProgress: resolved 14, reused 0, downloaded 14, added 14, done\nDone in 1.5s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-CRRz5W/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-plugin-wallpaper-engine 1.5.6\n\nPackages: +15\n+++++++++++++++\nProgress: resolved 15, reused 0, downloaded 15, added 15, done\nAdded 10 entries to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-plugin-wallpaper-engine-about-notice@1.5.6\n  dsh-plugin-wallpaper-engine-composer-mascots@1.5.6\n  dsh-plugin-wallpaper-engine-fonts@1.5.6\n  dsh-plugin-wallpaper-engine-fx@1.5.6\n  dsh-plugin-wallpaper-engine-glass@1.5.6\n  dsh-plugin-wallpaper-engine-mascot-avatar@1.5.6\n  dsh-plugin-wallpaper-engine-media-bridge@1.5.6\n  dsh-plugin-wallpaper-engine-parallax@1.5.6\n  dsh-plugin-wallpaper-engine-seasonal@1.5.6\n  dsh-plugin-wallpaper-engine@1.5.6\nDone in 1.5s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-8Ub7ts/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-23T10:16:34.460Z",
-      "durationMs": 3500,
+      "startedAt": "2026-12-26T13:16:07.802Z",
+      "durationMs": 3813,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:36213/?token=Afwh3GZBQcQnXlKAJSYF_T4Sc53DreaA4XDX0mOcKKs\n",
+      "stdout": "dsh web: http://127.0.0.1:37153/?token=EVMeM13xNZRmHm9_A7_Gh8fsqipKYjI__vsEmm-XXXE\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -694,8 +694,14 @@
               "disabled": false
             },
             {
-              "id": "wallpaper-engine-pet-link",
-              "name": "dsh-plugin-wallpaper-engine-pet-link",
+              "id": "wallpaper-engine-seasonal",
+              "name": "dsh-plugin-wallpaper-engine-seasonal",
+              "state": 2,
+              "disabled": false
+            },
+            {
+              "id": "wallpaper-engine-composer-mascots",
+              "name": "dsh-plugin-wallpaper-engine-composer-mascots",
               "state": 2,
               "disabled": false
             },
@@ -1492,7 +1498,7 @@
               "disabled": false
             },
             {
-              "id": "565dbf12",
+              "id": "003c0238",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1929,8 +1935,13 @@
               "state": 2
             },
             {
-              "id": "wallpaper-engine-pet-link",
-              "name": "dsh-plugin-wallpaper-engine-pet-link",
+              "id": "wallpaper-engine-seasonal",
+              "name": "dsh-plugin-wallpaper-engine-seasonal",
+              "state": 2
+            },
+            {
+              "id": "wallpaper-engine-composer-mascots",
+              "name": "dsh-plugin-wallpaper-engine-composer-mascots",
               "state": 2
             },
             {
@@ -2564,7 +2575,7 @@
               "state": 2
             },
             {
-              "id": "565dbf12",
+              "id": "003c0238",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2587,8 +2598,8 @@
   "subjects": [
     {
       "name": "dsh-plugin-wallpaper-engine",
-      "version": "1.5.4",
-      "integrity": "sha512-9qvn8dteecj1tryEsrO15SeB65xU03vV1pdWeMenloMGcBZ9vaXr9D6o0j7YF5IkhT6Ed5oVn0xmd2HcOXuvdg==",
+      "version": "1.5.6",
+      "integrity": "sha512-j1Q8ClmzmQmv2ujVpZWeyBUqk0miQ3FndABjJvM/kzEcNLJAWkUr6rce8Mot5d74i7buXU+FJnamr8JxWaZBnw==",
       "resolution": "registry"
     }
   ],
@@ -2637,8 +2648,14 @@
         "disabled": false
       },
       {
-        "id": "wallpaper-engine-pet-link",
-        "name": "dsh-plugin-wallpaper-engine-pet-link",
+        "id": "wallpaper-engine-seasonal",
+        "name": "dsh-plugin-wallpaper-engine-seasonal",
+        "state": 2,
+        "disabled": false
+      },
+      {
+        "id": "wallpaper-engine-composer-mascots",
+        "name": "dsh-plugin-wallpaper-engine-composer-mascots",
         "state": 2,
         "disabled": false
       },
@@ -2667,7 +2684,7 @@
         "disabled": false
       },
       {
-        "id": "565dbf12",
+        "id": "003c0238",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

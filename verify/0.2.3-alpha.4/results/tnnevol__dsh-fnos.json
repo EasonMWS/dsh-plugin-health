@@ -1,49 +1,49 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T18:04:42.755Z",
+  "generatedAt": "2026-12-26T13:21:18.591Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "@tnnevol/dsh-fnos@10.0.1",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-JksfJM",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-JksfJM/home",
+  "plugin": "@tnnevol/dsh-fnos@11.0.2",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-jzGGy1",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-jzGGy1/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-12-16T18:04:43.197Z",
-      "durationMs": 178,
+      "startedAt": "2026-12-26T13:21:19.158Z",
+      "durationMs": 194,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed @tnnevol/dsh-fnos@10.0.1 for DSH 0.2.3-alpha.4\n",
+      "stdout": "dsh: allowed @tnnevol/dsh-fnos@11.0.2 for DSH 0.2.3-alpha.4\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-12-16T18:04:43.375Z",
-      "durationMs": 2335,
+      "startedAt": "2026-12-26T13:21:19.352Z",
+      "durationMs": 2684,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @tnnevol/dsh-fnos 10.0.1\n\nPackages: +17\n+++++++++++++++++\nProgress: resolved 17, reused 2, downloaded 15, added 17, done\nDone in 1.5s using pnpm v11.7.0\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @tnnevol/dsh-fnos 11.0.2\n\nPackages: +19\n+++++++++++++++++++\nProgress: resolved 19, reused 3, downloaded 15, added 18\nProgress: resolved 19, reused 3, downloaded 16, added 19, done\nDone in 1.8s using pnpm v11.7.0\n",
       "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-16T18:04:45.717Z",
-      "durationMs": 3232,
+      "startedAt": "2026-12-26T13:21:22.042Z",
+      "durationMs": 3646,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:33069/?token=9JeIERtsGZjiuwjRwX-G9cO548EwxW_wWTYriDkpcZk\n",
+      "stdout": "dsh web: http://127.0.0.1:42245/?token=RM_AOge8WHpwfA5kugycK4Y6FfFq2Q2_4rRqVomIMXI\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1415,7 +1415,7 @@
               "disabled": false
             },
             {
-              "id": "c8b9636f",
+              "id": "daafcbf6",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2417,7 +2417,7 @@
               "state": 2
             },
             {
-              "id": "c8b9636f",
+              "id": "daafcbf6",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2428,10 +2428,10 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.4.0"
+    "version": "3.4.1"
   },
   "runtimeEnv": {
-    "node": "v22.23.5",
+    "node": "v22.24.0",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
@@ -2440,8 +2440,8 @@
   "subjects": [
     {
       "name": "@tnnevol/dsh-fnos",
-      "version": "10.0.1",
-      "integrity": "sha512-CSMG+fOHF8HLI6EcHOphxoXIGEmr+NZDdmEKz8MkIAC8aCvceyRcDGyjnB4JH1ampB48damlhiSbyD/SSHTqLg==",
+      "version": "11.0.2",
+      "integrity": "sha512-zPM37q3Z8A9JxEBpwDRirHEn4ffoncrr/9aVx72fzMC3HnEs66LibQCtXJdL11Wv/oHv+hGgubZin1kqJ2FDJA==",
       "resolution": "registry"
     }
   ],
@@ -2472,7 +2472,7 @@
         "disabled": false
       },
       {
-        "id": "c8b9636f",
+        "id": "daafcbf6",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

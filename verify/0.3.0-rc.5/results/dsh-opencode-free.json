@@ -1,49 +1,49 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T10:15:54.138Z",
+  "generatedAt": "2026-12-26T13:16:06.112Z",
   "hostVersion": "0.3.0-rc.5",
-  "plugin": "dsh-opencode-free@0.8.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-uFCBvD",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-uFCBvD/home",
+  "plugin": "dsh-opencode-free@0.9.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-OTCVue",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-OTCVue/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-12-23T10:15:54.505Z",
-      "durationMs": 111,
+      "startedAt": "2026-12-26T13:16:06.491Z",
+      "durationMs": 162,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed dsh-opencode-free@0.8.0 for DSH 0.3.0-rc.5\n",
+      "stdout": "dsh: allowed dsh-opencode-free@0.9.0 for DSH 0.3.0-rc.5\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-12-23T10:15:54.616Z",
-      "durationMs": 1161,
+      "startedAt": "2026-12-26T13:16:06.654Z",
+      "durationMs": 1256,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-opencode-free 0.8.0\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 580ms using pnpm v11.7.0\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-opencode-free 0.9.0\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 607ms using pnpm v11.7.0\n",
       "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-23T10:15:55.779Z",
-      "durationMs": 1936,
+      "startedAt": "2026-12-26T13:16:07.911Z",
+      "durationMs": 2807,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:45141/?token=Jd9bIRQni4OGwSImo6PDtjvYNiCL5IQH_-BafdkjUUo\n",
+      "stdout": "dsh web: http://127.0.0.1:41601/?token=UN5k8gwOBEDBs0XgE7fzglaYCP26vrC4qAJqQaSeu3w\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1457,7 +1457,7 @@
               "disabled": false
             },
             {
-              "id": "21243bad",
+              "id": "a838cbf9",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2489,7 +2489,7 @@
               "state": 2
             },
             {
-              "id": "21243bad",
+              "id": "a838cbf9",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2512,8 +2512,8 @@
   "subjects": [
     {
       "name": "dsh-opencode-free",
-      "version": "0.8.0",
-      "integrity": "sha512-EOcLD0hanR0a7T53TMcuA5OF7MjKTD7Oa3HXxg87fb0oWI6528szciq+9l7Hj0wgIAFUNVx8J4dM1BPHFn1pHg==",
+      "version": "0.9.0",
+      "integrity": "sha512-tfOucHMkTSs0mMiHe073PgkYhCg7Zed0mspcwtlLqOqKvh2J0gNcRyh+k07FWAyZmdFubxnMOdWcalZX3a9eUg==",
       "resolution": "registry"
     }
   ],
@@ -2544,7 +2544,7 @@
         "disabled": false
       },
       {
-        "id": "21243bad",
+        "id": "a838cbf9",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T13:18:16.127Z",
+  "generatedAt": "2026-12-26T13:20:27.829Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-aupdate@1.0.8",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-1k6Ose",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-1k6Ose/home",
+  "plugin": "dsh-aupdate@1.0.9",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-aee92j",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-aee92j/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-17T13:18:16.699Z",
-      "durationMs": 1801,
+      "startedAt": "2026-12-26T13:20:28.455Z",
+      "durationMs": 1739,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-aupdate 1.0.8\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-aupdate@1.0.8\nDone in 987ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-1k6Ose/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-aupdate 1.0.9\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 852ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-aee92j/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-17T13:18:18.510Z",
-      "durationMs": 3249,
+      "startedAt": "2026-12-26T13:20:30.196Z",
+      "durationMs": 3706,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "[dsh-aupdate] webServer 还没就绪，等它起来再挂设置接口（不是错误）\n[dsh-aupdate] 已就绪：每 1440 分钟检查一次，自动安装=开，就地生效=开\n[dsh-aupdate] 工具注册：成功\n[dsh-aupdate] 设置接口已就绪：/api/dsh-aupdate\ndsh web: http://127.0.0.1:34021/?token=x84Hj-yxyCiuE63cf8pM88hZNfQ6ho9jCP47lTKI3oQ\n",
+      "stdout": "[dsh-aupdate] webServer 还没就绪，等它起来再挂设置接口（不是错误）\n[dsh-aupdate] 已就绪：每 1440 分钟检查一次，自动安装=开，就地生效=开\n[dsh-aupdate] 工具注册：成功\n[dsh-aupdate] 设置接口已就绪：/api/dsh-aupdate\ndsh web: http://127.0.0.1:33011/?token=lGhnI0OwggzueSiKtZMhzNje6U6Qpy4qumV32HA7kvg\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1402,7 +1402,7 @@
               "disabled": false
             },
             {
-              "id": "d17d046e",
+              "id": "b4426880",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2405,7 +2405,7 @@
               "state": 2
             },
             {
-              "id": "d17d046e",
+              "id": "b4426880",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2416,10 +2416,10 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.4.0"
+    "version": "3.4.1"
   },
   "runtimeEnv": {
-    "node": "v22.23.5",
+    "node": "v22.24.0",
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
@@ -2428,8 +2428,8 @@
   "subjects": [
     {
       "name": "dsh-aupdate",
-      "version": "1.0.8",
-      "integrity": "sha512-xL6//3gYvWPFCHmhNn5aGUXE5HmsAoMHDSh2v8WgKr7glz4TOJCJ8WA8vq1tzVImVHcyv7k3UUSzC33rzifNgA==",
+      "version": "1.0.9",
+      "integrity": "sha512-qoBzAqWwDprp4v081zSS7gQcVy224IW+mBck1tF96YFjyuWbqZ5stKYloupfFgcNg/z4BOcs9u9eYR1lwgrNMQ==",
       "resolution": "registry"
     }
   ],
@@ -2460,7 +2460,7 @@
         "disabled": false
       },
       {
-        "id": "d17d046e",
+        "id": "b4426880",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

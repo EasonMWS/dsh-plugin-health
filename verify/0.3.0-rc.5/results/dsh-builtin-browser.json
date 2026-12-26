@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T10:15:13.901Z",
+  "generatedAt": "2026-12-26T13:15:50.249Z",
   "hostVersion": "0.3.0-rc.5",
-  "plugin": "dsh-builtin-browser@1.3.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-KAmPUr",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-KAmPUr/home",
+  "plugin": "dsh-builtin-browser@1.3.1",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Zb8Vye",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Zb8Vye/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-23T10:15:14.263Z",
-      "durationMs": 1663,
+      "startedAt": "2026-12-26T13:15:50.743Z",
+      "durationMs": 2185,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-builtin-browser 1.3.0\n\nPackages: +3\n+++\nProgress: resolved 3, reused 0, downloaded 3, added 3, done\nDone in 1s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-KAmPUr/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-builtin-browser 1.3.1\n\nPackages: +3\n+++\nProgress: resolved 3, reused 0, downloaded 3, added 3, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-builtin-browser@1.3.1\nDone in 1.1s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Zb8Vye/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-23T10:15:15.928Z",
-      "durationMs": 2658,
+      "startedAt": "2026-12-26T13:15:52.931Z",
+      "durationMs": 3420,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "[tool-browser] registered, surface=panel\ndsh web: http://127.0.0.1:38299/?token=DPr7-DF8U3e4AUWYynwVEZ6cGoLtm7DsOHxeSVehJ8A\n",
+      "stdout": "[tool-browser] registered, surface=panel\ndsh web: http://127.0.0.1:37651/?token=MvNQvgSh3OXFTR97AOWQTCUgiH2RiHealdPxKQ2hyx0\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1468,7 +1468,7 @@
               "disabled": false
             },
             {
-              "id": "1d1dd437",
+              "id": "7317df5d",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1480,6 +1480,7 @@
             "dsh_browser_content",
             "dsh_browser_do",
             "dsh_browser_find",
+            "dsh_browser_handoff",
             "dsh_browser_help",
             "dsh_browser_load_tools",
             "dsh_browser_open",
@@ -2534,7 +2535,7 @@
               "state": 2
             },
             {
-              "id": "1d1dd437",
+              "id": "7317df5d",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2557,8 +2558,8 @@
   "subjects": [
     {
       "name": "dsh-builtin-browser",
-      "version": "1.3.0",
-      "integrity": "sha512-2+bwFn4UXLf18+niNjI/FQlTOXZylGo/0rftJlWf9PSfJycIa3wb9FflIh+V63xkIcapSDBIr/nNsT4v8N4dqg==",
+      "version": "1.3.1",
+      "integrity": "sha512-lCG/2Lp+X2Fq6V3rlXevfrcaFWaqaVVv8okdeIQO0E0cc23fDp1KcQAfdA8OtnzOsVolWhUMRjRuZ0xPlmlQlg==",
       "resolution": "registry"
     }
   ],
@@ -2613,7 +2614,7 @@
         "disabled": false
       },
       {
-        "id": "1d1dd437",
+        "id": "7317df5d",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
@@ -2625,6 +2626,7 @@
       "dsh_browser_content",
       "dsh_browser_do",
       "dsh_browser_find",
+      "dsh_browser_handoff",
       "dsh_browser_help",
       "dsh_browser_load_tools",
       "dsh_browser_open",

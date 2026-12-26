@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T17:30:49.206Z",
+  "generatedAt": "2026-12-26T13:20:39.924Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-image-gen@0.14.1",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-pNPbao",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-pNPbao/home",
+  "plugin": "dsh-image-gen@0.14.3",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-xc5UF9",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-xc5UF9/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-23T17:30:49.789Z",
-      "durationMs": 2270,
+      "startedAt": "2026-12-26T13:20:40.406Z",
+      "durationMs": 2218,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-image-gen 0.14.1\n\nPackages: +2\n++\nProgress: resolved 2, reused 0, downloaded 2, added 2, done\nDone in 1.3s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-pNPbao/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-image-gen 0.14.3\n\nPackages: +2\n++\nProgress: resolved 2, reused 0, downloaded 2, added 2, done\nDone in 1.3s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-xc5UF9/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-23T17:30:52.062Z",
-      "durationMs": 3816,
+      "startedAt": "2026-12-26T13:20:42.629Z",
+      "durationMs": 3980,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:33757/?token=oi6UHQMcMCjRu1oy1CgowZQkuhiI3NrStYhUURzy9uE\n",
+      "stdout": "dsh web: http://127.0.0.1:36217/?token=SyBnyk3VZ6jqZLXL7gWgezZBDCTIp5Qi-wOluENxwZM\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1402,7 +1402,7 @@
               "disabled": false
             },
             {
-              "id": "a9fda278",
+              "id": "3389e47d",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1418,6 +1418,7 @@
             "generate_video",
             "merge_videos",
             "plan_video",
+            "propose_custom_channel",
             "team_task_create",
             "team_task_get",
             "team_task_list",
@@ -2415,7 +2416,7 @@
               "state": 2
             },
             {
-              "id": "a9fda278",
+              "id": "3389e47d",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2438,8 +2439,8 @@
   "subjects": [
     {
       "name": "dsh-image-gen",
-      "version": "0.14.1",
-      "integrity": "sha512-dW/kp5JJWW8DS4056/2USioBYcON6Bzg4V84ZlgBE/nam4odUejhoXrWd91449yrpM5+d0FaC64aO74Nf7NFVw==",
+      "version": "0.14.3",
+      "integrity": "sha512-Ezyoz1B4x/LCPf5cMS96cbJvTCXZUg15F+AS29VnnJg3oTi3w8RpENTfAzLU8cInQjYqOLMubAGNOwEwqWIUDw==",
       "resolution": "registry"
     }
   ],
@@ -2470,7 +2471,7 @@
         "disabled": false
       },
       {
-        "id": "a9fda278",
+        "id": "3389e47d",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
@@ -2486,6 +2487,7 @@
       "generate_video",
       "merge_videos",
       "plan_video",
+      "propose_custom_channel",
       "video_result",
       "view_canvas"
     ],

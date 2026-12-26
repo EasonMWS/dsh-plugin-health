@@ -1,49 +1,49 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T11:13:58.246Z",
+  "generatedAt": "2026-12-26T13:21:38.612Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-rewind-plugin@0.29.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-YRTjgO",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-YRTjgO/home",
+  "plugin": "dsh-rewind-plugin@0.29.1",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Ofj2t1",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Ofj2t1/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-12-21T11:13:58.546Z",
-      "durationMs": 107,
+      "startedAt": "2026-12-26T13:21:39.108Z",
+      "durationMs": 183,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed dsh-rewind-plugin@0.29.0 for DSH 0.2.3-alpha.4\n",
+      "stdout": "dsh: allowed dsh-rewind-plugin@0.29.1 for DSH 0.2.3-alpha.4\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-12-21T11:13:58.654Z",
-      "durationMs": 1259,
+      "startedAt": "2026-12-26T13:21:39.291Z",
+      "durationMs": 1896,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-rewind-plugin 0.29.0\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 651ms using pnpm v11.7.0\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-rewind-plugin 0.29.1\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 937ms using pnpm v11.7.0\n",
       "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-21T11:13:59.928Z",
-      "durationMs": 2473,
+      "startedAt": "2026-12-26T13:21:41.192Z",
+      "durationMs": 3729,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:43437/?token=IPjGIIqXBZr3Ls6LZ3RT_tFUnVD14z9RQQKVUX_7K2o\n",
+      "stdout": "dsh web: http://127.0.0.1:35899/?token=L67qCSdl6z6UoUZf_zawhjpVubKv3W-2kDayMfia6AE\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1415,7 +1415,7 @@
               "disabled": false
             },
             {
-              "id": "3efd989b",
+              "id": "675e3518",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2417,7 +2417,7 @@
               "state": 2
             },
             {
-              "id": "3efd989b",
+              "id": "675e3518",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2428,7 +2428,7 @@
   ],
   "tool": {
     "name": "dsh-plugin-health",
-    "version": "3.4.0"
+    "version": "3.4.1"
   },
   "runtimeEnv": {
     "node": "v22.24.0",
@@ -2440,8 +2440,8 @@
   "subjects": [
     {
       "name": "dsh-rewind-plugin",
-      "version": "0.29.0",
-      "integrity": "sha512-+BPNYRyYYG1La6EIpandD2d5wtsvVhctwTa8ZcV/4U6VZ0ANmiUmljCEEp/EoMDSaoFZFdG0sLK6Sy59SxGlpQ==",
+      "version": "0.29.1",
+      "integrity": "sha512-29haNU6YwuYib2ERUtH4iDTd6mjrKza9ZHVD0IbnehU9+8kD25dsu96Eou3gGyehTUGRUSyaCgD3FCEmjMlsoA==",
       "resolution": "registry"
     }
   ],
@@ -2472,7 +2472,7 @@
         "disabled": false
       },
       {
-        "id": "3efd989b",
+        "id": "675e3518",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

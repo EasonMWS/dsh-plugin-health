@@ -1,49 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T10:15:34.439Z",
+  "generatedAt": "2026-12-26T13:15:42.487Z",
   "hostVersion": "0.3.0-rc.5",
-  "plugin": "dsh-remote@2.1.1",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-IiVJTi",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-IiVJTi/home",
+  "plugin": "dsh-remote@2.1.2",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-YDvFI1",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-YDvFI1/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
-      "name": "allow-version",
-      "startedAt": "2026-12-23T10:15:34.803Z",
-      "durationMs": 152,
-      "ok": true,
-      "exitCode": 0,
-      "signal": null,
-      "timedOut": false,
-      "orphaned": false,
-      "stdout": "dsh: allowed dsh-remote@2.1.1 for DSH 0.3.0-rc.5\n",
-      "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
-      "truncated": false
-    },
-    {
       "name": "install",
-      "startedAt": "2026-12-23T10:15:34.955Z",
-      "durationMs": 1694,
+      "startedAt": "2026-12-26T13:15:43.003Z",
+      "durationMs": 1968,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-remote 2.1.1\n\nPackages: +7\n+++++++\nProgress: resolved 7, reused 1, downloaded 6, added 7, done\nDone in 913ms using pnpm v11.7.0\n",
-      "stderr": "",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-remote 2.1.2\n\nPackages: +7\n+++++++\nProgress: resolved 7, reused 0, downloaded 7, added 7, done\nDone in 1.1s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-YDvFI1/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-23T10:15:36.653Z",
-      "durationMs": 3406,
+      "startedAt": "2026-12-26T13:15:44.977Z",
+      "durationMs": 3445,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:42641/?token=a7LMOIYn9HWI-m-zW-7PezH8bB8G6KZh7kUAmjD0LF4\n",
+      "stdout": "dsh web: http://127.0.0.1:34579/?token=molVnopW2BLjQy6toMhG3XtafxR-nrnElVOR6DE6dn8\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1457,7 +1444,7 @@
               "disabled": false
             },
             {
-              "id": "c4564d8e",
+              "id": "dbcbfe8b",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2518,7 +2505,7 @@
               "state": 2
             },
             {
-              "id": "c4564d8e",
+              "id": "dbcbfe8b",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2541,8 +2528,8 @@
   "subjects": [
     {
       "name": "dsh-remote",
-      "version": "2.1.1",
-      "integrity": "sha512-6BfFDqYOzyWaDMqHA2KGParcf4KfktSI9LdjzozPMgxU9EmsP5QT1u2YwkqbryyDoRM91etvIUvXor3aGHB6Zw==",
+      "version": "2.1.2",
+      "integrity": "sha512-3LwZy45O6JkB9PSH1B44GpFcFbTSYO22f7oTSmPVn1kxzIoUm31jTtJGnsmQZ4eJWvuFL8h4st23JzureEeQDQ==",
       "resolution": "registry"
     }
   ],
@@ -2562,8 +2549,8 @@
   "hostBundles": [
     "@deepseek-ai/dsh-web-app"
   ],
-  "level": null,
-  "declared": false,
+  "level": "V3",
+  "declared": true,
   "footprintDelta": {
     "entries": [
       {
@@ -2573,7 +2560,7 @@
         "disabled": false
       },
       {
-        "id": "c4564d8e",
+        "id": "dbcbfe8b",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
@@ -2612,10 +2599,5 @@
     ],
     "toolsUnavailable": false,
     "baseline": "host"
-  },
-  "bypassed": true,
-  "bypass": {
-    "level": "V3",
-    "failure": null
   }
 }

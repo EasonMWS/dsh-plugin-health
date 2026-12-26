@@ -1,50 +1,50 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T10:15:26.089Z",
+  "generatedAt": "2026-12-26T13:15:56.935Z",
   "hostVersion": "0.3.0-rc.5",
-  "plugin": "dsh-cindy-host@0.1.55",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-QCWHxd",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-QCWHxd/home",
+  "plugin": "dsh-cindy-host@0.1.57",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-BhmzNy",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-BhmzNy/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-12-23T10:15:26.517Z",
-      "durationMs": 182,
+      "startedAt": "2026-12-26T13:15:57.446Z",
+      "durationMs": 287,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed dsh-cindy-host@0.1.55 for DSH 0.3.0-rc.5\n",
+      "stdout": "dsh: allowed dsh-cindy-host@0.1.57 for DSH 0.3.0-rc.5\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-12-23T10:15:26.699Z",
-      "durationMs": 2498,
+      "startedAt": "2026-12-26T13:15:57.733Z",
+      "durationMs": 2629,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-cindy-host 0.1.55\n\nPackages: +44\n++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 44, reused 1, downloaded 43, added 44, done\nDone in 1.7s using pnpm v11.7.0\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-cindy-host 0.1.57\n\nPackages: +44\n++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 44, reused 1, downloaded 43, added 44\nProgress: resolved 44, reused 1, downloaded 43, added 44, done\nDone in 1.7s using pnpm v11.7.0\n",
       "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-23T10:15:29.217Z",
-      "durationMs": 3163,
+      "startedAt": "2026-12-26T13:16:00.377Z",
+      "durationMs": 3349,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:33195/?token=LZAqR_sgH0mmtceE9pKtpuUpTL6LBczSoIzVvl6y4cM\n",
-      "stderr": "(node:3815) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n",
+      "stdout": "dsh web: http://127.0.0.1:44641/?token=K5UQwtK47Rdis8WbnPBUqGVsDlv6nYtsphqaneC0l5M\n",
+      "stderr": "(node:3598) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n",
       "truncated": false,
       "details": {
         "ok": true,
@@ -1457,7 +1457,7 @@
               "disabled": false
             },
             {
-              "id": "bffdcd74",
+              "id": "a1926a15",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2489,7 +2489,7 @@
               "state": 2
             },
             {
-              "id": "bffdcd74",
+              "id": "a1926a15",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2512,8 +2512,8 @@
   "subjects": [
     {
       "name": "dsh-cindy-host",
-      "version": "0.1.55",
-      "integrity": "sha512-C7F7cMJ52AZVLMe8hPn/+2eYH7xjy09WVYMdAgwi9dCmHV2VsK3EsV+xx/DGF2oyZ6gyCGquBjBzH1FFwOur/Q==",
+      "version": "0.1.57",
+      "integrity": "sha512-bX7nEzwDg+g9K6k+Jb/KlfCBTPzSY2rMT0PZbMiVEzj/9HMuHpFz//kbJKako6dq/PGYCIQnEMU4yNe8161Rig==",
       "resolution": "registry"
     }
   ],
@@ -2544,7 +2544,7 @@
         "disabled": false
       },
       {
-        "id": "bffdcd74",
+        "id": "a1926a15",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
