@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T13:20:27.850Z",
+  "generatedAt": "2026-12-26T18:17:46.876Z",
   "hostVersion": "0.2.3-alpha.4",
-  "plugin": "dsh-select-quote@0.4.20",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-To8DtM",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-To8DtM/home",
+  "plugin": "dsh-select-quote@0.4.21",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-N1ofmG",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-N1ofmG/home",
   "profile": "health-smoke",
   "ok": false,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-12-26T13:20:28.363Z",
-      "durationMs": 196,
+      "startedAt": "2026-12-26T18:17:47.232Z",
+      "durationMs": 141,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed dsh-select-quote@0.4.20 for DSH 0.2.3-alpha.4\n",
+      "stdout": "dsh: allowed dsh-select-quote@0.4.21 for DSH 0.2.3-alpha.4\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-12-26T13:20:28.559Z",
-      "durationMs": 3033,
+      "startedAt": "2026-12-26T18:17:47.436Z",
+      "durationMs": 2468,
       "ok": false,
       "exitCode": 1,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-select-quote 0.4.20\n\nPackages: +7\n+++++++\nProgress: resolved 7, reused 1, downloaded 6, added 7, done\nDone in 1.3s using pnpm v11.7.0\n",
-      "stderr": "\ndsh: installation rejected: Plugin @deepseek-ai/dsh-client-ui-sidechat@0.3.0-rc.5 is incompatible with dsh 0.2.3-alpha.4: requirements {\"@deepseek-ai/dsh-agent\":\"0.3.0-rc.5\",\"@deepseek-ai/dsh-session\":\"0.3.0-rc.5\",\"@deepseek-ai/dsh-session-store\":\"0.3.0-rc.5\",\"@deepseek-ai/dsh-session-query\":\"0.3.0-rc.5\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for @deepseek-ai/dsh-client-ui-sidechat@0.3.0-rc.5 on dsh 0.2.3-alpha.4 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\ndsh: restored package.json, pnpm-lock.yaml, and node_modules.\ndsh: to accept the risk, run: dsh plugin --profile health-smoke allow-version @deepseek-ai/dsh-client-ui-sidechat@0.3.0-rc.5 --dsh-version 0.2.3-alpha.4 --accept-risk\ndsh: plugin command failed; diagnostics: /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-To8DtM/home/profiles/health-smoke/.plugin-manager/logs/operation-pSU2vI/pnpm.log\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-select-quote 0.4.21\n\nPackages: +7\n+++++++\nProgress: resolved 7, reused 1, downloaded 6, added 7, done\nAdded 5 entries to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  @deepseek-ai/dsh-brand@0.4.0-alpha.2\n  @deepseek-ai/dsh-client-ui-sidechat@0.4.0-alpha.2\n  @deepseek-ai/dsh-typert-protocol@0.4.0-alpha.2\n  @deepseek-ai/dsh-util-values@0.4.0-alpha.2\n  dsh-select-quote@0.4.21\nDone in 1.2s using pnpm v11.7.0\n",
+      "stderr": "\ndsh: installation rejected: Plugin @deepseek-ai/dsh-client-ui-sidechat@0.4.0-alpha.2 is incompatible with dsh 0.2.3-alpha.4: requirements {\"@deepseek-ai/dsh-session\":\"0.4.0-alpha.2\",\"@deepseek-ai/dsh-session-store\":\"0.4.0-alpha.2\",\"@deepseek-ai/dsh-session-query\":\"0.4.0-alpha.2\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for @deepseek-ai/dsh-client-ui-sidechat@0.4.0-alpha.2 on dsh 0.2.3-alpha.4 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\ndsh: restored package.json, pnpm-lock.yaml, and node_modules.\ndsh: to accept the risk, run: dsh plugin --profile health-smoke allow-version @deepseek-ai/dsh-client-ui-sidechat@0.4.0-alpha.2 --dsh-version 0.2.3-alpha.4 --accept-risk\ndsh: plugin command failed; diagnostics: /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-N1ofmG/home/profiles/health-smoke/.plugin-manager/logs/operation-aOBs83/pnpm.log\n",
       "truncated": false
     }
   ],
@@ -71,7 +71,7 @@
   "failure": {
     "stage": "install",
     "kind": "gate-rejected",
-    "detail": "dsh: installation rejected: Plugin @deepseek-ai/dsh-client-ui-sidechat@0.3.0-rc.5 is incompatible with dsh 0.2.3-alpha.4: requirements {\"@deepseek-ai/dsh-agent\":\"0.3.0-rc.5\",\"@deepseek-ai/dsh-session\":\"0.3.0-rc.5\",\"@deepseek-ai/dsh-session-store\":\"0.3.0-rc.5\",\"@deepseek-ai/dsh-session-query\":\"0.3.0-"
+    "detail": "dsh: installation rejected: Plugin @deepseek-ai/dsh-client-ui-sidechat@0.4.0-alpha.2 is incompatible with dsh 0.2.3-alpha.4: requirements {\"@deepseek-ai/dsh-session\":\"0.4.0-alpha.2\",\"@deepseek-ai/dsh-session-store\":\"0.4.0-alpha.2\",\"@deepseek-ai/dsh-session-query\":\"0.4.0-alpha.2\"}. Running it may cau"
   },
   "level": null,
   "declared": false,
@@ -82,7 +82,7 @@
     "failure": {
       "stage": "install",
       "kind": "gate-rejected",
-      "detail": "dsh: installation rejected: Plugin @deepseek-ai/dsh-client-ui-sidechat@0.3.0-rc.5 is incompatible with dsh 0.2.3-alpha.4: requirements {\"@deepseek-ai/dsh-agent\":\"0.3.0-rc.5\",\"@deepseek-ai/dsh-session\":\"0.3.0-rc.5\",\"@deepseek-ai/dsh-session-store\":\"0.3.0-rc.5\",\"@deepseek-ai/dsh-session-query\":\"0.3.0-"
+      "detail": "dsh: installation rejected: Plugin @deepseek-ai/dsh-client-ui-sidechat@0.4.0-alpha.2 is incompatible with dsh 0.2.3-alpha.4: requirements {\"@deepseek-ai/dsh-session\":\"0.4.0-alpha.2\",\"@deepseek-ai/dsh-session-store\":\"0.4.0-alpha.2\",\"@deepseek-ai/dsh-session-query\":\"0.4.0-alpha.2\"}. Running it may cau"
     }
   }
 }

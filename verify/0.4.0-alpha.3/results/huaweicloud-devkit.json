@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-26T18:16:29.088Z",
+  "hostVersion": "0.4.0-alpha.3",
+  "plugin": "huaweicloud-devkit@2.0.5",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-ySdjUP",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-ySdjUP/home",
+  "profile": "health-smoke",
+  "ok": false,
+  "stages": [
+    {
+      "name": "install",
+      "startedAt": "2026-12-26T18:16:29.474Z",
+      "durationMs": 1622,
+      "ok": false,
+      "exitCode": 1,
+      "signal": null,
+      "timedOut": false,
+      "orphaned": false,
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ huaweicloud-devkit 2.0.5\n\nPackages: +2\n++\nProgress: resolved 2, reused 1, downloaded 1, added 2, done\n[ERR_PNPM_IGNORED_BUILDS] Ignored build scripts: huaweicloud-devkit@2.0.5\n\nRun \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-ySdjUP/home/profiles/health-smoke\nCommand failed with exit code 1: pnpm add 'huaweicloud-devkit@2.0.5'dsh: plugin command failed; diagnostics: /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-ySdjUP/home/profiles/health-smoke/.plugin-manager/logs/operation-LamtVr/pnpm.log\n",
+      "truncated": false
+    }
+  ],
+  "tool": {
+    "name": "dsh-plugin-health",
+    "version": "3.4.1"
+  },
+  "runtimeEnv": {
+    "node": "v22.24.0",
+    "platform": "linux",
+    "arch": "x64",
+    "pnpm": "11.7.0",
+    "cordis": null
+  },
+  "subjects": [
+    {
+      "name": "huaweicloud-devkit",
+      "version": "2.0.5",
+      "integrity": "sha512-BLaD+PQzX6nR7ht7Z9yYIvLBUb0mso6LKiHLfGATiDRlqIrafmXtRY9Fmjyc8IUvgi9c8yYMSqAwmsClvT5+4w==",
+      "resolution": "registry"
+    }
+  ],
+  "env": {
+    "mode": "clean",
+    "passed": [
+      "XDG_CONFIG_HOME",
+      "PNPM_HOME",
+      "HOME",
+      "LANG",
+      "PATH",
+      "CI",
+      "DSH_HOME",
+      "DSH_TELEMETRY_DISABLED"
+    ]
+  },
+  "failure": {
+    "stage": "install",
+    "kind": "build-scripts-blocked",
+    "detail": "[ERR_PNPM_IGNORED_BUILDS] Ignored build scripts: huaweicloud-devkit@2.0.5"
+  },
+  "level": "V1",
+  "declared": true,
+  "footprintDelta": null
+}
