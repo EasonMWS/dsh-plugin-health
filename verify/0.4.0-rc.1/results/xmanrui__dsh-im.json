@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T18:12:40.198Z",
+  "generatedAt": "2026-12-27T16:17:03.608Z",
   "hostVersion": "0.4.0-rc.1",
-  "plugin": "@xmanrui/dsh-im@5.16.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-1rEdlo",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-1rEdlo/home",
+  "plugin": "@xmanrui/dsh-im@5.16.1",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-S77bhs",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-S77bhs/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-26T18:12:40.585Z",
-      "durationMs": 2981,
+      "startedAt": "2026-12-27T16:17:03.960Z",
+      "durationMs": 3343,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ @xmanrui/dsh-im 5.16.0\n\nPackages: +111\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 142, reused 33, downloaded 18, added 4\nProgress: resolved 142, reused 33, downloaded 78, added 111, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  @xmanrui/dsh-im@5.16.0\nDone in 2.1s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-1rEdlo/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ @xmanrui/dsh-im 5.16.1\n\nPackages: +111\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 142, reused 3, downloaded 5, added 3\nProgress: resolved 142, reused 3, downloaded 108, added 111, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  @xmanrui/dsh-im@5.16.1\nDone in 2.2s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-S77bhs/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-26T18:12:43.621Z",
-      "durationMs": 3816,
+      "startedAt": "2026-12-27T16:17:07.351Z",
+      "durationMs": 4050,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:37973/?token=Vf08ViZWuk6eva8Nx449u6l5VDi7KqsWh8fkBZFFYHE\n",
-      "stderr": "(node:3071) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n",
+      "stdout": "dsh web: http://127.0.0.1:44921/?token=RDGJAkh8iO6g5piszqKrJD281hBwtJwGqcHCkEVzze8\n",
+      "stderr": "(node:2908) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n",
       "truncated": false,
       "details": {
         "ok": true,
@@ -39,12 +39,6 @@
         "hostCordis": "4.3.0",
         "footprint": {
           "entries": [
-            {
-              "id": "44024275",
-              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-              "state": 2,
-              "disabled": false
-            },
             {
               "id": "include",
               "name": "cordis:include",
@@ -1490,6 +1484,12 @@
               "name": "@deepseek-ai/dsh-agent-preset",
               "state": 2,
               "disabled": false
+            },
+            {
+              "id": "a558a847",
+              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+              "state": 2,
+              "disabled": false
             }
           ],
           "tools": [
@@ -1510,11 +1510,6 @@
         "assertions": {
           "bootOnly": true,
           "activeEntries": [
-            {
-              "id": "44024275",
-              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-              "state": 2
-            },
             {
               "id": "include",
               "name": "cordis:include",
@@ -2569,6 +2564,11 @@
               "id": "preset-cordis",
               "name": "@deepseek-ai/dsh-agent-preset",
               "state": 2
+            },
+            {
+              "id": "a558a847",
+              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+              "state": 2
             }
           ]
         }
@@ -2589,8 +2589,8 @@
   "subjects": [
     {
       "name": "@xmanrui/dsh-im",
-      "version": "5.16.0",
-      "integrity": "sha512-I/5mmipOxdxT42toTN8BMgDNle32wOt0ztiUzwLImBLNJEeqI6fh2ty8qWvpeisAyoOl1ouqnyvuiD5UOtJ4rQ==",
+      "version": "5.16.1",
+      "integrity": "sha512-i4EufAmdtcb0Rj6nsnWvflGLDC2Em6PqYQ0Nq9rfr3uk276OAWIo69ii72ODnx+ISzCVmW7WmPCmZ1Jztkl5hg==",
       "resolution": "registry"
     }
   ],
@@ -2615,14 +2615,14 @@
   "footprintDelta": {
     "entries": [
       {
-        "id": "44024275",
-        "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+        "id": "xmanrui-dsh-im",
+        "name": "@xmanrui/dsh-im",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "xmanrui-dsh-im",
-        "name": "@xmanrui/dsh-im",
+        "id": "a558a847",
+        "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }

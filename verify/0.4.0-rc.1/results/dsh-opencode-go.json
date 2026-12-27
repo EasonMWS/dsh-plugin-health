@@ -1,49 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T18:13:16.516Z",
+  "generatedAt": "2026-12-27T16:17:24.186Z",
   "hostVersion": "0.4.0-rc.1",
-  "plugin": "dsh-opencode-go@0.7.10",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-cvgkN4",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-cvgkN4/home",
+  "plugin": "dsh-opencode-go@0.7.12",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-KwejSh",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-KwejSh/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
-      "name": "allow-version",
-      "startedAt": "2026-12-26T18:13:16.907Z",
-      "durationMs": 146,
-      "ok": true,
-      "exitCode": 0,
-      "signal": null,
-      "timedOut": false,
-      "orphaned": false,
-      "stdout": "dsh: allowed dsh-opencode-go@0.7.10 for DSH 0.4.0-rc.1\n",
-      "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
-      "truncated": false
-    },
-    {
       "name": "install",
-      "startedAt": "2026-12-26T18:13:17.054Z",
-      "durationMs": 3348,
+      "startedAt": "2026-12-27T16:17:24.706Z",
+      "durationMs": 4583,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\nProgress: resolved 69, reused 0, downloaded 0, added 0\n[WARN] 1 deprecated subdependencies found: node-domexception@1.0.0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-opencode-go 0.7.10\n\nPackages: +70\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 70, reused 4, downloaded 66, added 69\nProgress: resolved 70, reused 4, downloaded 66, added 70, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-opencode-go@0.7.10\nDone in 2.6s using pnpm v11.7.0\n",
-      "stderr": "",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] 1 deprecated subdependencies found: node-domexception@1.0.0\nProgress: resolved 70, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-opencode-go 0.7.12\n\nPackages: +70\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 70, reused 3, downloaded 66, added 69\nProgress: resolved 70, reused 3, downloaded 67, added 70, done\nDone in 3.5s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-KwejSh/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-26T18:13:20.415Z",
-      "durationMs": 3248,
+      "startedAt": "2026-12-27T16:17:29.688Z",
+      "durationMs": 2914,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:39383/?token=eLkYYx-y3FKMXjqvvjMTYm5edgeXF2Ud56k9HTQlTcc\n",
+      "stdout": "dsh web: http://127.0.0.1:36395/?token=pizc-1_492wMn2OUgyfG5V6VMeMy8wgFwRWClIhLyX4\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1499,7 +1486,7 @@
               "disabled": false
             },
             {
-              "id": "3bdd4f7d",
+              "id": "72324fac",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2576,7 +2563,7 @@
               "state": 2
             },
             {
-              "id": "3bdd4f7d",
+              "id": "72324fac",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2599,8 +2586,8 @@
   "subjects": [
     {
       "name": "dsh-opencode-go",
-      "version": "0.7.10",
-      "integrity": "sha512-Wiz14k2PHTpP34GUgCYOzzg93eewFfxdeW2djkdxkc9GxCcEDyGnrJ+OhdEIjObJWPZxh50cI9Fpb4UbQUvgvg==",
+      "version": "0.7.12",
+      "integrity": "sha512-2Ms1J2bUNAwHhmQO9PKYbIeg5kdDP+X2K5Ulx7Q5TC9Fp96wVsT2kp+KPhEd0pUL+YFHetYK0WRk/wUM/7di/g==",
       "resolution": "registry"
     }
   ],
@@ -2620,8 +2607,8 @@
   "hostBundles": [
     "@deepseek-ai/dsh-web-app"
   ],
-  "level": null,
-  "declared": false,
+  "level": "V3",
+  "declared": true,
   "footprintDelta": {
     "entries": [
       {
@@ -2631,7 +2618,7 @@
         "disabled": false
       },
       {
-        "id": "3bdd4f7d",
+        "id": "72324fac",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
@@ -2640,10 +2627,5 @@
     "tools": [],
     "toolsUnavailable": false,
     "baseline": "host"
-  },
-  "bypassed": true,
-  "bypass": {
-    "level": "V3",
-    "failure": null
   }
 }

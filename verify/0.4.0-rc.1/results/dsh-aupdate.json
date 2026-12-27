@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T18:12:37.202Z",
+  "generatedAt": "2026-12-27T16:17:18.485Z",
   "hostVersion": "0.4.0-rc.1",
-  "plugin": "dsh-aupdate@1.0.9",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-bxn7Oy",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-bxn7Oy/home",
+  "plugin": "dsh-aupdate@1.1.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-oDPhKD",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-oDPhKD/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-26T18:12:37.572Z",
-      "durationMs": 1397,
+      "startedAt": "2026-12-27T16:17:18.895Z",
+      "durationMs": 1778,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-aupdate 1.0.9\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 707ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-bxn7Oy/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-aupdate 1.1.0\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-aupdate@1.1.0\nDone in 1s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-oDPhKD/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-26T18:12:38.970Z",
-      "durationMs": 2727,
+      "startedAt": "2026-12-27T16:17:20.676Z",
+      "durationMs": 3303,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "[dsh-aupdate] webServer 还没就绪，等它起来再挂设置接口（不是错误）\n[dsh-aupdate] 已就绪：每 1440 分钟检查一次，自动安装=开，就地生效=开\n[dsh-aupdate] 工具注册：成功\n[dsh-aupdate] 设置接口已就绪：/api/dsh-aupdate\ndsh web: http://127.0.0.1:42485/?token=4UcDT3N8tgjNs1VmlY2mE-SmFAzQ14SqZ8RiRCexrv8\n",
+      "stdout": "[dsh-aupdate] webServer 还没就绪，等它起来再挂设置接口（不是错误）\n[dsh-aupdate] 已就绪：每 1440 分钟检查一次，自动安装=开，就地生效=开\n[dsh-aupdate] 工具注册：成功\n[dsh-aupdate] 设置接口已就绪：/api/dsh-aupdate\ndsh web: http://127.0.0.1:38923/?token=UrXMeSexZo2R-piA2gDSpbTsGuaFLNgqupeBHy2RqkU\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1486,7 +1486,7 @@
               "disabled": false
             },
             {
-              "id": "65aa1a6f",
+              "id": "5dbdf902",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2564,7 +2564,7 @@
               "state": 2
             },
             {
-              "id": "65aa1a6f",
+              "id": "5dbdf902",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2587,8 +2587,8 @@
   "subjects": [
     {
       "name": "dsh-aupdate",
-      "version": "1.0.9",
-      "integrity": "sha512-qoBzAqWwDprp4v081zSS7gQcVy224IW+mBck1tF96YFjyuWbqZ5stKYloupfFgcNg/z4BOcs9u9eYR1lwgrNMQ==",
+      "version": "1.1.0",
+      "integrity": "sha512-5CjUfsraonNM/vfob23tQHP86BTvzVJ7IANVMLFhlwRF70u/EZYcU/9nZNpEkxnRUxoKqR/qThP+7YluOTmDaA==",
       "resolution": "registry"
     }
   ],
@@ -2619,7 +2619,7 @@
         "disabled": false
       },
       {
-        "id": "65aa1a6f",
+        "id": "5dbdf902",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

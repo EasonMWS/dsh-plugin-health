@@ -1,36 +1,49 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T13:15:33.608Z",
+  "generatedAt": "2026-12-27T16:18:37.780Z",
   "hostVersion": "0.3.0-rc.5",
-  "plugin": "@linxin666/dsh-client-ui-task-board@0.4.37",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-N9TeRo",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-N9TeRo/home",
+  "plugin": "@linxin666/dsh-client-ui-task-board@0.4.41",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-VXY9dO",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-VXY9dO/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
-      "name": "install",
-      "startedAt": "2026-12-26T13:15:34.117Z",
-      "durationMs": 2525,
+      "name": "allow-version",
+      "startedAt": "2026-12-27T16:18:38.420Z",
+      "durationMs": 214,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @linxin666/dsh-client-ui-task-board 0.4.37\n\nPackages: +5\n+++++\nProgress: resolved 5, reused 3, downloaded 2, added 5, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  @linxin666/dsh-client-ui-task-board@0.4.37\nDone in 1.2s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-N9TeRo/home/profiles/health-smoke\n",
+      "stdout": "dsh: allowed @linxin666/dsh-client-ui-task-board@0.4.41 for DSH 0.3.0-rc.5\n",
+      "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
+      "truncated": false
+    },
+    {
+      "name": "install",
+      "startedAt": "2026-12-27T16:18:38.635Z",
+      "durationMs": 2313,
+      "ok": true,
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "orphaned": false,
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @linxin666/dsh-client-ui-task-board 0.4.41\n\nPackages: +5\n+++++\nProgress: resolved 5, reused 0, downloaded 5, added 5, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  @linxin666/dsh-client-ui-task-board@0.4.41\nDone in 1.3s using pnpm v11.7.0\n",
+      "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-26T13:15:36.647Z",
-      "durationMs": 5533,
+      "startedAt": "2026-12-27T16:18:40.954Z",
+      "durationMs": 3739,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:39083/?token=JSHJPrxaQJJPUcSHFx3vVIXyEpxwX_Zeeh0A-OFteo4\n",
+      "stdout": "dsh web: http://127.0.0.1:33093/?token=jU89Du9mxPdf928njJeMoFH41oeOG3p6bvhq_IEZUFQ\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1444,7 +1457,7 @@
               "disabled": false
             },
             {
-              "id": "b060b5c8",
+              "id": "65f0d80a",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2484,7 +2497,7 @@
               "state": 2
             },
             {
-              "id": "b060b5c8",
+              "id": "65f0d80a",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2507,8 +2520,8 @@
   "subjects": [
     {
       "name": "@linxin666/dsh-client-ui-task-board",
-      "version": "0.4.37",
-      "integrity": "sha512-PxovkrSctnP1p+65lEK1N4lgRzxbDb4TGO5hA4X4BfMlVZT36RC+lc2TAa9CZveEcpI4XuhURSZAfM+NZ1C+Xw==",
+      "version": "0.4.41",
+      "integrity": "sha512-6XVcPuk8scvbnHC8AKpuSnvsVu54Scl20uI99oMFNWNY8HSOaZrSquLIZVE9F3+B1vuvjzQS3n/lz30xxVakzQ==",
       "resolution": "registry"
     }
   ],
@@ -2528,8 +2541,8 @@
   "hostBundles": [
     "@deepseek-ai/dsh-web-app"
   ],
-  "level": "V3",
-  "declared": true,
+  "level": null,
+  "declared": false,
   "footprintDelta": {
     "entries": [
       {
@@ -2539,7 +2552,7 @@
         "disabled": false
       },
       {
-        "id": "b060b5c8",
+        "id": "65f0d80a",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
@@ -2557,5 +2570,10 @@
     ],
     "toolsUnavailable": false,
     "baseline": "host"
+  },
+  "bypassed": true,
+  "bypass": {
+    "level": "V3",
+    "failure": null
   }
 }

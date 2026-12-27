@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T18:13:59.496Z",
+  "generatedAt": "2026-12-27T16:16:53.875Z",
   "hostVersion": "0.4.0-rc.1",
-  "plugin": "dsh-free-search@1.5.3",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-zQM9AN",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-zQM9AN/home",
+  "plugin": "dsh-free-search@1.6.1",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-nJJgTW",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-nJJgTW/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-26T18:14:00.080Z",
-      "durationMs": 1764,
+      "startedAt": "2026-12-27T16:16:54.194Z",
+      "durationMs": 1316,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "[WARN] deprecated dsh-free-search@1.5.3: Fixed image_search output.render crash (lines.join is not a function, #253). Please upgrade to 1.5.5.\nProgress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-free-search 1.5.3\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-free-search@1.5.3\nDone in 852ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-zQM9AN/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-free-search 1.6.1\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-free-search@1.6.1\nDone in 635ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-nJJgTW/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-26T18:14:01.849Z",
-      "durationMs": 3641,
+      "startedAt": "2026-12-27T16:16:55.516Z",
+      "durationMs": 2433,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:44635/?token=UraxULke5GLKDpYUAehKqZ87bMdHMx10Hxz0hpT5xB4\n",
-      "stderr": "(node:3698) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n",
+      "stdout": "dsh web: http://127.0.0.1:39429/?token=ZXBpAAxyrqtVkLd9-MVmuTeIdfjdCqgaQOiiEJXxodA\n",
+      "stderr": "(node:3182) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n",
       "truncated": false,
       "details": {
         "ok": true,
@@ -1486,7 +1486,7 @@
               "disabled": false
             },
             {
-              "id": "436dba67",
+              "id": "7e603ea3",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1500,6 +1500,7 @@
             "free_search_test",
             "image_search",
             "multi_search",
+            "parallel_fetch",
             "platform_search",
             "research",
             "scholar_citations",
@@ -2576,7 +2577,7 @@
               "state": 2
             },
             {
-              "id": "436dba67",
+              "id": "7e603ea3",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2599,8 +2600,8 @@
   "subjects": [
     {
       "name": "dsh-free-search",
-      "version": "1.5.3",
-      "integrity": "sha512-Du4xUFWuEf7tgximvrlNH8JrIzdP5yI58IrBYk/lsom5+5wlvbMppjwBJaj6JtqQCjnHouq6JrX3fAojAJ8qsg==",
+      "version": "1.6.1",
+      "integrity": "sha512-qlr3jM9GliwuaiCKVP9EUWa7DdxrN9bE8Hk3EDCQtnfZYwFSGE/DS8saALGNstguYSRtwmQEXkD4NGqGOMCuFw==",
       "resolution": "registry"
     }
   ],
@@ -2631,7 +2632,7 @@
         "disabled": false
       },
       {
-        "id": "436dba67",
+        "id": "7e603ea3",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
@@ -2645,6 +2646,7 @@
       "free_search_test",
       "image_search",
       "multi_search",
+      "parallel_fetch",
       "platform_search",
       "research",
       "scholar_citations",

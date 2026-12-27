@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T18:12:41.251Z",
+  "generatedAt": "2026-12-27T16:16:56.223Z",
   "hostVersion": "0.4.0-rc.1",
-  "plugin": "dsh-cheso-ppt@0.1.2",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-hQfIZW",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-hQfIZW/home",
+  "plugin": "dsh-cheso-ppt@0.1.3",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Syu8WM",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Syu8WM/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-26T18:12:41.600Z",
-      "durationMs": 1542,
+      "startedAt": "2026-12-27T16:16:56.711Z",
+      "durationMs": 2047,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-cheso-ppt 0.1.2\n\nPackages: +2\n++\nProgress: resolved 2, reused 0, downloaded 2, added 2, done\nDone in 810ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-hQfIZW/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-cheso-ppt 0.1.3\n\nPackages: +2\n++\nProgress: resolved 2, reused 0, downloaded 2, added 2, done\nAdded 2 entries to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-cheso-design@0.1.13\n  dsh-cheso-ppt@0.1.3\nDone in 1.1s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Syu8WM/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-26T18:12:43.146Z",
-      "durationMs": 2594,
+      "startedAt": "2026-12-27T16:16:58.763Z",
+      "durationMs": 4019,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:41115/?token=6PLo-TN_yfhog7zdiI7ifHDdWj8yxRl5e5yRMmjKo1Y\n",
+      "stdout": "dsh web: http://127.0.0.1:44001/?token=E4SuneYUQFRF9g7fMZx_PGeAu7RnOFTKvQTKtDtRc2Q\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1486,7 +1486,7 @@
               "disabled": false
             },
             {
-              "id": "e6a304da",
+              "id": "bd86323b",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1498,6 +1498,7 @@
             "cheso_login_wait",
             "cheso_logout",
             "cheso_project_files",
+            "cheso_show_upgrade",
             "cheso_stop",
             "cheso_wait",
             "cheso_whoami",
@@ -2571,7 +2572,7 @@
               "state": 2
             },
             {
-              "id": "e6a304da",
+              "id": "bd86323b",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2594,8 +2595,8 @@
   "subjects": [
     {
       "name": "dsh-cheso-ppt",
-      "version": "0.1.2",
-      "integrity": "sha512-+aw6T7FNc0c6wR5qaX9l92bhg+yaIVXnxt9+U4rDm+B9FBzvldKVwWRgt4W3IoNKTaQYkfbfDrAtbRUXMyjkAA==",
+      "version": "0.1.3",
+      "integrity": "sha512-D995WjwKd2WiROpGHPxClC6pUQC/PWEOi7whZJFmf40eiVRmnuL3IuSLG0F4JNemPV0N3aA2kguAeXep62hPwA==",
       "resolution": "registry"
     }
   ],
@@ -2626,7 +2627,7 @@
         "disabled": false
       },
       {
-        "id": "e6a304da",
+        "id": "bd86323b",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
@@ -2638,6 +2639,7 @@
       "cheso_login_wait",
       "cheso_logout",
       "cheso_project_files",
+      "cheso_show_upgrade",
       "cheso_stop",
       "cheso_wait",
       "cheso_whoami"

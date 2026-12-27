@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T18:12:58.654Z",
+  "generatedAt": "2026-12-27T16:17:25.271Z",
   "hostVersion": "0.4.0-rc.1",
-  "plugin": "dsh-image-gen@0.14.3",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-p5AHMo",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-p5AHMo/home",
+  "plugin": "dsh-image-gen@0.15.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-UAxos2",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-UAxos2/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-26T18:12:58.994Z",
-      "durationMs": 1815,
+      "startedAt": "2026-12-27T16:17:25.713Z",
+      "durationMs": 2155,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-image-gen 0.14.3\n\nPackages: +2\n++\nProgress: resolved 2, reused 0, downloaded 2, added 2, done\nDone in 1s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-p5AHMo/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-image-gen 0.15.0\n\nPackages: +2\n++\nProgress: resolved 2, reused 0, downloaded 2, added 2, done\nDone in 1.3s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-UAxos2/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-26T18:13:00.811Z",
-      "durationMs": 2877,
+      "startedAt": "2026-12-27T16:17:27.871Z",
+      "durationMs": 3685,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:34537/?token=spdUqnMh2K8uaglf1mV9J5eCh9heehtlJcsLdQFM_O8\n",
+      "stdout": "dsh web: http://127.0.0.1:44693/?token=-abTp0kEascb_eGklADmUCNVyt0omzitln33NZndTaI\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1486,13 +1486,14 @@
               "disabled": false
             },
             {
-              "id": "7feafd0c",
+              "id": "5627c0c9",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
           "tools": [
+            "canvas_mutate",
             "canvas_state",
             "decompose_image_layers",
             "edit_image",
@@ -1500,6 +1501,7 @@
             "generate_image",
             "generate_images",
             "generate_video",
+            "layout_canvas_storyboard",
             "merge_videos",
             "plan_video",
             "propose_custom_channel",
@@ -2575,7 +2577,7 @@
               "state": 2
             },
             {
-              "id": "7feafd0c",
+              "id": "5627c0c9",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2598,8 +2600,8 @@
   "subjects": [
     {
       "name": "dsh-image-gen",
-      "version": "0.14.3",
-      "integrity": "sha512-Ezyoz1B4x/LCPf5cMS96cbJvTCXZUg15F+AS29VnnJg3oTi3w8RpENTfAzLU8cInQjYqOLMubAGNOwEwqWIUDw==",
+      "version": "0.15.0",
+      "integrity": "sha512-9daHCsQ6Mhnm2vaxCOs0h3VcjOqtVw8q9PgMxxX8p56ebaD8CYnrQOvNy3pjKk+sqmiRSlR+fAavFMxO2vYoOA==",
       "resolution": "registry"
     }
   ],
@@ -2630,13 +2632,14 @@
         "disabled": false
       },
       {
-        "id": "7feafd0c",
+        "id": "5627c0c9",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
     "tools": [
+      "canvas_mutate",
       "canvas_state",
       "decompose_image_layers",
       "edit_image",
@@ -2644,6 +2647,7 @@
       "generate_image",
       "generate_images",
       "generate_video",
+      "layout_canvas_storyboard",
       "merge_videos",
       "plan_video",
       "propose_custom_channel",

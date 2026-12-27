@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T18:10:49.850Z",
+  "generatedAt": "2026-12-27T16:19:35.559Z",
   "hostVersion": "0.3.0-rc.5",
-  "plugin": "lingshu-skill@6.41.80",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-ZOxm7q",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-ZOxm7q/home",
+  "plugin": "lingshu-skill@6.41.83",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-6q77BW",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-6q77BW/home",
   "profile": "health-smoke",
   "ok": false,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-26T18:10:50.222Z",
-      "durationMs": 1888,
+      "startedAt": "2026-12-27T16:19:36.134Z",
+      "durationMs": 1933,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ lingshu-skill 6.41.80\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  lingshu-skill@6.41.80\nDone in 910ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-ZOxm7q/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ lingshu-skill 6.41.83\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  lingshu-skill@6.41.83\nDone in 1s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-6q77BW/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-26T18:10:52.112Z",
-      "durationMs": 61004,
+      "startedAt": "2026-12-27T16:19:38.068Z",
+      "durationMs": 61057,
       "ok": false,
       "exitCode": 0,
       "signal": null,
       "timedOut": true,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:46397/?token=o0imttlLHE0cAbo51iYld_2jL2HOdDlGJ3pbosrAYQc\n",
+      "stdout": "dsh web: http://127.0.0.1:41725/?token=OagHbBduZNWZGyFcXDzmM8RxjLuk-zlBVYNn9wqECyE\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1444,7 +1444,7 @@
               "disabled": false
             },
             {
-              "id": "e0f5a7f5",
+              "id": "351f17dd",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2476,7 +2476,7 @@
               "state": 2
             },
             {
-              "id": "e0f5a7f5",
+              "id": "351f17dd",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2499,8 +2499,8 @@
   "subjects": [
     {
       "name": "lingshu-skill",
-      "version": "6.41.80",
-      "integrity": "sha512-IYx2PQVv7hEFRXZms7yuuL1ee30FDScAs1hHxDhcbY2D+sJ1VfNKfP0xo39q3hFVJ/JdX9i6gTPwGh3KJfOhSQ==",
+      "version": "6.41.83",
+      "integrity": "sha512-XXl7mChWmodyFlpt7qea08ovFx53/TAsVyfXcwy2N6HzDmLT8pEQonGFlXL4ilD+pWe46//t3hEg4fGDKvlDOw==",
       "resolution": "registry"
     }
   ],
@@ -2523,7 +2523,7 @@
   "failure": {
     "stage": "runtime",
     "kind": "shutdown-hang",
-    "detail": "dsh web: http://127.0.0.1:46397/?token=o0imttlLHE0cAbo51iYld_2jL2HOdDlGJ3pbosrAYQc"
+    "detail": "dsh web: http://127.0.0.1:41725/?token=OagHbBduZNWZGyFcXDzmM8RxjLuk-zlBVYNn9wqECyE"
   },
   "level": "V2",
   "declared": true,
@@ -2536,7 +2536,7 @@
         "disabled": false
       },
       {
-        "id": "e0f5a7f5",
+        "id": "351f17dd",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

@@ -1,49 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T18:12:24.871Z",
+  "generatedAt": "2026-12-27T16:17:06.908Z",
   "hostVersion": "0.4.0-rc.1",
-  "plugin": "@smalltailqwq/dsh-client-ui-skin-maid-atelier@0.3.0-rc.4",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-wftoBy",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-wftoBy/home",
+  "plugin": "@smalltailqwq/dsh-client-ui-skin-maid-atelier@0.4.0-rc.1",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-90JdUV",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-90JdUV/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
-      "name": "allow-version",
-      "startedAt": "2026-12-26T18:12:25.332Z",
-      "durationMs": 150,
-      "ok": true,
-      "exitCode": 0,
-      "signal": null,
-      "timedOut": false,
-      "orphaned": false,
-      "stdout": "dsh: allowed @smalltailqwq/dsh-client-ui-skin-maid-atelier@0.3.0-rc.4 for DSH 0.4.0-rc.1\n",
-      "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
-      "truncated": false
-    },
-    {
       "name": "install",
-      "startedAt": "2026-12-26T18:12:25.483Z",
-      "durationMs": 2021,
+      "startedAt": "2026-12-27T16:17:07.386Z",
+      "durationMs": 2238,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @smalltailqwq/dsh-client-ui-skin-maid-atelier 0.3.0-rc.4\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 901ms using pnpm v11.7.0\n",
-      "stderr": "",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @smalltailqwq/dsh-client-ui-skin-maid-atelier 0.4.0-rc.1\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  @smalltailqwq/dsh-client-ui-skin-maid-atelier@0.4.0-rc.1\nDone in 1s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-90JdUV/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-26T18:12:27.506Z",
-      "durationMs": 2684,
+      "startedAt": "2026-12-27T16:17:09.627Z",
+      "durationMs": 2784,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:33153/?token=VmK8bBdRchQxJH6cFGHKFhkw61xYPtKwlNQEtiA8w2I\n",
+      "stdout": "dsh web: http://127.0.0.1:41803/?token=PuSh6LiBsYkEqgmtd9CbJhGpYyjAV_p_5kY0UHIkVak\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1499,7 +1486,7 @@
               "disabled": false
             },
             {
-              "id": "0b2e462b",
+              "id": "952dd624",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2576,7 +2563,7 @@
               "state": 2
             },
             {
-              "id": "0b2e462b",
+              "id": "952dd624",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2599,8 +2586,8 @@
   "subjects": [
     {
       "name": "@smalltailqwq/dsh-client-ui-skin-maid-atelier",
-      "version": "0.3.0-rc.4",
-      "integrity": "sha512-zEYosoM8E9AHVVoiQRftHXMsFTj35GNzL6cYmCS9DjwFeLCTLS7k/nu0F4VrSsde5L1m2EHgIocwZ3C5wpLteA==",
+      "version": "0.4.0-rc.1",
+      "integrity": "sha512-AunK2PuI6x06aa1mQ7ornIR8Jk5qIyKN0EEbp1k58ZRLavxy+nDbpIIIOm7uZzgkogLRMcZgVwEQcEYr6M83eQ==",
       "resolution": "registry"
     }
   ],
@@ -2620,8 +2607,8 @@
   "hostBundles": [
     "@deepseek-ai/dsh-web-app"
   ],
-  "level": null,
-  "declared": false,
+  "level": "V3",
+  "declared": true,
   "footprintDelta": {
     "entries": [
       {
@@ -2631,7 +2618,7 @@
         "disabled": false
       },
       {
-        "id": "0b2e462b",
+        "id": "952dd624",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
@@ -2640,10 +2627,5 @@
     "tools": [],
     "toolsUnavailable": false,
     "baseline": "host"
-  },
-  "bypassed": true,
-  "bypass": {
-    "level": "V3",
-    "failure": null
   }
 }
