@@ -1,42 +1,55 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T16:18:31.780Z",
-  "hostVersion": "0.3.0-rc.5",
-  "plugin": "@dougen/dsh-deepseek-usage@0.24.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-QJhB6O",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-QJhB6O/home",
+  "generatedAt": "2026-12-28T12:25:24.860Z",
+  "hostVersion": "0.4.0-rc.1",
+  "plugin": "@soffits/dsh-telegram-bot@0.26.1",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-fVRuni",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-fVRuni/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
-      "name": "install",
-      "startedAt": "2026-12-27T16:18:32.181Z",
-      "durationMs": 1543,
+      "name": "allow-version",
+      "startedAt": "2026-12-28T12:25:25.314Z",
+      "durationMs": 130,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @dougen/dsh-deepseek-usage 0.24.0\n\nPackages: +2\n++\nProgress: resolved 2, reused 0, downloaded 2, added 2, done\nDone in 763ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-QJhB6O/home/profiles/health-smoke\n",
+      "stdout": "dsh: allowed @soffits/dsh-telegram-bot@0.26.1 for DSH 0.4.0-rc.1\n",
+      "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
+      "truncated": false
+    },
+    {
+      "name": "install",
+      "startedAt": "2026-12-28T12:25:25.444Z",
+      "durationMs": 2264,
+      "ok": true,
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "orphaned": false,
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @soffits/dsh-telegram-bot 0.26.1\n\nPackages: +55\n+++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 55, reused 0, downloaded 55, added 55, done\nDone in 1.6s using pnpm v11.7.0\n",
+      "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-27T16:18:33.725Z",
-      "durationMs": 2499,
+      "startedAt": "2026-12-28T12:25:27.725Z",
+      "durationMs": 2664,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:41179/?token=PJ_Tqdt-JFWeS_SYgRu_9vr0yqXy6GtKW1IoVRlJyls\n",
+      "stdout": "dsh web: http://127.0.0.1:38259/?token=Z0aPkmNYdYmGS_fCaNw8lb9gm-VwonK5OcEoOfu6fLE\n",
       "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.1",
+        "hostCordis": "4.3.0",
         "footprint": {
           "entries": [
             {
@@ -120,6 +133,36 @@
             {
               "id": "session-title",
               "name": "@deepseek-ai/dsh-session-title",
+              "state": 2,
+              "disabled": false
+            },
+            {
+              "id": "auxiliary-model",
+              "name": "@deepseek-ai/dsh-auxiliary-model",
+              "state": 2,
+              "disabled": false
+            },
+            {
+              "id": "auxiliary-model-session-title",
+              "name": "@deepseek-ai/dsh-auxiliary-model/slot",
+              "state": 2,
+              "disabled": false
+            },
+            {
+              "id": "auxiliary-model-timeline-report",
+              "name": "@deepseek-ai/dsh-auxiliary-model/slot",
+              "state": 2,
+              "disabled": false
+            },
+            {
+              "id": "auxiliary-model-translation",
+              "name": "@deepseek-ai/dsh-auxiliary-model/slot",
+              "state": 2,
+              "disabled": false
+            },
+            {
+              "id": "auxiliary-model-auto-review",
+              "name": "@deepseek-ai/dsh-auxiliary-model/slot",
               "state": 2,
               "disabled": false
             },
@@ -232,6 +275,12 @@
               "disabled": false
             },
             {
+              "id": "session-search-sqlite",
+              "name": "@deepseek-ai/dsh-session-search-sqlite",
+              "state": 2,
+              "disabled": false
+            },
+            {
               "id": "working-directory",
               "name": "@deepseek-ai/dsh-working-directory",
               "state": 2,
@@ -312,6 +361,12 @@
             {
               "id": "sandbox-policy",
               "name": "@deepseek-ai/dsh-sandbox-policy",
+              "state": 2,
+              "disabled": false
+            },
+            {
+              "id": "session-environment",
+              "name": "@deepseek-ai/dsh-session-environment",
               "state": 2,
               "disabled": false
             },
@@ -520,18 +575,6 @@
               "disabled": false
             },
             {
-              "id": "workflow-ptc",
-              "name": "@deepseek-ai/dsh-workflow-ptc",
-              "state": null,
-              "disabled": true
-            },
-            {
-              "id": "tool-workflow",
-              "name": "@deepseek-ai/dsh-tool-workflow",
-              "state": null,
-              "disabled": true
-            },
-            {
               "id": "timeout-policy",
               "name": "@deepseek-ai/dsh-tool-call-timeout-policy",
               "state": 2,
@@ -670,8 +713,8 @@
               "disabled": false
             },
             {
-              "id": "deepseek-usage",
-              "name": "@dougen/dsh-deepseek-usage",
+              "id": "telegram-bot",
+              "name": "@soffits/dsh-telegram-bot",
               "state": 2,
               "disabled": false
             },
@@ -1048,6 +1091,12 @@
               "disabled": false
             },
             {
+              "id": "ui-code-viewer",
+              "name": "@deepseek-ai/dsh-client-ui-code-viewer",
+              "state": 2,
+              "disabled": false
+            },
+            {
               "id": "ui-sidebar-documentpreview",
               "name": "@deepseek-ai/dsh-client-ui-sidebar-documentpreview",
               "state": 2,
@@ -1246,14 +1295,20 @@
               "disabled": false
             },
             {
-              "id": "ui-workflow-run",
-              "name": "@deepseek-ai/dsh-client-ui-workflow-run",
+              "id": "input-trigger",
+              "name": "@deepseek-ai/dsh-client-input-trigger",
               "state": 2,
               "disabled": false
             },
             {
               "id": "ui-input-trigger",
               "name": "@deepseek-ai/dsh-client-ui-input-trigger",
+              "state": 2,
+              "disabled": false
+            },
+            {
+              "id": "client-commands",
+              "name": "@deepseek-ai/dsh-client-commands",
               "state": 2,
               "disabled": false
             },
@@ -1444,7 +1499,7 @@
               "disabled": false
             },
             {
-              "id": "65068c7b",
+              "id": "958549f7",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1454,13 +1509,15 @@
             "team_task_create",
             "team_task_get",
             "team_task_list",
-            "team_task_update"
+            "team_task_update",
+            "telegram_send",
+            "telegram_sticker"
           ],
           "toolsUnavailable": false
         },
         "hostContract": {
-          "checked": 201,
-          "active": 201
+          "checked": 210,
+          "active": 210
         },
         "assertions": {
           "bootOnly": true,
@@ -1528,6 +1585,31 @@
             {
               "id": "session-title",
               "name": "@deepseek-ai/dsh-session-title",
+              "state": 2
+            },
+            {
+              "id": "auxiliary-model",
+              "name": "@deepseek-ai/dsh-auxiliary-model",
+              "state": 2
+            },
+            {
+              "id": "auxiliary-model-session-title",
+              "name": "@deepseek-ai/dsh-auxiliary-model/slot",
+              "state": 2
+            },
+            {
+              "id": "auxiliary-model-timeline-report",
+              "name": "@deepseek-ai/dsh-auxiliary-model/slot",
+              "state": 2
+            },
+            {
+              "id": "auxiliary-model-translation",
+              "name": "@deepseek-ai/dsh-auxiliary-model/slot",
+              "state": 2
+            },
+            {
+              "id": "auxiliary-model-auto-review",
+              "name": "@deepseek-ai/dsh-auxiliary-model/slot",
               "state": 2
             },
             {
@@ -1621,6 +1703,11 @@
               "state": 2
             },
             {
+              "id": "session-search-sqlite",
+              "name": "@deepseek-ai/dsh-session-search-sqlite",
+              "state": 2
+            },
+            {
               "id": "working-directory",
               "name": "@deepseek-ai/dsh-working-directory",
               "state": 2
@@ -1683,6 +1770,11 @@
             {
               "id": "sandbox-policy",
               "name": "@deepseek-ai/dsh-sandbox-policy",
+              "state": 2
+            },
+            {
+              "id": "session-environment",
+              "name": "@deepseek-ai/dsh-session-environment",
               "state": 2
             },
             {
@@ -1861,8 +1953,8 @@
               "state": 2
             },
             {
-              "id": "deepseek-usage",
-              "name": "@dougen/dsh-deepseek-usage",
+              "id": "telegram-bot",
+              "name": "@soffits/dsh-telegram-bot",
               "state": 2
             },
             {
@@ -2156,6 +2248,11 @@
               "state": 2
             },
             {
+              "id": "ui-code-viewer",
+              "name": "@deepseek-ai/dsh-client-ui-code-viewer",
+              "state": 2
+            },
+            {
               "id": "ui-sidebar-documentpreview",
               "name": "@deepseek-ai/dsh-client-ui-sidebar-documentpreview",
               "state": 2
@@ -2316,13 +2413,18 @@
               "state": 2
             },
             {
-              "id": "ui-workflow-run",
-              "name": "@deepseek-ai/dsh-client-ui-workflow-run",
+              "id": "input-trigger",
+              "name": "@deepseek-ai/dsh-client-input-trigger",
               "state": 2
             },
             {
               "id": "ui-input-trigger",
               "name": "@deepseek-ai/dsh-client-ui-input-trigger",
+              "state": 2
+            },
+            {
+              "id": "client-commands",
+              "name": "@deepseek-ai/dsh-client-commands",
               "state": 2
             },
             {
@@ -2476,7 +2578,7 @@
               "state": 2
             },
             {
-              "id": "65068c7b",
+              "id": "958549f7",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2494,13 +2596,13 @@
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.1"
+    "cordis": "4.3.0"
   },
   "subjects": [
     {
-      "name": "@dougen/dsh-deepseek-usage",
-      "version": "0.24.0",
-      "integrity": "sha512-H9rLTg/k4qFUNiMkt1X9jrqjtSOnRA8dBysRbx5Kf+j15S9Kgjt45j0tE8+BeSrCHDvYm93aFNVhzzD3vGAq8Q==",
+      "name": "@soffits/dsh-telegram-bot",
+      "version": "0.26.1",
+      "integrity": "sha512-Rilgf2dvk04kxbFTovRkT520eFYPH+ZbmCsOB7lxsAHNjGte+0RM4UHeAMSEjljiEDethf7P2nifanGYDmu9Sg==",
       "resolution": "registry"
     }
   ],
@@ -2520,25 +2622,33 @@
   "hostBundles": [
     "@deepseek-ai/dsh-web-app"
   ],
-  "level": "V3",
-  "declared": true,
+  "level": null,
+  "declared": false,
   "footprintDelta": {
     "entries": [
       {
-        "id": "deepseek-usage",
-        "name": "@dougen/dsh-deepseek-usage",
+        "id": "telegram-bot",
+        "name": "@soffits/dsh-telegram-bot",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "65068c7b",
+        "id": "958549f7",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
-    "tools": [],
+    "tools": [
+      "telegram_send",
+      "telegram_sticker"
+    ],
     "toolsUnavailable": false,
     "baseline": "host"
+  },
+  "bypassed": true,
+  "bypass": {
+    "level": "V3",
+    "failure": null
   }
 }

@@ -1,49 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T16:17:31.658Z",
+  "generatedAt": "2026-12-28T12:25:29.810Z",
   "hostVersion": "0.4.0-rc.1",
-  "plugin": "dsh-mnemon@1.0.7",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Ul8X6Q",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Ul8X6Q/home",
+  "plugin": "dsh-mnemon@1.0.8",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-w9lBIU",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-w9lBIU/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
-      "name": "allow-version",
-      "startedAt": "2026-12-27T16:17:32.072Z",
-      "durationMs": 147,
-      "ok": true,
-      "exitCode": 0,
-      "signal": null,
-      "timedOut": false,
-      "orphaned": false,
-      "stdout": "dsh: allowed dsh-mnemon@1.0.7 for DSH 0.4.0-rc.1\n",
-      "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
-      "truncated": false
-    },
-    {
       "name": "install",
-      "startedAt": "2026-12-27T16:17:32.219Z",
-      "durationMs": 2232,
+      "startedAt": "2026-12-28T12:25:30.118Z",
+      "durationMs": 1659,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-mnemon 1.0.7\n\nPackages: +27\n+++++++++++++++++++++++++++\nProgress: resolved 27, reused 3, downloaded 24, added 27, done\nAdded 2 entries to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-mnemon-source-memory-spaces@0.5.46\n  dsh-mnemon@1.0.7\nDone in 1.3s using pnpm v11.7.0\n",
-      "stderr": "",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-mnemon 1.0.8\n\nPackages: +27\n+++++++++++++++++++++++++++\nProgress: resolved 27, reused 0, downloaded 27, added 27, done\nAdded 3 entries to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-mnemon-provider-byterover@0.5.15\n  dsh-mnemon-source-runtime@0.5.32\n  dsh-mnemon@1.0.8\nDone in 1s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-w9lBIU/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-27T16:17:34.468Z",
-      "durationMs": 3838,
+      "startedAt": "2026-12-28T12:25:31.787Z",
+      "durationMs": 2498,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:44967/?token=3cwpfDVb7fZdwoXVpoP0QGGQOIg0oBtKyWnKYr-fuJk\n",
+      "stdout": "dsh web: http://127.0.0.1:39167/?token=3STXBqwN2wGp4hA2C9QM3UfZHhZZ0_SQjMkCR4ckg6A\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -52,12 +39,6 @@
         "hostCordis": "4.3.0",
         "footprint": {
           "entries": [
-            {
-              "id": "81838118",
-              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-              "state": 2,
-              "disabled": false
-            },
             {
               "id": "include",
               "name": "cordis:include",
@@ -1575,6 +1556,12 @@
               "name": "dsh-mneko",
               "state": null,
               "disabled": true
+            },
+            {
+              "id": "2f0ba708",
+              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+              "state": 2,
+              "disabled": false
             }
           ],
           "tools": [
@@ -1609,11 +1596,6 @@
         "assertions": {
           "bootOnly": true,
           "activeEntries": [
-            {
-              "id": "81838118",
-              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-              "state": 2
-            },
             {
               "id": "include",
               "name": "cordis:include",
@@ -2698,6 +2680,11 @@
               "id": "mnemon-strategy-default-three-tier",
               "name": "dsh-mnemon-strategy-default-three-tier",
               "state": 2
+            },
+            {
+              "id": "2f0ba708",
+              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+              "state": 2
             }
           ]
         }
@@ -2718,8 +2705,8 @@
   "subjects": [
     {
       "name": "dsh-mnemon",
-      "version": "1.0.7",
-      "integrity": "sha512-NQgXwre2x8Cc4I95nlpZ90l/mang5Q5870hifIZIBNYjoF9XMfN19PiHGiT7Q6fZRWX3vwKH7IQ+cv98tJ26Xw==",
+      "version": "1.0.8",
+      "integrity": "sha512-eu9FXvzIG92oYuGjCFXJ9ll6QxNYxLgTcWkyPme5h8+ax+m+adjeR61FBUQ/xvQt+xKHCy6eHgoDgcoRVinrEw==",
       "resolution": "registry"
     }
   ],
@@ -2739,16 +2726,10 @@
   "hostBundles": [
     "@deepseek-ai/dsh-web-app"
   ],
-  "level": null,
-  "declared": false,
+  "level": "V3",
+  "declared": true,
   "footprintDelta": {
     "entries": [
-      {
-        "id": "81838118",
-        "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-        "state": 2,
-        "disabled": false
-      },
       {
         "id": "mnemon-bundle",
         "name": "dsh-mnemon/bundle",
@@ -2826,6 +2807,12 @@
         "name": "dsh-mneko",
         "state": null,
         "disabled": true
+      },
+      {
+        "id": "2f0ba708",
+        "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+        "state": 2,
+        "disabled": false
       }
     ],
     "tools": [
@@ -2849,10 +2836,5 @@
     ],
     "toolsUnavailable": false,
     "baseline": "host"
-  },
-  "bypassed": true,
-  "bypass": {
-    "level": "V3",
-    "failure": null
   }
 }

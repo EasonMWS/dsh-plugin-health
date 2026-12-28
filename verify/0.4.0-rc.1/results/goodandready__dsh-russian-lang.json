@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T18:12:31.255Z",
+  "generatedAt": "2026-12-28T12:25:15.086Z",
   "hostVersion": "0.4.0-rc.1",
-  "plugin": "@goodandready/dsh-russian-lang@0.4.71",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-SYzvd8",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-SYzvd8/home",
+  "plugin": "@goodandready/dsh-russian-lang@0.5.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-TcMizc",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-TcMizc/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-26T18:12:31.679Z",
-      "durationMs": 1869,
+      "startedAt": "2026-12-28T12:25:15.571Z",
+      "durationMs": 1718,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @goodandready/dsh-russian-lang 0.4.71\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  @goodandready/dsh-russian-lang@0.4.71\nDone in 1s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-SYzvd8/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @goodandready/dsh-russian-lang 0.5.0\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 972ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-TcMizc/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-26T18:12:33.553Z",
-      "durationMs": 3223,
+      "startedAt": "2026-12-28T12:25:17.299Z",
+      "durationMs": 2665,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:42343/?token=Gw0fLPeG_SEYIWo-CehD2a41D4dPnzi_ACGna2TXsOc\n",
+      "stdout": "dsh web: http://127.0.0.1:40429/?token=H0xbJYnV2-FwN5J9pfvAa9KR1BUqtKtWuvuQTDgdASk\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -39,6 +39,12 @@
         "hostCordis": "4.3.0",
         "footprint": {
           "entries": [
+            {
+              "id": "65126112",
+              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+              "state": 2,
+              "disabled": false
+            },
             {
               "id": "include",
               "name": "cordis:include",
@@ -1484,12 +1490,6 @@
               "name": "@deepseek-ai/dsh-agent-preset",
               "state": 2,
               "disabled": false
-            },
-            {
-              "id": "77c0ffca",
-              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-              "state": 2,
-              "disabled": false
             }
           ],
           "tools": [
@@ -1507,6 +1507,11 @@
         "assertions": {
           "bootOnly": true,
           "activeEntries": [
+            {
+              "id": "65126112",
+              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+              "state": 2
+            },
             {
               "id": "include",
               "name": "cordis:include",
@@ -2561,11 +2566,6 @@
               "id": "preset-cordis",
               "name": "@deepseek-ai/dsh-agent-preset",
               "state": 2
-            },
-            {
-              "id": "77c0ffca",
-              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-              "state": 2
             }
           ]
         }
@@ -2586,8 +2586,8 @@
   "subjects": [
     {
       "name": "@goodandready/dsh-russian-lang",
-      "version": "0.4.71",
-      "integrity": "sha512-s+Rbk4AShKsQI7MVdCXo9XopRwZAe81o+dZJ7WvLZGKWzIqhrfeaOzodHOZdmb3xwlFgXCulWWn9sHYU6KTDQg==",
+      "version": "0.5.0",
+      "integrity": "sha512-eCclJj7AdNqcs3x0kmDPg/VsJ1VV6hjdzgWhEFTQo9sshWMVn404LTay12+my844BFoLXqyZSgZtv2omk5Wlsw==",
       "resolution": "registry"
     }
   ],
@@ -2612,14 +2612,14 @@
   "footprintDelta": {
     "entries": [
       {
-        "id": "dsh-russian-lang",
-        "name": "@goodandready/dsh-russian-lang",
+        "id": "65126112",
+        "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "77c0ffca",
-        "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+        "id": "dsh-russian-lang",
+        "name": "@goodandready/dsh-russian-lang",
         "state": 2,
         "disabled": false
       }

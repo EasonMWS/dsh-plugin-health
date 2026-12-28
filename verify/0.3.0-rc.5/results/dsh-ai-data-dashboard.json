@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T16:19:00.958Z",
+  "generatedAt": "2026-12-28T12:26:31.129Z",
   "hostVersion": "0.3.0-rc.5",
-  "plugin": "dsh-session-menu@0.3.1",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-labzOz",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-labzOz/home",
+  "plugin": "dsh-ai-data-dashboard@1.3.12",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-iRF3uV",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-iRF3uV/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-27T16:19:01.358Z",
-      "durationMs": 1477,
+      "startedAt": "2026-12-28T12:26:31.494Z",
+      "durationMs": 1393,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-session-menu 0.3.1\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 671ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-labzOz/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-ai-data-dashboard 1.3.12\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 675ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-iRF3uV/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-27T16:19:02.836Z",
-      "durationMs": 2979,
+      "startedAt": "2026-12-28T12:26:32.889Z",
+      "durationMs": 3049,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:46807/?token=0NpCO4-7ZMu1VijwwRC7ZGlKUKKzH844E-1QZQ9rhpc\n",
+      "stdout": "dsh web: http://127.0.0.1:35423/?token=BvjkYDlIJI7--Z3A1qVYP3HvEYoKMUVLMTHmb2DEwpQ\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -670,8 +670,8 @@
               "disabled": false
             },
             {
-              "id": "dsh-session-menu",
-              "name": "dsh-session-menu",
+              "id": "ai-dashboard",
+              "name": "dsh-ai-data-dashboard",
               "state": 2,
               "disabled": false
             },
@@ -1444,13 +1444,35 @@
               "disabled": false
             },
             {
-              "id": "32cf0ba4",
+              "id": "cdb27068",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
           "tools": [
+            "data_connection_create",
+            "data_connection_delete",
+            "data_connection_detail",
+            "data_connection_engines",
+            "data_connection_list",
+            "data_connection_update",
+            "data_connection_verify",
+            "data_database_list",
+            "data_table_list",
+            "html_dashboard_fetch_artifact",
+            "html_dashboard_generate",
+            "html_dashboard_oauth_login",
+            "html_dashboard_oauth_login_wait",
+            "html_dashboard_poll",
+            "html_dashboard_set_token",
+            "knowledge_item_create",
+            "knowledge_item_list",
+            "semantic_repo_create",
+            "semantic_repo_delete",
+            "semantic_repo_detail",
+            "semantic_repo_list",
+            "semantic_repo_update",
             "team_task_create",
             "team_task_get",
             "team_task_list",
@@ -1861,8 +1883,8 @@
               "state": 2
             },
             {
-              "id": "dsh-session-menu",
-              "name": "dsh-session-menu",
+              "id": "ai-dashboard",
+              "name": "dsh-ai-data-dashboard",
               "state": 2
             },
             {
@@ -2476,7 +2498,7 @@
               "state": 2
             },
             {
-              "id": "32cf0ba4",
+              "id": "cdb27068",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2498,9 +2520,9 @@
   },
   "subjects": [
     {
-      "name": "dsh-session-menu",
-      "version": "0.3.1",
-      "integrity": "sha512-8uril4cpo8WUbPjg4mZrXlD7IO1f0J8ZeMG4tQy7/Qn9xljoWPXTE4DU4GBct6l92fP48HL3dFbWFoZAEEKHow==",
+      "name": "dsh-ai-data-dashboard",
+      "version": "1.3.12",
+      "integrity": "sha512-agKElSbHGHTS6uKqTgmYcWVdWkcPRMUMSDj+xy+6x8+NW8veM10S/slXTJ1HimXswSvPLXBwTOgnIYXNOdDB8A==",
       "resolution": "registry"
     }
   ],
@@ -2525,19 +2547,42 @@
   "footprintDelta": {
     "entries": [
       {
-        "id": "dsh-session-menu",
-        "name": "dsh-session-menu",
+        "id": "ai-dashboard",
+        "name": "dsh-ai-data-dashboard",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "32cf0ba4",
+        "id": "cdb27068",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
-    "tools": [],
+    "tools": [
+      "data_connection_create",
+      "data_connection_delete",
+      "data_connection_detail",
+      "data_connection_engines",
+      "data_connection_list",
+      "data_connection_update",
+      "data_connection_verify",
+      "data_database_list",
+      "data_table_list",
+      "html_dashboard_fetch_artifact",
+      "html_dashboard_generate",
+      "html_dashboard_oauth_login",
+      "html_dashboard_oauth_login_wait",
+      "html_dashboard_poll",
+      "html_dashboard_set_token",
+      "knowledge_item_create",
+      "knowledge_item_list",
+      "semantic_repo_create",
+      "semantic_repo_delete",
+      "semantic_repo_detail",
+      "semantic_repo_list",
+      "semantic_repo_update"
+    ],
     "toolsUnavailable": false,
     "baseline": "host"
   }

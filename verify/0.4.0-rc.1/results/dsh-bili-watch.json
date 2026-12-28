@@ -1,36 +1,49 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T16:17:09.667Z",
+  "generatedAt": "2026-12-28T12:25:19.385Z",
   "hostVersion": "0.4.0-rc.1",
-  "plugin": "@changfenhuang/dsh-annotation@1.4.11",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-K8a3AE",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-K8a3AE/home",
+  "plugin": "dsh-bili-watch@0.5.1",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-O0oT66",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-O0oT66/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
-      "name": "install",
-      "startedAt": "2026-12-27T16:17:10.302Z",
-      "durationMs": 2121,
+      "name": "allow-version",
+      "startedAt": "2026-12-28T12:25:19.720Z",
+      "durationMs": 118,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @changfenhuang/dsh-annotation 1.4.11\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 1.1s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-K8a3AE/home/profiles/health-smoke\n",
+      "stdout": "dsh: allowed dsh-bili-watch@0.5.1 for DSH 0.4.0-rc.1\n",
+      "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
+      "truncated": false
+    },
+    {
+      "name": "install",
+      "startedAt": "2026-12-28T12:25:19.841Z",
+      "durationMs": 1588,
+      "ok": true,
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "orphaned": false,
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-bili-watch 0.5.1\n\nPackages: +30\n++++++++++++++++++++++++++++++\nProgress: resolved 30, reused 10, downloaded 20, added 30, done\nDone in 964ms using pnpm v11.7.0\n",
+      "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-27T16:17:12.434Z",
-      "durationMs": 3862,
+      "startedAt": "2026-12-28T12:25:21.434Z",
+      "durationMs": 2478,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:38463/?token=S3ogXIzxkAY2VlwHO-w4nLbl1vtbjL2KGTiFyMpdUkE\n",
+      "stdout": "dsh web: http://127.0.0.1:39335/?token=sRIzPwnjUIZiNDqXqm3Ps4Vcv9KPp3AlHVM_DoQJ9Uo\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -700,8 +713,8 @@
               "disabled": false
             },
             {
-              "id": "dsh-annotation",
-              "name": "@changfenhuang/dsh-annotation",
+              "id": "dsh-bili-watch",
+              "name": "dsh-bili-watch",
               "state": 2,
               "disabled": false
             },
@@ -1486,13 +1499,14 @@
               "disabled": false
             },
             {
-              "id": "1732228e",
+              "id": "7a9be618",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
           "tools": [
+            "bili_watch",
             "team_task_create",
             "team_task_get",
             "team_task_list",
@@ -1938,8 +1952,8 @@
               "state": 2
             },
             {
-              "id": "dsh-annotation",
-              "name": "@changfenhuang/dsh-annotation",
+              "id": "dsh-bili-watch",
+              "name": "dsh-bili-watch",
               "state": 2
             },
             {
@@ -2563,7 +2577,7 @@
               "state": 2
             },
             {
-              "id": "1732228e",
+              "id": "7a9be618",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2585,9 +2599,9 @@
   },
   "subjects": [
     {
-      "name": "@changfenhuang/dsh-annotation",
-      "version": "1.4.11",
-      "integrity": "sha512-z3uijVz6y/SHj7c/THvqcxWNwF+Y/QV+jhWVDGFPonYi7Cq25yYldVjZvSWiZGKqDnMxZrrl2PIMZDTpoANrTg==",
+      "name": "dsh-bili-watch",
+      "version": "0.5.1",
+      "integrity": "sha512-oBQU8Y87M2ZtcwAVkjBSNTZTotsq+lC+FPe5pSGS0WfxO4P9F3abw83lwQ4Vof/ba01RONW4Ls4O4ANyuPbcqQ==",
       "resolution": "registry"
     }
   ],
@@ -2607,25 +2621,32 @@
   "hostBundles": [
     "@deepseek-ai/dsh-web-app"
   ],
-  "level": "V3",
-  "declared": true,
+  "level": null,
+  "declared": false,
   "footprintDelta": {
     "entries": [
       {
-        "id": "dsh-annotation",
-        "name": "@changfenhuang/dsh-annotation",
+        "id": "dsh-bili-watch",
+        "name": "dsh-bili-watch",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "1732228e",
+        "id": "7a9be618",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
-    "tools": [],
+    "tools": [
+      "bili_watch"
+    ],
     "toolsUnavailable": false,
     "baseline": "host"
+  },
+  "bypassed": true,
+  "bypass": {
+    "level": "V3",
+    "failure": null
   }
 }

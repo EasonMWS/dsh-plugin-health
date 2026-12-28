@@ -1,49 +1,49 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T16:17:39.131Z",
+  "generatedAt": "2026-12-28T12:25:28.426Z",
   "hostVersion": "0.4.0-rc.1",
-  "plugin": "misakanet@3.44.1",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-8ve0rV",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-8ve0rV/home",
+  "plugin": "misakanet@3.46.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-GKtOLR",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-GKtOLR/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-12-27T16:17:39.603Z",
-      "durationMs": 198,
+      "startedAt": "2026-12-28T12:25:28.718Z",
+      "durationMs": 107,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed misakanet@3.44.1 for DSH 0.4.0-rc.1\n",
+      "stdout": "dsh: allowed misakanet@3.46.0 for DSH 0.4.0-rc.1\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-12-27T16:17:39.801Z",
-      "durationMs": 1710,
+      "startedAt": "2026-12-28T12:25:28.825Z",
+      "durationMs": 1144,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ misakanet 3.44.1\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  misakanet@3.44.1\nDone in 823ms using pnpm v11.7.0\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ misakanet 3.46.0\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  misakanet@3.46.0\nDone in 591ms using pnpm v11.7.0\n",
       "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-27T16:17:41.515Z",
-      "durationMs": 3552,
+      "startedAt": "2026-12-28T12:25:29.970Z",
+      "durationMs": 2491,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:40481/?token=4uTVVr9T2EzjnUaTHKir2fPhht3kBFP-Z6toMeShOJc\n",
+      "stdout": "dsh web: http://127.0.0.1:44531/?token=FVH9dUn87whBF8l9XW8qfSR_b1DXScITjm1CvuJl5FI\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1499,7 +1499,7 @@
               "disabled": false
             },
             {
-              "id": "362e79b9",
+              "id": "b05169f6",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2579,7 +2579,7 @@
               "state": 2
             },
             {
-              "id": "362e79b9",
+              "id": "b05169f6",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2602,8 +2602,8 @@
   "subjects": [
     {
       "name": "misakanet",
-      "version": "3.44.1",
-      "integrity": "sha512-VchqfUH86NnmVyNhVAlgA5DWK0eJdEAhvJPsp0ts5vxQNfMaK8nvzQvtP1cbM4lQEthXoTrage51g7t7bk6oeg==",
+      "version": "3.46.0",
+      "integrity": "sha512-AVBFRh9q40mnWxKKCKKMgrJfKYpDMb9mLyvSW0/OwbQnKBkFdV5nhah6kvfuOiHeRyIusFpcSyfQld5f/L59zQ==",
       "resolution": "registry"
     }
   ],
@@ -2634,7 +2634,7 @@
         "disabled": false
       },
       {
-        "id": "362e79b9",
+        "id": "b05169f6",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

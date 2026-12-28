@@ -1,49 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T16:16:57.288Z",
+  "generatedAt": "2026-12-28T12:25:19.181Z",
   "hostVersion": "0.4.0-rc.1",
-  "plugin": "@dougen/dsh-deepseek-usage@0.24.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-l5DYNB",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-l5DYNB/home",
+  "plugin": "dsh-zoom-ui@0.1.2",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-BFXBcC",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-BFXBcC/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
-      "name": "allow-version",
-      "startedAt": "2026-12-27T16:16:57.845Z",
-      "durationMs": 215,
-      "ok": true,
-      "exitCode": 0,
-      "signal": null,
-      "timedOut": false,
-      "orphaned": false,
-      "stdout": "dsh: allowed @dougen/dsh-deepseek-usage@0.24.0 for DSH 0.4.0-rc.1\n",
-      "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
-      "truncated": false
-    },
-    {
       "name": "install",
-      "startedAt": "2026-12-27T16:16:58.060Z",
-      "durationMs": 2006,
+      "startedAt": "2026-12-28T12:25:19.444Z",
+      "durationMs": 1156,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @dougen/dsh-deepseek-usage 0.24.0\n\nPackages: +2\n++\nProgress: resolved 2, reused 0, downloaded 2, added 2, done\nDone in 1s using pnpm v11.7.0\n",
-      "stderr": "",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-zoom-ui 0.1.2\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 618ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-BFXBcC/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-27T16:17:00.068Z",
-      "durationMs": 3674,
+      "startedAt": "2026-12-28T12:25:20.605Z",
+      "durationMs": 2336,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:46451/?token=23TpCXJj1Kx-6GXyUomErlsdUDOMwK4x2ln6Q4rGjxk\n",
+      "stdout": "dsh web: http://127.0.0.1:37567/?token=4FL0viRAA3NgKBu-xm-T_wXtnHUfG-h_QI2slj0AaWk\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -713,8 +700,8 @@
               "disabled": false
             },
             {
-              "id": "deepseek-usage",
-              "name": "@dougen/dsh-deepseek-usage",
+              "id": "dsh-zoom-ui",
+              "name": "dsh-zoom-ui",
               "state": 2,
               "disabled": false
             },
@@ -1499,7 +1486,7 @@
               "disabled": false
             },
             {
-              "id": "093e4893",
+              "id": "8ce21687",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1951,8 +1938,8 @@
               "state": 2
             },
             {
-              "id": "deepseek-usage",
-              "name": "@dougen/dsh-deepseek-usage",
+              "id": "dsh-zoom-ui",
+              "name": "dsh-zoom-ui",
               "state": 2
             },
             {
@@ -2576,7 +2563,7 @@
               "state": 2
             },
             {
-              "id": "093e4893",
+              "id": "8ce21687",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2598,9 +2585,9 @@
   },
   "subjects": [
     {
-      "name": "@dougen/dsh-deepseek-usage",
-      "version": "0.24.0",
-      "integrity": "sha512-H9rLTg/k4qFUNiMkt1X9jrqjtSOnRA8dBysRbx5Kf+j15S9Kgjt45j0tE8+BeSrCHDvYm93aFNVhzzD3vGAq8Q==",
+      "name": "dsh-zoom-ui",
+      "version": "0.1.2",
+      "integrity": "sha512-J6Dc8P1gUgRwpHj5MHjliigY5lYrbv2Ks7NOYpD2acrAUQIAoSzvyGXyYXgBLLYFv8GHx7bwxyhZol+imY9pzg==",
       "resolution": "registry"
     }
   ],
@@ -2620,18 +2607,18 @@
   "hostBundles": [
     "@deepseek-ai/dsh-web-app"
   ],
-  "level": null,
-  "declared": false,
+  "level": "V3",
+  "declared": true,
   "footprintDelta": {
     "entries": [
       {
-        "id": "deepseek-usage",
-        "name": "@dougen/dsh-deepseek-usage",
+        "id": "dsh-zoom-ui",
+        "name": "dsh-zoom-ui",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "093e4893",
+        "id": "8ce21687",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
@@ -2640,10 +2627,5 @@
     "tools": [],
     "toolsUnavailable": false,
     "baseline": "host"
-  },
-  "bypassed": true,
-  "bypass": {
-    "level": "V3",
-    "failure": null
   }
 }

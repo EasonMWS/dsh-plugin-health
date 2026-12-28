@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T16:18:11.021Z",
-  "hostVersion": "0.3.0-rc.5",
-  "plugin": "dsh-feiyu-mood@0.9.8",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-C6KnHX",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-C6KnHX/home",
+  "generatedAt": "2026-12-28T12:25:30.441Z",
+  "hostVersion": "0.4.0-rc.1",
+  "plugin": "dsh-prompt-clarifier@0.3.7",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-kgYRYL",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-kgYRYL/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-27T16:18:11.269Z",
-      "durationMs": 1497,
+      "startedAt": "2026-12-28T12:25:30.774Z",
+      "durationMs": 1376,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-feiyu-mood 0.9.8\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 602ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-C6KnHX/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-prompt-clarifier 0.3.7\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 651ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-kgYRYL/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-27T16:18:12.767Z",
-      "durationMs": 1976,
+      "startedAt": "2026-12-28T12:25:32.152Z",
+      "durationMs": 2845,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:44385/?token=AOEuAAM2nsvbJtfEW5fRqPTnP17Jmz8r3yVw_FwzCQY\n",
+      "stdout": "dsh web: http://127.0.0.1:34725/?token=Iuht78XDKLOufsQ_SDdNu3fdXTdTL9AzNvACBFJnrJo\n",
       "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
         "stage": "complete",
-        "hostCordis": "4.2.1",
+        "hostCordis": "4.3.0",
         "footprint": {
           "entries": [
             {
@@ -120,6 +120,36 @@
             {
               "id": "session-title",
               "name": "@deepseek-ai/dsh-session-title",
+              "state": 2,
+              "disabled": false
+            },
+            {
+              "id": "auxiliary-model",
+              "name": "@deepseek-ai/dsh-auxiliary-model",
+              "state": 2,
+              "disabled": false
+            },
+            {
+              "id": "auxiliary-model-session-title",
+              "name": "@deepseek-ai/dsh-auxiliary-model/slot",
+              "state": 2,
+              "disabled": false
+            },
+            {
+              "id": "auxiliary-model-timeline-report",
+              "name": "@deepseek-ai/dsh-auxiliary-model/slot",
+              "state": 2,
+              "disabled": false
+            },
+            {
+              "id": "auxiliary-model-translation",
+              "name": "@deepseek-ai/dsh-auxiliary-model/slot",
+              "state": 2,
+              "disabled": false
+            },
+            {
+              "id": "auxiliary-model-auto-review",
+              "name": "@deepseek-ai/dsh-auxiliary-model/slot",
               "state": 2,
               "disabled": false
             },
@@ -232,6 +262,12 @@
               "disabled": false
             },
             {
+              "id": "session-search-sqlite",
+              "name": "@deepseek-ai/dsh-session-search-sqlite",
+              "state": 2,
+              "disabled": false
+            },
+            {
               "id": "working-directory",
               "name": "@deepseek-ai/dsh-working-directory",
               "state": 2,
@@ -312,6 +348,12 @@
             {
               "id": "sandbox-policy",
               "name": "@deepseek-ai/dsh-sandbox-policy",
+              "state": 2,
+              "disabled": false
+            },
+            {
+              "id": "session-environment",
+              "name": "@deepseek-ai/dsh-session-environment",
               "state": 2,
               "disabled": false
             },
@@ -520,18 +562,6 @@
               "disabled": false
             },
             {
-              "id": "workflow-ptc",
-              "name": "@deepseek-ai/dsh-workflow-ptc",
-              "state": null,
-              "disabled": true
-            },
-            {
-              "id": "tool-workflow",
-              "name": "@deepseek-ai/dsh-tool-workflow",
-              "state": null,
-              "disabled": true
-            },
-            {
               "id": "timeout-policy",
               "name": "@deepseek-ai/dsh-tool-call-timeout-policy",
               "state": 2,
@@ -670,8 +700,8 @@
               "disabled": false
             },
             {
-              "id": "mood",
-              "name": "dsh-feiyu-mood",
+              "id": "prompt-clarifier",
+              "name": "dsh-prompt-clarifier",
               "state": 2,
               "disabled": false
             },
@@ -1048,6 +1078,12 @@
               "disabled": false
             },
             {
+              "id": "ui-code-viewer",
+              "name": "@deepseek-ai/dsh-client-ui-code-viewer",
+              "state": 2,
+              "disabled": false
+            },
+            {
               "id": "ui-sidebar-documentpreview",
               "name": "@deepseek-ai/dsh-client-ui-sidebar-documentpreview",
               "state": 2,
@@ -1246,14 +1282,20 @@
               "disabled": false
             },
             {
-              "id": "ui-workflow-run",
-              "name": "@deepseek-ai/dsh-client-ui-workflow-run",
+              "id": "input-trigger",
+              "name": "@deepseek-ai/dsh-client-input-trigger",
               "state": 2,
               "disabled": false
             },
             {
               "id": "ui-input-trigger",
               "name": "@deepseek-ai/dsh-client-ui-input-trigger",
+              "state": 2,
+              "disabled": false
+            },
+            {
+              "id": "client-commands",
+              "name": "@deepseek-ai/dsh-client-commands",
               "state": 2,
               "disabled": false
             },
@@ -1444,13 +1486,14 @@
               "disabled": false
             },
             {
-              "id": "7561b484",
+              "id": "22b9c13f",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
           "tools": [
+            "prompt_clarifier_review",
             "team_task_create",
             "team_task_get",
             "team_task_list",
@@ -1459,8 +1502,8 @@
           "toolsUnavailable": false
         },
         "hostContract": {
-          "checked": 201,
-          "active": 201
+          "checked": 210,
+          "active": 210
         },
         "assertions": {
           "bootOnly": true,
@@ -1528,6 +1571,31 @@
             {
               "id": "session-title",
               "name": "@deepseek-ai/dsh-session-title",
+              "state": 2
+            },
+            {
+              "id": "auxiliary-model",
+              "name": "@deepseek-ai/dsh-auxiliary-model",
+              "state": 2
+            },
+            {
+              "id": "auxiliary-model-session-title",
+              "name": "@deepseek-ai/dsh-auxiliary-model/slot",
+              "state": 2
+            },
+            {
+              "id": "auxiliary-model-timeline-report",
+              "name": "@deepseek-ai/dsh-auxiliary-model/slot",
+              "state": 2
+            },
+            {
+              "id": "auxiliary-model-translation",
+              "name": "@deepseek-ai/dsh-auxiliary-model/slot",
+              "state": 2
+            },
+            {
+              "id": "auxiliary-model-auto-review",
+              "name": "@deepseek-ai/dsh-auxiliary-model/slot",
               "state": 2
             },
             {
@@ -1621,6 +1689,11 @@
               "state": 2
             },
             {
+              "id": "session-search-sqlite",
+              "name": "@deepseek-ai/dsh-session-search-sqlite",
+              "state": 2
+            },
+            {
               "id": "working-directory",
               "name": "@deepseek-ai/dsh-working-directory",
               "state": 2
@@ -1683,6 +1756,11 @@
             {
               "id": "sandbox-policy",
               "name": "@deepseek-ai/dsh-sandbox-policy",
+              "state": 2
+            },
+            {
+              "id": "session-environment",
+              "name": "@deepseek-ai/dsh-session-environment",
               "state": 2
             },
             {
@@ -1861,8 +1939,8 @@
               "state": 2
             },
             {
-              "id": "mood",
-              "name": "dsh-feiyu-mood",
+              "id": "prompt-clarifier",
+              "name": "dsh-prompt-clarifier",
               "state": 2
             },
             {
@@ -2156,6 +2234,11 @@
               "state": 2
             },
             {
+              "id": "ui-code-viewer",
+              "name": "@deepseek-ai/dsh-client-ui-code-viewer",
+              "state": 2
+            },
+            {
               "id": "ui-sidebar-documentpreview",
               "name": "@deepseek-ai/dsh-client-ui-sidebar-documentpreview",
               "state": 2
@@ -2316,13 +2399,18 @@
               "state": 2
             },
             {
-              "id": "ui-workflow-run",
-              "name": "@deepseek-ai/dsh-client-ui-workflow-run",
+              "id": "input-trigger",
+              "name": "@deepseek-ai/dsh-client-input-trigger",
               "state": 2
             },
             {
               "id": "ui-input-trigger",
               "name": "@deepseek-ai/dsh-client-ui-input-trigger",
+              "state": 2
+            },
+            {
+              "id": "client-commands",
+              "name": "@deepseek-ai/dsh-client-commands",
               "state": 2
             },
             {
@@ -2476,7 +2564,7 @@
               "state": 2
             },
             {
-              "id": "7561b484",
+              "id": "22b9c13f",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2494,13 +2582,13 @@
     "platform": "linux",
     "arch": "x64",
     "pnpm": "11.7.0",
-    "cordis": "4.2.1"
+    "cordis": "4.3.0"
   },
   "subjects": [
     {
-      "name": "dsh-feiyu-mood",
-      "version": "0.9.8",
-      "integrity": "sha512-HH4NO0FrBNhb416wLDaU0shzmIRNClmdKJHZc3tSbpbiaZbWaOwlp2R0ARRqGTeXZVAKA0T6cON6cmz5D0GEDg==",
+      "name": "dsh-prompt-clarifier",
+      "version": "0.3.7",
+      "integrity": "sha512-ffqZirHzr4Kll/B0dyAqpdGo1oAJWKM1NWZPNnkgw3a9d5tlSHKyN1+/cYcZ8khuO1HGQFZy7bvcW3jbRMBikw==",
       "resolution": "registry"
     }
   ],
@@ -2525,19 +2613,21 @@
   "footprintDelta": {
     "entries": [
       {
-        "id": "mood",
-        "name": "dsh-feiyu-mood",
+        "id": "prompt-clarifier",
+        "name": "dsh-prompt-clarifier",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "7561b484",
+        "id": "22b9c13f",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
-    "tools": [],
+    "tools": [
+      "prompt_clarifier_review"
+    ],
     "toolsUnavailable": false,
     "baseline": "host"
   }

@@ -1,37 +1,50 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T16:16:39.601Z",
+  "generatedAt": "2026-12-28T12:25:14.074Z",
   "hostVersion": "0.4.0-rc.1",
-  "plugin": "@aiwayds/dsh-tui-pi@3.7.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-mwpAwV",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-mwpAwV/home",
+  "plugin": "dsh-just-chat@0.1.8",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-iipBPo",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-iipBPo/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
-      "name": "install",
-      "startedAt": "2026-12-27T16:16:40.253Z",
-      "durationMs": 2170,
+      "name": "allow-version",
+      "startedAt": "2026-12-28T12:25:14.367Z",
+      "durationMs": 122,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ @aiwayds/dsh-tui-pi 3.7.0\n\nPackages: +16\n++++++++++++++++\nProgress: resolved 16, reused 0, downloaded 16, added 16, done\nAdded 10 entries to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  @aiwayds/dsh-ask-router@0.10.0\n  @aiwayds/dsh-dcp@0.21.0\n  @aiwayds/dsh-llm-proxy@0.11.0\n  @aiwayds/dsh-llm-stats@0.11.0\n  @aiwayds/dsh-mcp-adapter@0.9.0\n  @aiwayds/dsh-model-sync@0.18.0\n  @aiwayds/dsh-profile-switch@0.5.0\n  @aiwayds/dsh-subagent-registry@0.30.0\n  @aiwayds/dsh-tui-pi@3.7.0\n  @aiwayds/dsh-web-search-anysearch@0.10.0\nDone in 1.3s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-mwpAwV/home/profiles/health-smoke\n",
+      "stdout": "dsh: allowed dsh-just-chat@0.1.8 for DSH 0.4.0-rc.1\n",
+      "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
+      "truncated": false
+    },
+    {
+      "name": "install",
+      "startedAt": "2026-12-28T12:25:14.489Z",
+      "durationMs": 1545,
+      "ok": true,
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "orphaned": false,
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-just-chat 0.1.8\n\nPackages: +5\n+++++\nProgress: resolved 5, reused 0, downloaded 5, added 5, done\nDone in 971ms using pnpm v11.7.0\n",
+      "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-27T16:16:42.441Z",
-      "durationMs": 3965,
+      "startedAt": "2026-12-28T12:25:16.037Z",
+      "durationMs": 2688,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "\u001b[?1049h\u001b[?7l\u001b[48;2;13;17;23m\u001b[2J\u001b[H\u001b[?25l\u001b[?2004h\u001b[>7u\u001b[?u\u001b]7501;?\u001b\\\u001b[c\u001b[?25l\u001b[?1000h\u001b[?1002h\u001b[?1004h\u001b[?1006h\u001b[?1006l\u001b[?1004l\u001b[?1002l\u001b[?1000l\u001b[?2026h\u001b[?7h\u001b[?2026l\u001b[?25h\u001b[?2004l\u001b[<u\u001b[?2026h\u001b[?1049l\u001b[?7l\r\u001b[2K\u001b[0m\u001b]8;;\u0007\r\n\r\u001b[2K\u001b[38;2;110;118;129m─ \u001b[0m\u001b[38;2;177;186;196m📁 ~/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-mwpA\u001b[0m…\u001b[0m\u001b[0m\u001b[38;2;110;118;129m \u001b[0m\u001b[38;2;110;118;129m\u001b[0m\u001b[0m\u001b]8;;\u0007\r\n\r\u001b[2K                                                                                \u001b[0m\u001b]8;;\u0007\r\n\r\u001b[2K\u001b[38;2;110;118;129m────────────────────────────────────────────────────────────────────────────────\u001b[0m\u001b[0m\u001b]8;;\u0007\r\n\r\u001b[2K\u001b[0m\u001b]8;;\u0007\u001b[0m\u001b[?7h\r\n\u001b[?25h\u001b[?2026ldsh web: http://127.0.0.1:35581/?token=OqCXwCpI7rvwkF00PfEcyIgY9czGKV_FtY1hyBn2cBk\n",
-      "stderr": "[dsh-tui-pi] render effect failed: Error: command \"export\" is already registered (for a per-agent variant, mount a command-injected plugin under that agent's `agent.ctx`)\n    at NamedEntries.duplicateError (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-commands/lib/index.js:81:62)\n    at NamedEntries.insert (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-scope/lib/index.js:29:34)\n    at layers.effect.label (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-commands/lib/index.js:260:66)\n    at ScopedLayers.<anonymous> (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-scope/lib/index.js:206:12)\n    at ScopedLayers.effect (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-scope/lib/index.js:192:14)\n    at Proxy.register (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-commands/lib/index.js:260:23)\n    at Object.apply (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:124:36)\n    at Fiber.<anonymous> (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-mwpAwV/home/profiles/health-smoke/node_modules/@aiwayds/dsh-tui-pi/lib/index.js:1921:39)\n    at file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:500:34\n    at runTui (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-mwpAwV/home/profiles/health-smoke/node_modules/@aiwayds/dsh-tui-pi/lib/index.js:1921:13)\n    at Fiber.<anonymous> (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-mwpAwV/home/profiles/health-smoke/node_modules/@aiwayds/dsh-tui-pi/lib/index.js:380:24)\n",
+      "stdout": "dsh web: http://127.0.0.1:37523/?token=Dpa9GertHI2cyDrmIbNU8Bd9334D3SaXrMPs1Gvmie4\n",
+      "stderr": "",
       "truncated": false,
       "details": {
         "ok": true,
@@ -312,8 +325,8 @@
             {
               "id": "session-projection-cache",
               "name": "@deepseek-ai/dsh-session-projection-cache",
-              "state": null,
-              "disabled": true
+              "state": 2,
+              "disabled": false
             },
             {
               "id": "otel",
@@ -700,26 +713,8 @@
               "disabled": false
             },
             {
-              "id": "dsh-tui",
-              "name": "@aiwayds/dsh-tui-pi",
-              "state": 2,
-              "disabled": false
-            },
-            {
-              "id": "profile-switch",
-              "name": "@aiwayds/dsh-profile-switch",
-              "state": 2,
-              "disabled": false
-            },
-            {
-              "id": "tool-ask-user",
-              "name": "@deepseek-ai/dsh-tool-ask-user",
-              "state": 2,
-              "disabled": false
-            },
-            {
-              "id": "tui-pi-projcache",
-              "name": "@aiwayds/dsh-tui-pi/projcache",
+              "id": "dsh-just-chat",
+              "name": "dsh-just-chat",
               "state": 2,
               "disabled": false
             },
@@ -1504,15 +1499,13 @@
               "disabled": false
             },
             {
-              "id": "b3dda843",
+              "id": "2a2eccf3",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
           "tools": [
-            "ask_user_question",
-            "subagent_status",
             "team_task_create",
             "team_task_get",
             "team_task_list",
@@ -1748,6 +1741,11 @@
               "state": 2
             },
             {
+              "id": "session-projection-cache",
+              "name": "@deepseek-ai/dsh-session-projection-cache",
+              "state": 2
+            },
+            {
               "id": "otel",
               "name": "@deepseek-ai/dsh-otel",
               "state": 2
@@ -1953,23 +1951,8 @@
               "state": 2
             },
             {
-              "id": "dsh-tui",
-              "name": "@aiwayds/dsh-tui-pi",
-              "state": 2
-            },
-            {
-              "id": "profile-switch",
-              "name": "@aiwayds/dsh-profile-switch",
-              "state": 2
-            },
-            {
-              "id": "tool-ask-user",
-              "name": "@deepseek-ai/dsh-tool-ask-user",
-              "state": 2
-            },
-            {
-              "id": "tui-pi-projcache",
-              "name": "@aiwayds/dsh-tui-pi/projcache",
+              "id": "dsh-just-chat",
+              "name": "dsh-just-chat",
               "state": 2
             },
             {
@@ -2593,7 +2576,7 @@
               "state": 2
             },
             {
-              "id": "b3dda843",
+              "id": "2a2eccf3",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2615,9 +2598,9 @@
   },
   "subjects": [
     {
-      "name": "@aiwayds/dsh-tui-pi",
-      "version": "3.7.0",
-      "integrity": "sha512-QiEZdsJtqdvgmwTlBRmCfv0FZdFUXl4NCa2qMtQu0a1m2jUZvaZqMso4tA5yEv4az4aVolitjA+g0apuiozURw==",
+      "name": "dsh-just-chat",
+      "version": "0.1.8",
+      "integrity": "sha512-6NUm73q6cERBRi8d1bjeggUPyLHRDNvaNDHGqArahJa/xZYfQuxDnW5KxeoVR2/hzmmOkiVD94EXCxKYoOtZlA==",
       "resolution": "registry"
     }
   ],
@@ -2637,46 +2620,30 @@
   "hostBundles": [
     "@deepseek-ai/dsh-web-app"
   ],
-  "level": "V3",
-  "declared": true,
+  "level": null,
+  "declared": false,
   "footprintDelta": {
     "entries": [
       {
-        "id": "dsh-tui",
-        "name": "@aiwayds/dsh-tui-pi",
+        "id": "dsh-just-chat",
+        "name": "dsh-just-chat",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "profile-switch",
-        "name": "@aiwayds/dsh-profile-switch",
-        "state": 2,
-        "disabled": false
-      },
-      {
-        "id": "tool-ask-user",
-        "name": "@deepseek-ai/dsh-tool-ask-user",
-        "state": 2,
-        "disabled": false
-      },
-      {
-        "id": "tui-pi-projcache",
-        "name": "@aiwayds/dsh-tui-pi/projcache",
-        "state": 2,
-        "disabled": false
-      },
-      {
-        "id": "b3dda843",
+        "id": "2a2eccf3",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
-    "tools": [
-      "ask_user_question",
-      "subagent_status"
-    ],
+    "tools": [],
     "toolsUnavailable": false,
     "baseline": "host"
+  },
+  "bypassed": true,
+  "bypass": {
+    "level": "V3",
+    "failure": null
   }
 }

@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T16:17:24.051Z",
+  "generatedAt": "2026-12-28T12:25:23.736Z",
   "hostVersion": "0.4.0-rc.1",
-  "plugin": "dsh-codex-subscription@3.6.5",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-6Ke7cq",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-6Ke7cq/home",
+  "plugin": "dsh-codex-subscription@3.6.7",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-7x3DBh",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-7x3DBh/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-27T16:17:24.517Z",
-      "durationMs": 2093,
+      "startedAt": "2026-12-28T12:25:24.050Z",
+      "durationMs": 1416,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-codex-subscription 3.6.5\n\nPackages: +7\n+++++++\nProgress: resolved 7, reused 2, downloaded 5, added 7, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-codex-subscription@3.6.5\nDone in 1.1s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-6Ke7cq/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-codex-subscription 3.6.7\n\nPackages: +7\n+++++++\nProgress: resolved 7, reused 0, downloaded 7, added 7, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-codex-subscription@3.6.7\nDone in 843ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-7x3DBh/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-27T16:17:26.617Z",
-      "durationMs": 4336,
+      "startedAt": "2026-12-28T12:25:25.470Z",
+      "durationMs": 2870,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:40561/?token=zCjJfWRjvF8WurJ9E7MbjAD1g90_NELpFKwldZKkQAg\n",
+      "stdout": "dsh web: http://127.0.0.1:39133/?token=6Q6UrH8gZr7_cpwpM0tF043aXdmdjY-9-sLs0EjQ79k\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1486,7 +1486,7 @@
               "disabled": false
             },
             {
-              "id": "9df497c6",
+              "id": "20775e0b",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1494,6 +1494,7 @@
           ],
           "tools": [
             "codex_image_generate",
+            "codex_quota",
             "codex_sleep",
             "codex_subscription_preferences",
             "team_task_create",
@@ -2566,7 +2567,7 @@
               "state": 2
             },
             {
-              "id": "9df497c6",
+              "id": "20775e0b",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2589,8 +2590,8 @@
   "subjects": [
     {
       "name": "dsh-codex-subscription",
-      "version": "3.6.5",
-      "integrity": "sha512-Cw5E7urot9Q7/2tguw31HqCrkAE5laMPY9wSTJbwgda/HZXryCrI5SBvAWsB9OmDAruQeF1T0+5iRyTZHPf98g==",
+      "version": "3.6.7",
+      "integrity": "sha512-MYHusL2uzD4XLPeR74aYj0Y89/oEoOMY7OM4Xm0kQkzAuHpdyO6PwlNCd5oA/pMgZ31pk2PZA13Tts/EP9vcNw==",
       "resolution": "registry"
     }
   ],
@@ -2621,7 +2622,7 @@
         "disabled": false
       },
       {
-        "id": "9df497c6",
+        "id": "20775e0b",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
@@ -2629,6 +2630,7 @@
     ],
     "tools": [
       "codex_image_generate",
+      "codex_quota",
       "codex_sleep",
       "codex_subscription_preferences"
     ],
