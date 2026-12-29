@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T12:26:54.548Z",
+  "generatedAt": "2026-12-29T19:00:48.602Z",
   "hostVersion": "0.3.0-rc.5",
-  "plugin": "dsh-go-workbuddy@2.0.2",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Qzu5dE",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Qzu5dE/home",
+  "plugin": "dsh-go-workbuddy@2.0.4",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-GnDoJr",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-GnDoJr/home",
   "profile": "health-smoke",
   "ok": false,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-28T12:26:54.988Z",
-      "durationMs": 1400,
+      "startedAt": "2026-12-29T19:00:48.999Z",
+      "durationMs": 1634,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-go-workbuddy 2.0.2\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-go-workbuddy@2.0.2\nDone in 759ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Qzu5dE/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-go-workbuddy 2.0.4\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 885ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-GnDoJr/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-28T12:26:56.397Z",
-      "durationMs": 3004,
+      "startedAt": "2026-12-29T19:00:50.665Z",
+      "durationMs": 3328,
       "ok": false,
       "exitCode": 1,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:44481/?token=yWDL_-RVe5LFZZODf7rfetK4c8FkhvtbfXdfWKEb-Nk\n",
-      "stderr": "dsh: warning: 1 entry did not activate\ndsh-go-workbuddy (dsh-go-workbuddy): failed to import: Error: [dsh-go-workbuddy] 找不到 DSH 宿主的 node_modules（需要 @deepseek-ai/dsh-llm 与 @earendil-works/pi-ai）。已尝试：/opt/dsh/node_modules、/opt/dsh-go/node_modules。如果你把 DSH 装在非标准位置，请设置环境变量 DSH_HOST_NODE_MODULES=<DSH 的 node_modules 绝对路径> 后重启。\n    at hostModulesOrThrow (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Qzu5dE/home/profiles/health-smoke/node_modules/dsh-go-workbuddy/lib/host.mjs:75:9)\n    at __ensureHostDeps (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Qzu5dE/home/profiles/health-smoke/node_modules/dsh-go-workbuddy/lib/index.js:42:3)\n    at file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Qzu5dE/home/profiles/health-smoke/node_modules/dsh-go-workbuddy/lib/index.js:52:1\n    at ModuleJob.run (node:internal/modules/esm/module_job:343:25)\n    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:681:26)\n    at async file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis-plugin-loader/lib/index.js:573:12\n    at async Entry._init (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis-plugin-loader/lib/index.js:856:22)\n    at async Entry.init (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis-plugin-loader/lib/index.js:844:4)\n    at async Entry.update (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis-plugin-loader/lib/index.js:767:10)\n    at async EntryGroup.create (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis-plugin-loader/lib/index.js:204:3)\n",
+      "stdout": "dsh web: http://127.0.0.1:44847/?token=wbuPXwD3E1bILpN3ZrUqfjk4irBp0G0Sp2pgC7L6ttw\n",
+      "stderr": "dsh: warning: 1 entry did not activate\ndsh-go-workbuddy (dsh-go-workbuddy): failed to import: Error: [dsh-go-workbuddy] 找不到 DSH 宿主的 node_modules（需要 @deepseek-ai/dsh-llm 与 @earendil-works/pi-ai）。已尝试：/opt/dsh/node_modules、/opt/dsh-go/node_modules。如果你把 DSH 装在非标准位置，请设置环境变量 DSH_HOST_NODE_MODULES=<DSH 的 node_modules 绝对路径> 后重启。\n    at hostModulesOrThrow (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-GnDoJr/home/profiles/health-smoke/node_modules/dsh-go-workbuddy/lib/host.mjs:75:9)\n    at __ensureHostDeps (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-GnDoJr/home/profiles/health-smoke/node_modules/dsh-go-workbuddy/lib/index.js:42:3)\n    at file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-GnDoJr/home/profiles/health-smoke/node_modules/dsh-go-workbuddy/lib/index.js:52:1\n    at ModuleJob.run (node:internal/modules/esm/module_job:343:25)\n    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:681:26)\n    at async file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis-plugin-loader/lib/index.js:573:12\n    at async Entry._init (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis-plugin-loader/lib/index.js:856:22)\n    at async Entry.init (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis-plugin-loader/lib/index.js:844:4)\n    at async Entry.update (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis-plugin-loader/lib/index.js:767:10)\n    at async EntryGroup.create (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis-plugin-loader/lib/index.js:204:3)\n",
       "truncated": false,
       "details": {
         "ok": false,
@@ -1444,7 +1444,7 @@
               "disabled": false
             },
             {
-              "id": "48e41106",
+              "id": "152d6c73",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1480,8 +1480,8 @@
   "subjects": [
     {
       "name": "dsh-go-workbuddy",
-      "version": "2.0.2",
-      "integrity": "sha512-U4UkYxJj+b40oQQTdIECce+lhsL7MA3CZw1X12BRp0XC2G9PTWvr52GVnpmRqp7n3FUVs/zuDAl14vzjaI2mxA==",
+      "version": "2.0.4",
+      "integrity": "sha512-/hq2A9wy1gE6V1Bko2XYCw13XLaLAo19B6imFUFyEjaas8SsZghFEjsPlrdNvR3jcppQ3X9Ty9gc1/X30n++Cg==",
       "resolution": "registry"
     }
   ],
@@ -1517,7 +1517,7 @@
         "disabled": false
       },
       {
-        "id": "48e41106",
+        "id": "152d6c73",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

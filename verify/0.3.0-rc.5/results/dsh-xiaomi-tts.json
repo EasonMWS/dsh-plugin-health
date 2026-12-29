@@ -1,36 +1,49 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T12:26:39.961Z",
+  "generatedAt": "2026-12-29T19:00:59.171Z",
   "hostVersion": "0.3.0-rc.5",
-  "plugin": "dsh-xiaomi-tts@6.0.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-bNc3Jp",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-bNc3Jp/home",
+  "plugin": "dsh-xiaomi-tts@6.0.1",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Ve52a2",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Ve52a2/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
-      "name": "install",
-      "startedAt": "2026-12-28T12:26:40.431Z",
-      "durationMs": 1530,
+      "name": "allow-version",
+      "startedAt": "2026-12-29T19:00:59.522Z",
+      "durationMs": 141,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-xiaomi-tts 6.0.0\n\nPackages: +4\n++++\nProgress: resolved 4, reused 0, downloaded 4, added 4, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-xiaomi-tts@6.0.0\nDone in 793ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-bNc3Jp/home/profiles/health-smoke\n",
+      "stdout": "dsh: allowed dsh-xiaomi-tts@6.0.1 for DSH 0.3.0-rc.5\n",
+      "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
+      "truncated": false
+    },
+    {
+      "name": "install",
+      "startedAt": "2026-12-29T19:00:59.663Z",
+      "durationMs": 1758,
+      "ok": true,
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "orphaned": false,
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-xiaomi-tts 6.0.1\n\nPackages: +4\n++++\nProgress: resolved 4, reused 2, downloaded 2, added 4, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-xiaomi-tts@6.0.1\nDone in 1s using pnpm v11.7.0\n",
+      "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-28T12:26:41.965Z",
-      "durationMs": 2890,
+      "startedAt": "2026-12-29T19:01:01.427Z",
+      "durationMs": 3013,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:42579/?token=EPhPdHuKmzHoHVsUECvZOJCleW94f5fOVvSp2K6jjcU\n",
+      "stdout": "dsh web: http://127.0.0.1:42253/?token=SDZQTbyiUaBxeoAAh0JySYP31y5TKbGJbZZKrdNqRwQ\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1456,7 +1469,7 @@
               "disabled": false
             },
             {
-              "id": "a4a7b2e3",
+              "id": "f695f848",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2498,7 +2511,7 @@
               "state": 2
             },
             {
-              "id": "a4a7b2e3",
+              "id": "f695f848",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2521,8 +2534,8 @@
   "subjects": [
     {
       "name": "dsh-xiaomi-tts",
-      "version": "6.0.0",
-      "integrity": "sha512-+JKh8o/3YHt5GyERfEKXg5wKr2HsgCKE2PaX+fw1C6ne+sDFZSx9mvVil+Q/FHHP6TlL2DimDE85xOALPmXByA==",
+      "version": "6.0.1",
+      "integrity": "sha512-4Xuu9U2b84efpLqTfnueYLZieW03zXO3INIELLkFApDBj6q3Nx6Ds9/gsp2MU++7Y8PmavPqcwvaM1wKsGTgOA==",
       "resolution": "registry"
     }
   ],
@@ -2542,8 +2555,8 @@
   "hostBundles": [
     "@deepseek-ai/dsh-web-app"
   ],
-  "level": "V3",
-  "declared": true,
+  "level": null,
+  "declared": false,
   "footprintDelta": {
     "entries": [
       {
@@ -2565,7 +2578,7 @@
         "disabled": false
       },
       {
-        "id": "a4a7b2e3",
+        "id": "f695f848",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
@@ -2580,5 +2593,10 @@
     ],
     "toolsUnavailable": false,
     "baseline": "host"
+  },
+  "bypassed": true,
+  "bypass": {
+    "level": "V3",
+    "failure": null
   }
 }

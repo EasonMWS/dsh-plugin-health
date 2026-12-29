@@ -1,49 +1,49 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T12:26:45.110Z",
+  "generatedAt": "2026-12-29T19:00:42.605Z",
   "hostVersion": "0.3.0-rc.5",
-  "plugin": "dsh-bundle-antigravity-acp@3.0.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-taXLfx",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-taXLfx/home",
+  "plugin": "dsh-bundle-antigravity-acp@3.0.3",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-oTaXT3",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-oTaXT3/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-12-28T12:26:45.564Z",
-      "durationMs": 120,
+      "startedAt": "2026-12-29T19:00:42.980Z",
+      "durationMs": 164,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed dsh-bundle-antigravity-acp@3.0.0 for DSH 0.3.0-rc.5\n",
+      "stdout": "dsh: allowed dsh-bundle-antigravity-acp@3.0.3 for DSH 0.3.0-rc.5\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-12-28T12:26:45.684Z",
-      "durationMs": 1581,
+      "startedAt": "2026-12-29T19:00:43.144Z",
+      "durationMs": 2040,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-bundle-antigravity-acp 3.0.0\n\nPackages: +5\n+++++\nProgress: resolved 5, reused 0, downloaded 5, added 5, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-bundle-antigravity-acp@3.0.0\nDone in 988ms using pnpm v11.7.0\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-bundle-antigravity-acp 3.0.3\n\nPackages: +5\n+++++\nProgress: resolved 5, reused 0, downloaded 5, added 5, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-bundle-antigravity-acp@3.0.3\nDone in 1.2s using pnpm v11.7.0\n",
       "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-28T12:26:47.268Z",
-      "durationMs": 2094,
+      "startedAt": "2026-12-29T19:00:45.187Z",
+      "durationMs": 2449,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:45203/?token=-0FzrENAQmKxEH-DA2gTNsx3c2xntR-iQe98ELN8730\n",
+      "stdout": "dsh web: http://127.0.0.1:38685/?token=pdYABYtvUkMlojBJo0vI8uXdumS7K5ERBIHWPwBOpHY\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1457,7 +1457,7 @@
               "disabled": false
             },
             {
-              "id": "50c41c60",
+              "id": "cb1f3dd7",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2489,7 +2489,7 @@
               "state": 2
             },
             {
-              "id": "50c41c60",
+              "id": "cb1f3dd7",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2512,8 +2512,8 @@
   "subjects": [
     {
       "name": "dsh-bundle-antigravity-acp",
-      "version": "3.0.0",
-      "integrity": "sha512-jsYpquSUw9zkpJKYwMStqimydmNBENHtkwmR7QQFOc/GPRZ+QzASaiNLHaIBwbwCwDdZyvBkGA7MW3wzzxfI6Q==",
+      "version": "3.0.3",
+      "integrity": "sha512-CVp0Zsn20bkyXTl+zsvRsOJMIUtHJn+Puv3BmCVtQIFJNV6kSIgEro08g13Jk+LNC7sVdUTct05qMRR6buSn/Q==",
       "resolution": "registry"
     }
   ],
@@ -2544,7 +2544,7 @@
         "disabled": false
       },
       {
-        "id": "50c41c60",
+        "id": "cb1f3dd7",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

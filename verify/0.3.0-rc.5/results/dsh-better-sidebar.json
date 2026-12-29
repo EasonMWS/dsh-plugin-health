@@ -1,36 +1,49 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T10:15:49.432Z",
+  "generatedAt": "2026-12-29T18:59:02.308Z",
   "hostVersion": "0.3.0-rc.5",
-  "plugin": "dsh-better-sidebar@0.36.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-PnTk8S",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-PnTk8S/home",
+  "plugin": "dsh-better-sidebar@0.37.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-GKAOMV",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-GKAOMV/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
-      "name": "install",
-      "startedAt": "2026-12-23T10:15:49.961Z",
-      "durationMs": 2451,
+      "name": "allow-version",
+      "startedAt": "2026-12-29T18:59:02.808Z",
+      "durationMs": 189,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-better-sidebar 0.36.0\n\nPackages: +2\n++\nProgress: resolved 2, reused 1, downloaded 1, added 2, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-better-sidebar@0.36.0\nDone in 1.1s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-PnTk8S/home/profiles/health-smoke\n",
+      "stdout": "dsh: allowed dsh-better-sidebar@0.37.0 for DSH 0.3.0-rc.5\n",
+      "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
+      "truncated": false
+    },
+    {
+      "name": "install",
+      "startedAt": "2026-12-29T18:59:03.006Z",
+      "durationMs": 3521,
+      "ok": true,
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "orphaned": false,
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-better-sidebar 0.37.0\n\nPackages: +2\n++\nProgress: resolved 2, reused 1, downloaded 1, added 2, done\nDone in 2.3s using pnpm v11.7.0\n",
+      "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-23T10:15:52.418Z",
-      "durationMs": 3896,
+      "startedAt": "2026-12-29T18:59:06.532Z",
+      "durationMs": 4301,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:45149/?token=xaxFHRTs4wurTvw5amFoRItA_EANdnjq0dQ8cbMXq-Y\n",
+      "stdout": "dsh web: http://127.0.0.1:36517/?token=n9LFZsH9pwNdaWKqtLOzzyl6dHESIZ2dP6SJ9xaAMjI\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1444,7 +1457,7 @@
               "disabled": false
             },
             {
-              "id": "34266f4a",
+              "id": "29a8ff94",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2476,7 +2489,7 @@
               "state": 2
             },
             {
-              "id": "34266f4a",
+              "id": "29a8ff94",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2499,8 +2512,8 @@
   "subjects": [
     {
       "name": "dsh-better-sidebar",
-      "version": "0.36.0",
-      "integrity": "sha512-/AQvbWJmKMkCLJuyw7N1m8hpq9SOz1tL/P1a0ExYrHFkllcwJZ8DhLMOLDfqFLx57/4EzUoiZnQoALV6F33enQ==",
+      "version": "0.37.0",
+      "integrity": "sha512-075mhJt7zeXyOoms9l2d2UDyhLfHEs9SQ1VceZkiX7rCHEFm/kNqoorRXJkxOqkelliyGpFHai5yt2tqN5fR3w==",
       "resolution": "registry"
     }
   ],
@@ -2520,8 +2533,8 @@
   "hostBundles": [
     "@deepseek-ai/dsh-web-app"
   ],
-  "level": "V3",
-  "declared": true,
+  "level": null,
+  "declared": false,
   "footprintDelta": {
     "entries": [
       {
@@ -2531,7 +2544,7 @@
         "disabled": false
       },
       {
-        "id": "34266f4a",
+        "id": "29a8ff94",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
@@ -2540,5 +2553,10 @@
     "tools": [],
     "toolsUnavailable": false,
     "baseline": "host"
+  },
+  "bypassed": true,
+  "bypass": {
+    "level": "V3",
+    "failure": null
   }
 }

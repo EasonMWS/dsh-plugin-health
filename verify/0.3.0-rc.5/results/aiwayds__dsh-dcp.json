@@ -1,49 +1,49 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T12:26:30.492Z",
+  "generatedAt": "2026-12-29T18:59:06.984Z",
   "hostVersion": "0.3.0-rc.5",
-  "plugin": "@aiwayds/dsh-dcp@0.22.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-RECdnt",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-RECdnt/home",
+  "plugin": "@aiwayds/dsh-dcp@0.23.1",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-KPjVyh",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-KPjVyh/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-12-28T12:26:30.973Z",
-      "durationMs": 149,
+      "startedAt": "2026-12-29T18:59:07.401Z",
+      "durationMs": 114,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed @aiwayds/dsh-dcp@0.22.0 for DSH 0.3.0-rc.5\n",
+      "stdout": "dsh: allowed @aiwayds/dsh-dcp@0.23.1 for DSH 0.3.0-rc.5\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-12-28T12:26:31.123Z",
-      "durationMs": 1519,
+      "startedAt": "2026-12-29T18:59:07.515Z",
+      "durationMs": 1187,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ @aiwayds/dsh-dcp 0.22.0\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 816ms using pnpm v11.7.0\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ @aiwayds/dsh-dcp 0.23.1\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  @aiwayds/dsh-dcp@0.23.1\nDone in 618ms using pnpm v11.7.0\n",
       "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-28T12:26:32.652Z",
-      "durationMs": 2573,
+      "startedAt": "2026-12-29T18:59:08.714Z",
+      "durationMs": 1967,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:33171/?token=AcdH57DNGfTGPL5gOz7c0opc3N2fxOX2225NSX-vpuY\n",
+      "stdout": "dsh web: http://127.0.0.1:38253/?token=Rr7nGwm8_FQXgfx-NvqarxGp1yhyJwvoYb_OG7o6oxw\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1457,7 +1457,7 @@
               "disabled": false
             },
             {
-              "id": "53f5d660",
+              "id": "5819a282",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2489,7 +2489,7 @@
               "state": 2
             },
             {
-              "id": "53f5d660",
+              "id": "5819a282",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2512,8 +2512,8 @@
   "subjects": [
     {
       "name": "@aiwayds/dsh-dcp",
-      "version": "0.22.0",
-      "integrity": "sha512-e9g9/xX9bcLIwbJ0/laYb2EzFDhZ+LjWbNghWy6WISl38rvaGY9T6+10rH+kvfrBuZO9gkaduLC0Q9pFTPIz3Q==",
+      "version": "0.23.1",
+      "integrity": "sha512-/Wi4vEnWfUcgKPu+FqCMmHz0O0oGlvJV0TzqHxHy/WUGM/bIUMqy1AqbMtU22eTbstBtE1ci8GM8FAi2g/xCBA==",
       "resolution": "registry"
     }
   ],
@@ -2544,7 +2544,7 @@
         "disabled": false
       },
       {
-        "id": "53f5d660",
+        "id": "5819a282",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

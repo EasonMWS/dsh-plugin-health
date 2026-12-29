@@ -1,36 +1,49 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T10:15:55.015Z",
+  "generatedAt": "2026-12-29T18:59:12.944Z",
   "hostVersion": "0.3.0-rc.5",
-  "plugin": "dsh-ops@0.5.11",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-AIYWe2",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-AIYWe2/home",
+  "plugin": "dsh-ops@0.5.13",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-TYgxl1",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-TYgxl1/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
-      "name": "install",
-      "startedAt": "2026-12-23T10:15:55.671Z",
-      "durationMs": 3424,
+      "name": "allow-version",
+      "startedAt": "2026-12-29T18:59:13.333Z",
+      "durationMs": 167,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-ops 0.5.11\n\nPackages: +2\n++\nProgress: resolved 2, reused 0, downloaded 1, added 1\nProgress: resolved 2, reused 0, downloaded 2, added 2, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-ops@0.5.11\nDone in 2.4s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-AIYWe2/home/profiles/health-smoke\n",
+      "stdout": "dsh: allowed dsh-ops@0.5.13 for DSH 0.3.0-rc.5\n",
+      "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
+      "truncated": false
+    },
+    {
+      "name": "install",
+      "startedAt": "2026-12-29T18:59:13.500Z",
+      "durationMs": 2156,
+      "ok": true,
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "orphaned": false,
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-ops 0.5.13\n\nPackages: +2\n++\nProgress: resolved 2, reused 0, downloaded 2, added 2, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-ops@0.5.13\nDone in 1.3s using pnpm v11.7.0\n",
+      "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-23T10:15:59.097Z",
-      "durationMs": 4238,
+      "startedAt": "2026-12-29T18:59:15.669Z",
+      "durationMs": 3589,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:34931/?token=vvL7CRf3OrQZfAJigSQQ_zHQhYGsBIzGFE-sKCOlrsE\n",
+      "stdout": "dsh web: http://127.0.0.1:43745/?token=LCwD-pO2o2Q7nPgXpa1mkO_3kEPNis8I6VrP3KIvpKE\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1444,7 +1457,7 @@
               "disabled": false
             },
             {
-              "id": "c282e29e",
+              "id": "bedda2b0",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2476,7 +2489,7 @@
               "state": 2
             },
             {
-              "id": "c282e29e",
+              "id": "bedda2b0",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2499,8 +2512,8 @@
   "subjects": [
     {
       "name": "dsh-ops",
-      "version": "0.5.11",
-      "integrity": "sha512-v7h0gI8CUwAkQc0N9Ql9sjqvNMMbF1dss81UAfr0E1/TXWm1fJaws79rt9LG5KFMLdKy5bciSJ5d5vS0zgEI5w==",
+      "version": "0.5.13",
+      "integrity": "sha512-TMYd2/cGTesUzIQif2QRNxojyhnmhMruOnm+DKOBUvSa7dTrT8RNmDuCpbJzEv/i9tRJ0LsiKKQflRGsTdMiew==",
       "resolution": "registry"
     }
   ],
@@ -2520,8 +2533,8 @@
   "hostBundles": [
     "@deepseek-ai/dsh-web-app"
   ],
-  "level": "V3",
-  "declared": true,
+  "level": null,
+  "declared": false,
   "footprintDelta": {
     "entries": [
       {
@@ -2531,7 +2544,7 @@
         "disabled": false
       },
       {
-        "id": "c282e29e",
+        "id": "bedda2b0",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
@@ -2540,5 +2553,10 @@
     "tools": [],
     "toolsUnavailable": false,
     "baseline": "host"
+  },
+  "bypassed": true,
+  "bypass": {
+    "level": "V3",
+    "failure": null
   }
 }

@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T18:10:57.879Z",
+  "generatedAt": "2026-12-29T19:00:41.598Z",
   "hostVersion": "0.3.0-rc.5",
-  "plugin": "@suifei/dsh-ai-team@0.5.1",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-HRsvaE",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-HRsvaE/home",
+  "plugin": "@suifei/dsh-ai-team@0.6.7",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-oNNYZA",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-oNNYZA/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-26T18:10:58.321Z",
-      "durationMs": 2253,
+      "startedAt": "2026-12-29T19:00:41.962Z",
+      "durationMs": 2552,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ @suifei/dsh-ai-team 0.5.1\n\nPackages: +7\n+++++++\nProgress: resolved 7, reused 1, downloaded 6, added 7, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  @suifei/dsh-ai-team@0.5.1\nDone in 1.3s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-HRsvaE/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ @suifei/dsh-ai-team 0.6.7\n\nPackages: +11\n+++++++++++\nProgress: resolved 11, reused 0, downloaded 11, added 11, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  @suifei/dsh-ai-team@0.6.7\nDone in 1.7s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-oNNYZA/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-26T18:11:00.580Z",
-      "durationMs": 3877,
+      "startedAt": "2026-12-29T19:00:44.519Z",
+      "durationMs": 3360,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "[dsh-skillopt] registered 7 skillopt tools (status/dry-run/run/adopt/harvest/schedule/unschedule)\ndsh web: http://127.0.0.1:38599/?token=shKv0iWp0K4MxHxjmQuWs3GMjW8Z75agIJdHsBnuKcg\n",
+      "stdout": "[dsh-skillopt] registered 7 skillopt tools (status/dry-run/run/adopt/harvest/schedule/unschedule)\ndsh web: http://127.0.0.1:34593/?token=g-Zvsnq-UGHfMRZl0RGcvz631Ko8LJBqKGXE8N_ti44\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1444,7 +1444,7 @@
               "disabled": false
             },
             {
-              "id": "7e2f712a",
+              "id": "dfd5b92d",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1467,7 +1467,8 @@
             "team_task_get",
             "team_task_list",
             "team_task_update",
-            "wenyuan_overview"
+            "wenyuan_overview",
+            "wenyuan_submit_pr"
           ],
           "toolsUnavailable": false
         },
@@ -2489,7 +2490,7 @@
               "state": 2
             },
             {
-              "id": "7e2f712a",
+              "id": "dfd5b92d",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2512,8 +2513,8 @@
   "subjects": [
     {
       "name": "@suifei/dsh-ai-team",
-      "version": "0.5.1",
-      "integrity": "sha512-Ilya+o60q9Dz0HepJ2IkyxbvOuu01KP2HeqUv4Yyhd5DanWDcII7IFNTJyHY0N9tlNuOcjdsfwhBzXpVhjPMUA==",
+      "version": "0.6.7",
+      "integrity": "sha512-EVyS1J2+C97T7D/2LaloRBQVIHAufUeZKDnS/uH/4znMdhnBsAF5tYCgJMAlq2PoynLrTJswk35SfmIi0/0EZw==",
       "resolution": "registry"
     }
   ],
@@ -2544,7 +2545,7 @@
         "disabled": false
       },
       {
-        "id": "7e2f712a",
+        "id": "dfd5b92d",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
@@ -2563,7 +2564,8 @@
       "skillopt_status",
       "skillopt_unschedule",
       "team",
-      "wenyuan_overview"
+      "wenyuan_overview",
+      "wenyuan_submit_pr"
     ],
     "toolsUnavailable": false,
     "baseline": "host"

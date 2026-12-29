@@ -1,50 +1,50 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T10:14:49.626Z",
+  "generatedAt": "2026-12-29T19:00:14.429Z",
   "hostVersion": "0.3.0-rc.5",
-  "plugin": "@elvisw/dsh-magic-context@0.18.17",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-6KNprB",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-6KNprB/home",
+  "plugin": "@elvisw/dsh-magic-context@0.18.19",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-TvVFn4",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-TvVFn4/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-12-23T10:14:49.932Z",
-      "durationMs": 122,
+      "startedAt": "2026-12-29T19:00:14.919Z",
+      "durationMs": 127,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed @elvisw/dsh-magic-context@0.18.17 for DSH 0.3.0-rc.5\n",
+      "stdout": "dsh: allowed @elvisw/dsh-magic-context@0.18.19 for DSH 0.3.0-rc.5\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-12-23T10:14:50.054Z",
-      "durationMs": 1511,
+      "startedAt": "2026-12-29T19:00:15.046Z",
+      "durationMs": 2612,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @elvisw/dsh-magic-context 0.18.17\n\nPackages: +3\n+++\nProgress: resolved 3, reused 0, downloaded 3, added 3, done\nDone in 919ms using pnpm v11.7.0\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @elvisw/dsh-magic-context 0.18.19\n\nPackages: +3\n+++\nProgress: resolved 3, reused 0, downloaded 3, added 3, done\nDone in 1.8s using pnpm v11.7.0\n",
       "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-23T10:14:51.573Z",
-      "durationMs": 2627,
+      "startedAt": "2026-12-29T19:00:17.723Z",
+      "durationMs": 3024,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:36519/?token=fTBGADPCZuwTDh0YuoMUmnBEvETCXjoitxhG_-ZmDa0\n",
-      "stderr": "(node:2596) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n",
+      "stdout": "dsh web: http://127.0.0.1:41913/?token=4vhLwbqh3oPlPzINQ3_HczKI_wqoWIunifL9RPN0_OM\n",
+      "stderr": "(node:2550) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n",
       "truncated": false,
       "details": {
         "ok": true,
@@ -1457,7 +1457,7 @@
               "disabled": false
             },
             {
-              "id": "071a182c",
+              "id": "4aaa00de",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2492,7 +2492,7 @@
               "state": 2
             },
             {
-              "id": "071a182c",
+              "id": "4aaa00de",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2515,8 +2515,8 @@
   "subjects": [
     {
       "name": "@elvisw/dsh-magic-context",
-      "version": "0.18.17",
-      "integrity": "sha512-ZUj1SjKAEB9l5afzSbRiuvPYSHDL3gnxpUu6o6/c1Nedn+eD4ioRKK/y5Nqz+Z+yFGXmyIx6p2nQgR93PLkSeg==",
+      "version": "0.18.19",
+      "integrity": "sha512-IkelNWGF4BNPlq5QCnWyPTxS4QjVdF9nou8qVTFenbpakkiLe9kYEt7UcMXOhnZaCcEyc+PlPt59FAXEkC4chA==",
       "resolution": "registry"
     }
   ],
@@ -2547,7 +2547,7 @@
         "disabled": false
       },
       {
-        "id": "071a182c",
+        "id": "4aaa00de",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

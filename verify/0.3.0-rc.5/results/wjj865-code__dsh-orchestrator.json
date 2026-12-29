@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T10:15:18.251Z",
+  "generatedAt": "2026-12-29T18:58:56.576Z",
   "hostVersion": "0.3.0-rc.5",
-  "plugin": "@wjj865-code/dsh-orchestrator@2.5.2",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-g8nuqW",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-g8nuqW/home",
+  "plugin": "@wjj865-code/dsh-orchestrator@3.0.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-tPHh2Q",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-tPHh2Q/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-23T10:15:18.762Z",
-      "durationMs": 2612,
+      "startedAt": "2026-12-29T18:58:56.960Z",
+      "durationMs": 1940,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @wjj865-code/dsh-orchestrator 2.5.2\n\nPackages: +7\n+++++++\nProgress: resolved 7, reused 5, downloaded 2, added 7, done\nDone in 1.4s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-g8nuqW/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ @wjj865-code/dsh-orchestrator 3.0.0\n\nPackages: +5\n+++++\nProgress: resolved 5, reused 0, downloaded 5, added 5, done\nDone in 1s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-tPHh2Q/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-23T10:15:21.379Z",
-      "durationMs": 4422,
+      "startedAt": "2026-12-29T18:58:58.904Z",
+      "durationMs": 3129,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:33561/?token=ZWqzR0ZyuZf3-_cvY32MOKRpMEh9P5ib0p4-84qLFMk\n",
+      "stdout": "dsh web: http://127.0.0.1:42905/?token=4nEiiCBk-uBvhmXxasef4HMVE2KzHZb42n1IbCJilRU\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1468,12 +1468,6 @@
               "disabled": false
             },
             {
-              "id": "orch-auto-memory",
-              "name": "dsh-auto-memory",
-              "state": 2,
-              "disabled": false
-            },
-            {
               "id": "orch-assistant-preset",
               "name": "@deepseek-ai/dsh-agent-preset",
               "state": 2,
@@ -1516,20 +1510,13 @@
               "disabled": false
             },
             {
-              "id": "6196e827",
+              "id": "e655d09f",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
           "tools": [
-            "memory_delete",
-            "memory_delete_all",
-            "memory_list",
-            "memory_prune",
-            "memory_read",
-            "memory_search",
-            "memory_write",
             "orch_mode",
             "team_task_create",
             "team_task_get",
@@ -2577,11 +2564,6 @@
               "state": 2
             },
             {
-              "id": "orch-auto-memory",
-              "name": "dsh-auto-memory",
-              "state": 2
-            },
-            {
               "id": "orch-assistant-preset",
               "name": "@deepseek-ai/dsh-agent-preset",
               "state": 2
@@ -2617,7 +2599,7 @@
               "state": 2
             },
             {
-              "id": "6196e827",
+              "id": "e655d09f",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2640,8 +2622,8 @@
   "subjects": [
     {
       "name": "@wjj865-code/dsh-orchestrator",
-      "version": "2.5.2",
-      "integrity": "sha512-IKdnF/qXLXbgF+JpCRQmldz5+mY+Cb5PCeBlCEe0pIoaITtGIurqaiz1+X7uSDH9ZZqkTlCb/hs9QGe/F2nqxw==",
+      "version": "3.0.0",
+      "integrity": "sha512-B7IXqvebijW/82g+1ICZacfMjsYHOngryGLBwQVX8Zg0TUUF/BmVreMsxeVsbQwmZAzslDyCddobH0mX82L4Iw==",
       "resolution": "registry"
     }
   ],
@@ -2696,12 +2678,6 @@
         "disabled": false
       },
       {
-        "id": "orch-auto-memory",
-        "name": "dsh-auto-memory",
-        "state": 2,
-        "disabled": false
-      },
-      {
         "id": "orch-assistant-preset",
         "name": "@deepseek-ai/dsh-agent-preset",
         "state": 2,
@@ -2744,20 +2720,13 @@
         "disabled": false
       },
       {
-        "id": "6196e827",
+        "id": "e655d09f",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
     "tools": [
-      "memory_delete",
-      "memory_delete_all",
-      "memory_list",
-      "memory_prune",
-      "memory_read",
-      "memory_search",
-      "memory_write",
       "orch_mode",
       "workspace_active_branches"
     ],

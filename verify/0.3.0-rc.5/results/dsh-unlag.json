@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T10:16:24.373Z",
+  "generatedAt": "2026-12-29T19:01:15.151Z",
   "hostVersion": "0.3.0-rc.5",
-  "plugin": "dsh-unlag@1.17.20",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-OYfZrf",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-OYfZrf/home",
+  "plugin": "dsh-unlag@1.17.22",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-LWHVM5",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-LWHVM5/home",
   "profile": "health-smoke",
   "ok": false,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-23T10:16:24.755Z",
-      "durationMs": 1457,
+      "startedAt": "2026-12-29T19:01:15.478Z",
+      "durationMs": 1267,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-unlag 1.17.20\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 726ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-OYfZrf/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-unlag 1.17.22\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-unlag@1.17.22\nDone in 624ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-LWHVM5/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-23T10:16:26.214Z",
-      "durationMs": 2903,
+      "startedAt": "2026-12-29T19:01:16.747Z",
+      "durationMs": 2607,
       "ok": false,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:35745/?token=xWWD7UK6DTv1ooIFNi85fIKWqZG6kuVZOXR7XBSluls\n",
+      "stdout": "dsh web: http://127.0.0.1:42033/?token=f4lhZk39CGtuidQrFUwUMan_11zCzhUwsQeZvs-019U\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1444,7 +1444,7 @@
               "disabled": false
             },
             {
-              "id": "ef5a1e0a",
+              "id": "7bf27c50",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2477,7 +2477,7 @@
               "state": 2
             },
             {
-              "id": "ef5a1e0a",
+              "id": "7bf27c50",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2500,8 +2500,8 @@
   "subjects": [
     {
       "name": "dsh-unlag",
-      "version": "1.17.20",
-      "integrity": "sha512-0Ke8ounQ/tTDlktKCtwZKljW4+g+9sD531D+9wF7YoTK4f17XO6E9iHN4tIKWrmIMicrroiDJ+5BJP5CQTD9KQ==",
+      "version": "1.17.22",
+      "integrity": "sha512-vdWh3QxTmjjjM5wio4ml3sTU3oYhFiI569trU3qV0ruJSNeuYw5ZLL2QaCBrSYoNyI3OM9QZAFF4u+HNVZP8jQ==",
       "resolution": "registry"
     }
   ],
@@ -2524,7 +2524,7 @@
   "failure": {
     "stage": "runtime",
     "kind": "unknown",
-    "detail": "dsh web: http://127.0.0.1:35745/?token=xWWD7UK6DTv1ooIFNi85fIKWqZG6kuVZOXR7XBSluls"
+    "detail": "dsh web: http://127.0.0.1:42033/?token=f4lhZk39CGtuidQrFUwUMan_11zCzhUwsQeZvs-019U"
   },
   "level": "V2",
   "declared": true,
@@ -2537,7 +2537,7 @@
         "disabled": false
       },
       {
-        "id": "ef5a1e0a",
+        "id": "7bf27c50",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
