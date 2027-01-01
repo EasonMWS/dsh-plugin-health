@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T18:55:22.861Z",
+  "generatedAt": "2027-01-01T17:30:56.697Z",
   "hostVersion": "0.4.0-rc.2",
-  "plugin": "dsh-deep-ptc-mode@3.7.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-u892RX",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-u892RX/home",
+  "plugin": "dsh-deep-ptc-mode@3.9.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-g5Ks4T",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-g5Ks4T/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-29T18:55:23.113Z",
-      "durationMs": 1251,
+      "startedAt": "2027-01-01T17:30:57.017Z",
+      "durationMs": 1455,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-deep-ptc-mode 3.7.0\n\nPackages: +3\n+++\nProgress: resolved 3, reused 0, downloaded 3, added 3, done\nDone in 726ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-u892RX/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-deep-ptc-mode 3.9.0\n\nPackages: +3\n+++\nProgress: resolved 3, reused 0, downloaded 3, added 3, done\nDone in 758ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-g5Ks4T/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-29T18:55:24.366Z",
-      "durationMs": 2383,
+      "startedAt": "2027-01-01T17:30:58.474Z",
+      "durationMs": 2046,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:35349/?token=XhdW5pRocw3z7G413jYXKung2CsTiB3gcAGX1mP4dG4\n",
+      "stdout": "dsh web: http://127.0.0.1:44047/?token=0w8u4rRyG8d1UQVhERq8WCc-YYGQ24GPthTYEzh0XY4\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -702,6 +702,12 @@
             {
               "id": "deep-ptc-settings",
               "name": "dsh-deep-ptc-mode",
+              "state": 2,
+              "disabled": false
+            },
+            {
+              "id": "auxiliary-model-deep-ptc-discussion",
+              "name": "dsh-deep-ptc-mode/advisor-slot",
               "state": 2,
               "disabled": false
             },
@@ -1486,7 +1492,7 @@
               "disabled": false
             },
             {
-              "id": "f7c7de77",
+              "id": "cefe46a7",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1943,6 +1949,11 @@
             {
               "id": "deep-ptc-settings",
               "name": "dsh-deep-ptc-mode",
+              "state": 2
+            },
+            {
+              "id": "auxiliary-model-deep-ptc-discussion",
+              "name": "dsh-deep-ptc-mode/advisor-slot",
               "state": 2
             },
             {
@@ -2566,7 +2577,7 @@
               "state": 2
             },
             {
-              "id": "f7c7de77",
+              "id": "cefe46a7",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2589,8 +2600,8 @@
   "subjects": [
     {
       "name": "dsh-deep-ptc-mode",
-      "version": "3.7.0",
-      "integrity": "sha512-+/FV9VoE1CfCWIR3ZP4EKjRGAe7dTbHH6o0mSjkwHDP+j2J2xE75WyGv2yweM90ZxI1CO0eGsgpRDTog4N6SPQ==",
+      "version": "3.9.0",
+      "integrity": "sha512-tJZyDz3PndMz4P9GEeAbYMiwdwqUjZlmql0/W3eKYWdAFo/fwPSzXBiZ0m1IJqasw6gaXDI4h9roXZIBavTm5g==",
       "resolution": "registry"
     }
   ],
@@ -2621,7 +2632,13 @@
         "disabled": false
       },
       {
-        "id": "f7c7de77",
+        "id": "auxiliary-model-deep-ptc-discussion",
+        "name": "dsh-deep-ptc-mode/advisor-slot",
+        "state": 2,
+        "disabled": false
+      },
+      {
+        "id": "cefe46a7",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

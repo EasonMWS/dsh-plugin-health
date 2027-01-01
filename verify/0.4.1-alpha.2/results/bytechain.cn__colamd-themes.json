@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2027-01-01T17:33:37.254Z",
+  "hostVersion": "0.4.1-alpha.2",
+  "plugin": "@bytechain.cn/colamd-themes@0.8.33",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-gEdM9K",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-gEdM9K/home",
+  "profile": "health-smoke",
+  "ok": false,
+  "stages": [
+    {
+      "name": "allow-version",
+      "startedAt": "2027-01-01T17:33:37.610Z",
+      "durationMs": 171,
+      "ok": true,
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "orphaned": false,
+      "stdout": "dsh: allowed @bytechain.cn/colamd-themes@0.8.33 for DSH 0.4.1-alpha.2\n",
+      "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
+      "truncated": false
+    },
+    {
+      "name": "install",
+      "startedAt": "2027-01-01T17:33:37.781Z",
+      "durationMs": 4047,
+      "ok": false,
+      "exitCode": 1,
+      "signal": null,
+      "timedOut": false,
+      "orphaned": false,
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\nProgress: resolved 252, reused 0, downloaded 0, added 0\n[WARN] 1 deprecated subdependencies found: whatwg-encoding@3.1.1\n\ndependencies:\n+ @bytechain.cn/colamd-themes 0.8.33\n\nPackages: +262\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 261, reused 0, downloaded 96, added 4\nProgress: resolved 261, reused 0, downloaded 261, added 262, done\n[ERR_PNPM_IGNORED_BUILDS] Ignored build scripts: puppeteer@24.43.1\n\nRun \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.\n",
+      "stderr": "Command failed with exit code 1: pnpm add '@bytechain.cn/colamd-themes@0.8.33'dsh: plugin command failed; diagnostics: /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-gEdM9K/home/profiles/health-smoke/.plugin-manager/logs/operation-ns6Ao8/pnpm.log\n",
+      "truncated": false
+    }
+  ],
+  "tool": {
+    "name": "dsh-plugin-health",
+    "version": "3.4.1"
+  },
+  "runtimeEnv": {
+    "node": "v22.24.0",
+    "platform": "linux",
+    "arch": "x64",
+    "pnpm": "11.7.0",
+    "cordis": null
+  },
+  "subjects": [
+    {
+      "name": "@bytechain.cn/colamd-themes",
+      "version": "0.8.33",
+      "integrity": "sha512-wUIGARqqYHd2nTn6C72GkBH/XOWOEs3H2IZ+YhN0Xa/qeYBtVyv7gz1bFd8eCcOSUZXeJg7x0K2maFrJMiOxvw==",
+      "resolution": "registry"
+    }
+  ],
+  "env": {
+    "mode": "clean",
+    "passed": [
+      "XDG_CONFIG_HOME",
+      "PNPM_HOME",
+      "HOME",
+      "LANG",
+      "PATH",
+      "CI",
+      "DSH_HOME",
+      "DSH_TELEMETRY_DISABLED"
+    ]
+  },
+  "failure": {
+    "stage": "install",
+    "kind": "build-scripts-blocked",
+    "detail": "[ERR_PNPM_IGNORED_BUILDS] Ignored build scripts: puppeteer@24.43.1"
+  },
+  "level": null,
+  "declared": false,
+  "footprintDelta": null,
+  "bypassed": true,
+  "bypass": {
+    "level": "V1",
+    "failure": {
+      "stage": "install",
+      "kind": "build-scripts-blocked",
+      "detail": "[ERR_PNPM_IGNORED_BUILDS] Ignored build scripts: puppeteer@24.43.1"
+    }
+  }
+}

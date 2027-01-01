@@ -1,36 +1,49 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T16:19:12.278Z",
+  "generatedAt": "2027-01-01T17:35:46.783Z",
   "hostVersion": "0.3.0-rc.5",
-  "plugin": "dsh-claude-style@0.24.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-qop3DW",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-qop3DW/home",
+  "plugin": "dsh-claude-style@0.25.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-kVZkoS",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-kVZkoS/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
-      "name": "install",
-      "startedAt": "2026-12-27T16:19:12.779Z",
-      "durationMs": 2062,
+      "name": "allow-version",
+      "startedAt": "2027-01-01T17:35:47.330Z",
+      "durationMs": 236,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-claude-style 0.24.0\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 1s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-qop3DW/home/profiles/health-smoke\n",
+      "stdout": "dsh: allowed dsh-claude-style@0.25.0 for DSH 0.3.0-rc.5\n",
+      "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
+      "truncated": false
+    },
+    {
+      "name": "install",
+      "startedAt": "2027-01-01T17:35:47.566Z",
+      "durationMs": 1875,
+      "ok": true,
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "orphaned": false,
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-claude-style 0.25.0\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 897ms using pnpm v11.7.0\n",
+      "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-27T16:19:14.842Z",
-      "durationMs": 3144,
+      "startedAt": "2027-01-01T17:35:49.444Z",
+      "durationMs": 3346,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:44279/?token=IYbighMEFGvaoQxbUoBW6YBDgs0tPPh6zXMkfVjAnPU\n",
+      "stdout": "dsh web: http://127.0.0.1:43495/?token=cgiaYSrT7mqVsxZWLR01Ng_gazCfip6BtVsAy8qSYjI\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1444,7 +1457,7 @@
               "disabled": false
             },
             {
-              "id": "e76a32e4",
+              "id": "e5339753",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2476,7 +2489,7 @@
               "state": 2
             },
             {
-              "id": "e76a32e4",
+              "id": "e5339753",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2499,8 +2512,8 @@
   "subjects": [
     {
       "name": "dsh-claude-style",
-      "version": "0.24.0",
-      "integrity": "sha512-a7+BRR5DFF8DGTp+QVAxH5kZtkS+7+sAYf3+17IvLQVl4pgvdNL97p0C+urufYVBsb7otgWB1jmTaHhblr+NIA==",
+      "version": "0.25.0",
+      "integrity": "sha512-4f+cSN1oLMXvEAkcsoaq8ubjyhKkZxisH9a+aBIPjvlGxy/bpu8mTFClEfZoMfBRFv4NE+m/T7q/K7OL3VPPqA==",
       "resolution": "registry"
     }
   ],
@@ -2520,8 +2533,8 @@
   "hostBundles": [
     "@deepseek-ai/dsh-web-app"
   ],
-  "level": "V3",
-  "declared": true,
+  "level": null,
+  "declared": false,
   "footprintDelta": {
     "entries": [
       {
@@ -2531,7 +2544,7 @@
         "disabled": false
       },
       {
-        "id": "e76a32e4",
+        "id": "e5339753",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
@@ -2540,5 +2553,10 @@
     "tools": [],
     "toolsUnavailable": false,
     "baseline": "host"
+  },
+  "bypassed": true,
+  "bypass": {
+    "level": "V3",
+    "failure": null
   }
 }

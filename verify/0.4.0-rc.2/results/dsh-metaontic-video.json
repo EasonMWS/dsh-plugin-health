@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T18:54:54.177Z",
+  "generatedAt": "2027-01-01T17:31:03.709Z",
   "hostVersion": "0.4.0-rc.2",
-  "plugin": "dsh-metaontic-video@4.7.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-XUcm55",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-XUcm55/home",
+  "plugin": "dsh-metaontic-video@4.7.9",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Vu5rgX",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Vu5rgX/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-29T18:54:54.572Z",
-      "durationMs": 1853,
+      "startedAt": "2027-01-01T17:31:04.236Z",
+      "durationMs": 2031,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-metaontic-video 4.7.0\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-metaontic-video@4.7.0\nDone in 1s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-XUcm55/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-metaontic-video 4.7.9\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-metaontic-video@4.7.9\nDone in 1s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Vu5rgX/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-29T18:54:56.426Z",
-      "durationMs": 2141,
+      "startedAt": "2027-01-01T17:31:06.269Z",
+      "durationMs": 3928,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:46455/?token=Z6IzBi2yENlP0_7rt_mg_cjGpjmOrKzpcTozLgDDfyA\n",
+      "stdout": "dsh web: http://127.0.0.1:35219/?token=WPLGLoO6qyo9vFXAueSu5JaOAbA_8V-3zB_bFyRiRIk\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -39,12 +39,6 @@
         "hostCordis": "4.3.0",
         "footprint": {
           "entries": [
-            {
-              "id": "99620390",
-              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-              "state": 2,
-              "disabled": false
-            },
             {
               "id": "include",
               "name": "cordis:include",
@@ -1502,6 +1496,12 @@
               "name": "@deepseek-ai/dsh-agent-preset",
               "state": 2,
               "disabled": false
+            },
+            {
+              "id": "a8e5583f",
+              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+              "state": 2,
+              "disabled": false
             }
           ],
           "tools": [
@@ -1531,11 +1531,6 @@
         "assertions": {
           "bootOnly": true,
           "activeEntries": [
-            {
-              "id": "99620390",
-              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-              "state": 2
-            },
             {
               "id": "include",
               "name": "cordis:include",
@@ -2600,6 +2595,11 @@
               "id": "preset-cordis",
               "name": "@deepseek-ai/dsh-agent-preset",
               "state": 2
+            },
+            {
+              "id": "a8e5583f",
+              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+              "state": 2
             }
           ]
         }
@@ -2620,8 +2620,8 @@
   "subjects": [
     {
       "name": "dsh-metaontic-video",
-      "version": "4.7.0",
-      "integrity": "sha512-Zbx6p9JJbJC/O3l0PrQnRki59Kc5n6T3CYQg0pXBAj+gl87qrcDrDBYoh48KYcu9p587dbA3xXny9lM6yjJ5oA==",
+      "version": "4.7.9",
+      "integrity": "sha512-qDESSHvIVBRk0qbrCmBddYPvSSwOgrW61B85ErM6py+68wgQfo0d07iFqD1L63XxbCZUg44br9KUBEmMMQmBGQ==",
       "resolution": "registry"
     }
   ],
@@ -2646,12 +2646,6 @@
   "footprintDelta": {
     "entries": [
       {
-        "id": "99620390",
-        "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-        "state": 2,
-        "disabled": false
-      },
-      {
         "id": "metaontic-video",
         "name": "dsh-metaontic-video",
         "state": 2,
@@ -2666,6 +2660,12 @@
       {
         "id": "preset-video-director",
         "name": "dsh-metaontic-video/presets/video-director",
+        "state": 2,
+        "disabled": false
+      },
+      {
+        "id": "a8e5583f",
+        "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }

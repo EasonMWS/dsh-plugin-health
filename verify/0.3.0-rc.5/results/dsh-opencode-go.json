@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T19:00:50.640Z",
+  "generatedAt": "2027-01-01T17:35:59.810Z",
   "hostVersion": "0.3.0-rc.5",
-  "plugin": "dsh-opencode-go@0.7.15",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-MNRVHe",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-MNRVHe/home",
+  "plugin": "dsh-opencode-go@0.7.16",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-1cXX4s",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-1cXX4s/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-29T19:00:51.017Z",
-      "durationMs": 4392,
+      "startedAt": "2027-01-01T17:36:00.303Z",
+      "durationMs": 4351,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\nProgress: resolved 38, reused 0, downloaded 0, added 0\n[WARN] 1 deprecated subdependencies found: node-domexception@1.0.0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-opencode-go 0.7.15\n\nPackages: +70\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 70, reused 3, downloaded 65, added 9\nProgress: resolved 70, reused 3, downloaded 67, added 70, done\nDone in 3.4s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-MNRVHe/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\nProgress: resolved 36, reused 0, downloaded 0, added 0\n[WARN] 1 deprecated subdependencies found: node-domexception@1.0.0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-opencode-go 0.7.16\n\nPackages: +70\n++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 70, reused 3, downloaded 64, added 9\nProgress: resolved 70, reused 3, downloaded 67, added 70, done\nDone in 3.3s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-1cXX4s/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-29T19:00:55.539Z",
-      "durationMs": 3528,
+      "startedAt": "2027-01-01T17:36:04.675Z",
+      "durationMs": 4452,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:40735/?token=5WNMvd9Vcl1yEXgmDIyZf_5FMdInWD-WznDTCnVzgsE\n",
+      "stdout": "dsh web: http://127.0.0.1:43179/?token=B7ham5eB55UVoL2S89B4sv0wXgjBq6vIKHR_3e33f8U\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -39,12 +39,6 @@
         "hostCordis": "4.2.1",
         "footprint": {
           "entries": [
-            {
-              "id": "88793540",
-              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-              "state": 2,
-              "disabled": false
-            },
             {
               "id": "include",
               "name": "cordis:include",
@@ -1448,6 +1442,12 @@
               "name": "@deepseek-ai/dsh-agent-preset",
               "state": 2,
               "disabled": false
+            },
+            {
+              "id": "92ec2869",
+              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+              "state": 2,
+              "disabled": false
             }
           ],
           "tools": [
@@ -1465,11 +1465,6 @@
         "assertions": {
           "bootOnly": true,
           "activeEntries": [
-            {
-              "id": "88793540",
-              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-              "state": 2
-            },
             {
               "id": "include",
               "name": "cordis:include",
@@ -2479,6 +2474,11 @@
               "id": "preset-cordis",
               "name": "@deepseek-ai/dsh-agent-preset",
               "state": 2
+            },
+            {
+              "id": "92ec2869",
+              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+              "state": 2
             }
           ]
         }
@@ -2499,8 +2499,8 @@
   "subjects": [
     {
       "name": "dsh-opencode-go",
-      "version": "0.7.15",
-      "integrity": "sha512-1rVy4DEcteap6xoQTodSLyyKE4sR4rZKWgGp2gUkK9S+OpteFbH32ah7KoLhUdJg+rnXzAtZNM07/HcnqjVw1w==",
+      "version": "0.7.16",
+      "integrity": "sha512-Pj8XXv2UcW7fPX065Q9JGkTpfM2I1xN8oiplSnMMq1sBn4sAhQ7miL7o6Y+qFrqJB6fsUJ3W6D1q/QT+SsWMJg==",
       "resolution": "registry"
     }
   ],
@@ -2525,14 +2525,14 @@
   "footprintDelta": {
     "entries": [
       {
-        "id": "88793540",
-        "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+        "id": "opencode-go",
+        "name": "dsh-opencode-go",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "opencode-go",
-        "name": "dsh-opencode-go",
+        "id": "92ec2869",
+        "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }

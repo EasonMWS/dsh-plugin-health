@@ -1,49 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T18:54:38.864Z",
+  "generatedAt": "2027-01-01T17:30:49.544Z",
   "hostVersion": "0.4.0-rc.2",
-  "plugin": "@wjj865-code/dsh-orchestrator@3.0.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-rirlTw",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-rirlTw/home",
+  "plugin": "@wjj865-code/dsh-orchestrator@3.4.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-zmGjEp",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-zmGjEp/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
-      "name": "allow-version",
-      "startedAt": "2026-12-29T18:54:39.250Z",
-      "durationMs": 138,
-      "ok": true,
-      "exitCode": 0,
-      "signal": null,
-      "timedOut": false,
-      "orphaned": false,
-      "stdout": "dsh: allowed @wjj865-code/dsh-orchestrator@3.0.0 for DSH 0.4.0-rc.2\n",
-      "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
-      "truncated": false
-    },
-    {
       "name": "install",
-      "startedAt": "2026-12-29T18:54:39.496Z",
-      "durationMs": 2291,
+      "startedAt": "2027-01-01T17:30:50.044Z",
+      "durationMs": 2568,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ @wjj865-code/dsh-orchestrator 3.0.0\n\nPackages: +5\n+++++\nProgress: resolved 5, reused 3, downloaded 2, added 5, done\nDone in 1.4s using pnpm v11.7.0\n",
-      "stderr": "",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ @wjj865-code/dsh-orchestrator 3.4.0\n\nPackages: +5\n+++++\nProgress: resolved 5, reused 0, downloaded 5, added 5, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  @wjj865-code/dsh-orchestrator@3.4.0\nDone in 1.4s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-zmGjEp/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-29T18:54:41.791Z",
-      "durationMs": 2905,
+      "startedAt": "2027-01-01T17:30:52.618Z",
+      "durationMs": 4384,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:37449/?token=wx1xe68ULEaBUYtneBDpEy_1fyTshmD-Q2NkXeKvFjM\n",
+      "stdout": "dsh web: http://127.0.0.1:39187/?token=R8objuv32esDMxUyxF37qOR89WMuIRiSppe65E4DYF0\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1565,7 +1552,7 @@
               "disabled": false
             },
             {
-              "id": "6f05d9ac",
+              "id": "c5fe9a33",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2699,7 +2686,7 @@
               "state": 2
             },
             {
-              "id": "6f05d9ac",
+              "id": "c5fe9a33",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2722,8 +2709,8 @@
   "subjects": [
     {
       "name": "@wjj865-code/dsh-orchestrator",
-      "version": "3.0.0",
-      "integrity": "sha512-B7IXqvebijW/82g+1ICZacfMjsYHOngryGLBwQVX8Zg0TUUF/BmVreMsxeVsbQwmZAzslDyCddobH0mX82L4Iw==",
+      "version": "3.4.0",
+      "integrity": "sha512-QzFul8rDnu1KvkqY7JLWygy5iReNmA4Ma8OaXheVbt/dAcVbw4Th48Z3rBEIgDr+TOvCPEb7zbiNmupclSoNnw==",
       "resolution": "registry"
     }
   ],
@@ -2743,8 +2730,8 @@
   "hostBundles": [
     "@deepseek-ai/dsh-web-app"
   ],
-  "level": null,
-  "declared": false,
+  "level": "V3",
+  "declared": true,
   "footprintDelta": {
     "entries": [
       {
@@ -2820,7 +2807,7 @@
         "disabled": false
       },
       {
-        "id": "6f05d9ac",
+        "id": "c5fe9a33",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
@@ -2832,10 +2819,5 @@
     ],
     "toolsUnavailable": false,
     "baseline": "host"
-  },
-  "bypassed": true,
-  "bypass": {
-    "level": "V3",
-    "failure": null
   }
 }

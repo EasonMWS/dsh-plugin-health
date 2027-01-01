@@ -1,49 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T18:55:51.418Z",
+  "generatedAt": "2027-01-01T17:31:08.473Z",
   "hostVersion": "0.4.0-rc.2",
-  "plugin": "misakanet@3.56.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-DcGdWs",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-DcGdWs/home",
+  "plugin": "misakanet@3.72.4",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-zA8nrI",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-zA8nrI/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
-      "name": "allow-version",
-      "startedAt": "2026-12-29T18:55:51.697Z",
-      "durationMs": 122,
-      "ok": true,
-      "exitCode": 0,
-      "signal": null,
-      "timedOut": false,
-      "orphaned": false,
-      "stdout": "dsh: allowed misakanet@3.56.0 for DSH 0.4.0-rc.2\n",
-      "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
-      "truncated": false
-    },
-    {
       "name": "install",
-      "startedAt": "2026-12-29T18:55:51.819Z",
-      "durationMs": 1392,
+      "startedAt": "2027-01-01T17:31:08.775Z",
+      "durationMs": 1327,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ misakanet 3.56.0\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  misakanet@3.56.0\nDone in 775ms using pnpm v11.7.0\n",
-      "stderr": "",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ misakanet 3.72.4\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  misakanet@3.72.4\nDone in 720ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-zA8nrI/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-29T18:55:53.212Z",
-      "durationMs": 2278,
+      "startedAt": "2027-01-01T17:31:10.104Z",
+      "durationMs": 2682,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:42605/?token=KvuJN3QpyB_QMPijMCpuvurT_FsIZkxnmAA0AtSJ_JY\n",
+      "stdout": "dsh web: http://127.0.0.1:38137/?token=F2m5IWNSwa3iM6bP1BhAObpufk1RTVTJru1Dp4IJqaw\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1499,7 +1486,7 @@
               "disabled": false
             },
             {
-              "id": "e6c1ef0c",
+              "id": "ff12fb09",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2579,7 +2566,7 @@
               "state": 2
             },
             {
-              "id": "e6c1ef0c",
+              "id": "ff12fb09",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2602,8 +2589,8 @@
   "subjects": [
     {
       "name": "misakanet",
-      "version": "3.56.0",
-      "integrity": "sha512-vims8sYBhuNKKqmB/cqPjjia3p71BaAe0L6ntYxXglgf8HBbBBxcdgLwxtGXmT4Bd+hlYTQVQUOjsmyVtjbMVA==",
+      "version": "3.72.4",
+      "integrity": "sha512-5vy6zrjdBGPedf8NUFXtt/GIrP95Z98nWGrJEwftlgvqT5tUSYL/zynYWV+2/2BM7fIdQwPaY4PYrViOvcKEoA==",
       "resolution": "registry"
     }
   ],
@@ -2623,8 +2610,8 @@
   "hostBundles": [
     "@deepseek-ai/dsh-web-app"
   ],
-  "level": null,
-  "declared": false,
+  "level": "V3",
+  "declared": true,
   "footprintDelta": {
     "entries": [
       {
@@ -2634,7 +2621,7 @@
         "disabled": false
       },
       {
-        "id": "e6c1ef0c",
+        "id": "ff12fb09",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
@@ -2647,10 +2634,5 @@
     ],
     "toolsUnavailable": false,
     "baseline": "host"
-  },
-  "bypassed": true,
-  "bypass": {
-    "level": "V3",
-    "failure": null
   }
 }

@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T19:00:43.922Z",
+  "generatedAt": "2027-01-01T17:36:04.978Z",
   "hostVersion": "0.3.0-rc.5",
-  "plugin": "@kenz1117/dsh-ui-usage-billing@1.8.18",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-b9tdcv",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-b9tdcv/home",
+  "plugin": "@kenz1117/dsh-ui-usage-billing@1.8.19",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-JhJi98",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-JhJi98/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-29T19:00:44.608Z",
-      "durationMs": 2027,
+      "startedAt": "2027-01-01T17:36:05.587Z",
+      "durationMs": 1922,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @kenz1117/dsh-ui-usage-billing 1.8.18\n\nPackages: +2\n++\nProgress: resolved 2, reused 0, downloaded 2, added 2, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  @kenz1117/dsh-ui-usage-billing@1.8.18\nDone in 1s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-b9tdcv/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @kenz1117/dsh-ui-usage-billing 1.8.19\n\nPackages: +2\n++\nProgress: resolved 2, reused 0, downloaded 2, added 2, done\nDone in 1s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-JhJi98/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-29T19:00:46.638Z",
-      "durationMs": 3976,
+      "startedAt": "2027-01-01T17:36:07.512Z",
+      "durationMs": 3902,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "[usage-billing] swallowed: reconcile-ref-missing\ndsh web: http://127.0.0.1:34161/?token=Tx8lnICUa2brY0efo9FtLKVySGenN4t4_N5PDSfGeXo\n[usage-billing] swallowed: ledger-main-unreadable\n",
-      "stderr": "[usage-billing] reprice fold after pricing refresh failed; next aggregate retries: Error: cannot get required service \"settings\" in inactive context\n    at Object.resolveChannelInventory (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-b9tdcv/home/profiles/health-smoke/node_modules/@kenz1117/dsh-ui-usage-billing/lib/index.js:14116:46)\n    at aggregateOnce (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-b9tdcv/home/profiles/health-smoke/node_modules/@kenz1117/dsh-ui-usage-billing/lib/index.js:6920:54)\n",
+      "stdout": "[usage-billing] swallowed: reconcile-ref-missing\ndsh web: http://127.0.0.1:41515/?token=_qkxVCptyIdWKoOvI0HuXomd7xg0D6ayiqnNq9-cZK0\n[usage-billing] swallowed: ledger-main-unreadable\n",
+      "stderr": "[usage-billing] reprice fold after pricing refresh failed; next aggregate retries: Error: cannot get required service \"settings\" in inactive context\n    at Object.resolveChannelInventory (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-JhJi98/home/profiles/health-smoke/node_modules/@kenz1117/dsh-ui-usage-billing/lib/index.js:14366:46)\n    at aggregateOnce (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-JhJi98/home/profiles/health-smoke/node_modules/@kenz1117/dsh-ui-usage-billing/lib/index.js:6927:54)\n",
       "truncated": false,
       "details": {
         "ok": true,
@@ -1444,7 +1444,7 @@
               "disabled": false
             },
             {
-              "id": "bc7f5ec7",
+              "id": "a14930f9",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2476,7 +2476,7 @@
               "state": 2
             },
             {
-              "id": "bc7f5ec7",
+              "id": "a14930f9",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2499,8 +2499,8 @@
   "subjects": [
     {
       "name": "@kenz1117/dsh-ui-usage-billing",
-      "version": "1.8.18",
-      "integrity": "sha512-I/rKXKiM67x5IAAYyhfxXzOvbkPKxv2AQ4o3STs6OCrJAooUA+25E2zlBp+3MWZIth2zzuSlD/dNQG+753zJPg==",
+      "version": "1.8.19",
+      "integrity": "sha512-9Z5CKolqrNqzZBLBr0bXy8vvAjep9DsmMI48stYouEY+PT5ad1f6kqYKuC/vJjLB066Q0RTPCNKAFfayHT4mng==",
       "resolution": "registry"
     }
   ],
@@ -2531,7 +2531,7 @@
         "disabled": false
       },
       {
-        "id": "bc7f5ec7",
+        "id": "a14930f9",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T19:01:28.964Z",
+  "generatedAt": "2027-01-01T17:36:41.252Z",
   "hostVersion": "0.3.0-rc.5",
-  "plugin": "dsh-connect-doubao@1.0.1",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-sLkM0p",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-sLkM0p/home",
+  "plugin": "dsh-connect-doubao@3.1.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-duTQQR",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-duTQQR/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-29T19:01:29.406Z",
-      "durationMs": 1626,
+      "startedAt": "2027-01-01T17:36:41.752Z",
+      "durationMs": 1852,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-connect-doubao 1.0.1\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-connect-doubao@1.0.1\nDone in 780ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-sLkM0p/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-connect-doubao 3.1.0\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-connect-doubao@3.1.0\nDone in 829ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-duTQQR/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-29T19:01:31.034Z",
-      "durationMs": 3351,
+      "startedAt": "2027-01-01T17:36:43.606Z",
+      "durationMs": 3715,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:38427/?token=ryIHktVmC86CtwAeAlJ6lObAPi2xqCar8yjNcXVzPxI\n",
+      "stdout": "dsh web: http://127.0.0.1:46713/?token=KH2jP_bypgKzets7h4Mk89FV9b5aQ9BPqLANyq-Rp2E\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1444,13 +1444,19 @@
               "disabled": false
             },
             {
-              "id": "4d9ed3e2",
+              "id": "aa884346",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
           "tools": [
+            "doubao_generate_image",
+            "doubao_generate_music",
+            "doubao_generate_video",
+            "doubao_mediakit",
+            "doubao_office_doc",
+            "doubao_visualize",
             "team_task_create",
             "team_task_get",
             "team_task_list",
@@ -2476,7 +2482,7 @@
               "state": 2
             },
             {
-              "id": "4d9ed3e2",
+              "id": "aa884346",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2499,8 +2505,8 @@
   "subjects": [
     {
       "name": "dsh-connect-doubao",
-      "version": "1.0.1",
-      "integrity": "sha512-acbv8FTp67aIc+N187+57eoLX2u5F67Hzn1oRERiGYrkVc0tWp403NrFd/oCCHwuP9wGwFkhbdR0z0aUqdq6Kg==",
+      "version": "3.1.0",
+      "integrity": "sha512-n8Jl5laaIOCElNC9rIkVjZlzGK8ppXZZECktA6r4ygovDrRv/oZzQghG6C+IA7qFlu6Zw/4W1TvShe12IAN6XA==",
       "resolution": "registry"
     }
   ],
@@ -2531,13 +2537,20 @@
         "disabled": false
       },
       {
-        "id": "4d9ed3e2",
+        "id": "aa884346",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
-    "tools": [],
+    "tools": [
+      "doubao_generate_image",
+      "doubao_generate_music",
+      "doubao_generate_video",
+      "doubao_mediakit",
+      "doubao_office_doc",
+      "doubao_visualize"
+    ],
     "toolsUnavailable": false,
     "baseline": "host"
   }

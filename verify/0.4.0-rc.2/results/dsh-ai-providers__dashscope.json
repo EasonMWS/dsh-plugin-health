@@ -1,49 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T18:54:27.724Z",
+  "generatedAt": "2027-01-01T17:30:24.978Z",
   "hostVersion": "0.4.0-rc.2",
-  "plugin": "@dsh-ai-providers/dashscope@0.10.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Uxwl3l",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Uxwl3l/home",
+  "plugin": "@dsh-ai-providers/dashscope@0.11.0",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-kKH5ui",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-kKH5ui/home",
   "profile": "health-smoke",
   "ok": false,
   "stages": [
     {
-      "name": "allow-version",
-      "startedAt": "2026-12-29T18:54:27.971Z",
-      "durationMs": 97,
-      "ok": true,
-      "exitCode": 0,
-      "signal": null,
-      "timedOut": false,
-      "orphaned": false,
-      "stdout": "dsh: allowed @dsh-ai-providers/dashscope@0.10.0 for DSH 0.4.0-rc.2\n",
-      "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
-      "truncated": false
-    },
-    {
       "name": "install",
-      "startedAt": "2026-12-29T18:54:28.068Z",
-      "durationMs": 1963,
+      "startedAt": "2027-01-01T17:30:25.271Z",
+      "durationMs": 2201,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @dsh-ai-providers/dashscope 0.10.0\n\nPackages: +4\n++++\nProgress: resolved 4, reused 0, downloaded 4, added 4, done\nDone in 1.4s using pnpm v11.7.0\n",
-      "stderr": "",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @dsh-ai-providers/dashscope 0.11.0\n\nPackages: +4\n++++\nProgress: resolved 4, reused 0, downloaded 4, added 4, done\nDone in 1.5s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-kKH5ui/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-29T18:54:30.033Z",
-      "durationMs": 2498,
+      "startedAt": "2027-01-01T17:30:27.481Z",
+      "durationMs": 2543,
       "ok": false,
       "exitCode": 1,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:35099/?token=RauCRuI5oU_3CkU3s9qp0-Jct0ls01MvRWYFv3j90qE\n",
+      "stdout": "dsh web: http://127.0.0.1:35847/?token=H2occo1nqSm8T3VsbTIqQ1liU9aJ09LeP1cpve9y4v0\n",
       "stderr": "dsh: warning: 1 entry did not activate\nai-dashscope (@dsh-ai-providers/dashscope): pending (waiting for service: aiProviders)\n",
       "truncated": false,
       "details": {
@@ -1499,7 +1486,7 @@
               "disabled": false
             },
             {
-              "id": "436a73ca",
+              "id": "2f653a82",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1535,8 +1522,8 @@
   "subjects": [
     {
       "name": "@dsh-ai-providers/dashscope",
-      "version": "0.10.0",
-      "integrity": "sha512-2ZUsHk1/4j8J807UCERivv3JmkK2UpWVtdiPQhX6rJ59FJkKKF+4DMOvgaLdmNhdkFkFgCzg3Vlj6HNvQmcifg==",
+      "version": "0.11.0",
+      "integrity": "sha512-WWuWfs/FWHu/Cv7/hET4PHUESHoxNjcDy3az2/KZlv8JnCeN+IvaSaYEiTF65nwsF0TwWn7DmurIylmO/uDDcg==",
       "resolution": "registry"
     }
   ],
@@ -1561,8 +1548,8 @@
     "kind": "missing-service",
     "detail": "ai-dashscope (@dsh-ai-providers/dashscope): fiber state 0, waiting for aiProviders"
   },
-  "level": null,
-  "declared": false,
+  "level": "V2",
+  "declared": true,
   "footprintDelta": {
     "entries": [
       {
@@ -1572,7 +1559,7 @@
         "disabled": false
       },
       {
-        "id": "436a73ca",
+        "id": "2f653a82",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
@@ -1581,14 +1568,5 @@
     "tools": [],
     "toolsUnavailable": false,
     "baseline": "host"
-  },
-  "bypassed": true,
-  "bypass": {
-    "level": "V2",
-    "failure": {
-      "stage": "runtime",
-      "kind": "missing-service",
-      "detail": "ai-dashscope (@dsh-ai-providers/dashscope): fiber state 0, waiting for aiProviders"
-    }
   }
 }

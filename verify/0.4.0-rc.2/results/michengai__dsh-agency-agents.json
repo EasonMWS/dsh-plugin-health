@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T18:54:56.977Z",
+  "generatedAt": "2027-01-01T17:30:26.653Z",
   "hostVersion": "0.4.0-rc.2",
-  "plugin": "@michengai/dsh-agency-agents@1.6.5",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-wDrshj",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-wDrshj/home",
+  "plugin": "@michengai/dsh-agency-agents@1.6.7",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-FvzkOt",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-FvzkOt/home",
   "profile": "health-smoke",
   "ok": false,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-29T18:54:57.605Z",
-      "durationMs": 2829,
+      "startedAt": "2027-01-01T17:30:27.286Z",
+      "durationMs": 2453,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @michengai/dsh-agency-agents 1.6.5\n\nPackages: +2\n++\nProgress: resolved 2, reused 0, downloaded 2, added 2, done\nDone in 1.5s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-wDrshj/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @michengai/dsh-agency-agents 1.6.7\n\nPackages: +2\n++\nProgress: resolved 2, reused 0, downloaded 2, added 2, done\nDone in 1.3s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-FvzkOt/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-29T18:55:00.439Z",
-      "durationMs": 4105,
+      "startedAt": "2027-01-01T17:30:29.766Z",
+      "durationMs": 3568,
       "ok": false,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
       "stdout": "",
-      "stderr": "dsh: warning: 1 entry did not activate\nagency-agents (@michengai/dsh-agency-agents): Error: This host has no live-updating agency-agents config fields, so the plugin cannot save the enabled list.\n    at new apply (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-wDrshj/home/profiles/health-smoke/node_modules/@michengai/dsh-agency-agents/lib/src-CkJyk95O.js:5358:42)\n    at Fiber.execute (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:398:24)\n    at file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:500:34\n",
+      "stderr": "dsh: warning: 1 entry did not activate\nagency-agents (@michengai/dsh-agency-agents): Error: This host has no live-updating agency-agents config fields, so the plugin cannot save the enabled list.\n    at new apply (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-FvzkOt/home/profiles/health-smoke/node_modules/@michengai/dsh-agency-agents/lib/src-C0TdwM8t.js:5362:42)\n    at Fiber.execute (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:398:24)\n    at file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/cordis/lib/index.js:500:34\n",
       "truncated": false,
       "details": {
         "ok": false,
@@ -1492,7 +1492,7 @@
               "disabled": false
             },
             {
-              "id": "4af1514c",
+              "id": "692e968f",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1523,8 +1523,8 @@
   "subjects": [
     {
       "name": "@michengai/dsh-agency-agents",
-      "version": "1.6.5",
-      "integrity": "sha512-vq6QDkq+foJ+fqa0AkKwRKqgEh1Hcg++nLVkf2E/BAYtHqfA/1M0+CVRN2HFmD90cCGgLZmchH/n6bbxtfkz/Q==",
+      "version": "1.6.7",
+      "integrity": "sha512-Rw5gVcYtEvb5UdPxTYhyeecCGMcuBkzmzeRqS+6tdVJY8oDw9nChV8KZ6CDJTH9V3qp0mNn/78fXo/BVjgUZSQ==",
       "resolution": "registry"
     }
   ],
@@ -1566,7 +1566,7 @@
         "disabled": false
       },
       {
-        "id": "4af1514c",
+        "id": "692e968f",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

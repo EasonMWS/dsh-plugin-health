@@ -1,50 +1,50 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T18:54:41.373Z",
+  "generatedAt": "2027-01-01T17:30:40.651Z",
   "hostVersion": "0.4.0-rc.2",
-  "plugin": "@mstar-harness/dsh@6.6.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Azj1nS",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Azj1nS/home",
+  "plugin": "@mstar-harness/dsh@7.1.1",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-cMJGbp",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-cMJGbp/home",
   "profile": "health-smoke",
   "ok": false,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-12-29T18:54:41.692Z",
-      "durationMs": 115,
+      "startedAt": "2027-01-01T17:30:41.293Z",
+      "durationMs": 272,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed @mstar-harness/dsh@6.6.0 for DSH 0.4.0-rc.2\n",
+      "stdout": "dsh: allowed @mstar-harness/dsh@7.1.1 for DSH 0.4.0-rc.2\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-12-29T18:54:41.807Z",
-      "durationMs": 1494,
+      "startedAt": "2027-01-01T17:30:41.600Z",
+      "durationMs": 2528,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @mstar-harness/dsh 6.6.0\n\nPackages: +2\n++\nProgress: resolved 2, reused 0, downloaded 2, added 2, done\nDone in 842ms using pnpm v11.7.0\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @mstar-harness/dsh 7.1.1\n\nPackages: +2\n++\nProgress: resolved 2, reused 0, downloaded 2, added 2, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  @mstar-harness/dsh@7.1.1\nDone in 1.4s using pnpm v11.7.0\n",
       "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-29T18:54:43.306Z",
-      "durationMs": 4041,
+      "startedAt": "2027-01-01T17:30:44.131Z",
+      "durationMs": 3774,
       "ok": false,
       "exitCode": 1,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:40031/?token=2s6cXw3UreKSYZaUQ6hvqbNvWvdVRGhr3bNbr8DhQaI\n",
-      "stderr": "dsh: warning: 1 entry did not activate\nmstar (@mstar-harness/dsh): failed to import: Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@mstar-harness/engine' imported from /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Azj1nS/home/profiles/health-smoke/node_modules/@mstar-harness/dsh/dist/index.js\n    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:314:9)\n    at packageResolve (node:internal/modules/esm/resolve:772:81)\n    at moduleResolve (node:internal/modules/esm/resolve:859:18)\n    at defaultResolve (node:internal/modules/esm/resolve:989:11)\n    at #cachedDefaultResolve (node:internal/modules/esm/loader:747:20)\n    at ModuleLoader.resolve (node:internal/modules/esm/loader:724:38)\n    at file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-app-boot/lib/index.js:2336:77\n    at adapted (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-app-boot/lib/index.js:2283:15)\n    at file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-app-boot/lib/index.js:2308:19\n    at ModuleLoader.wrapped [as resolve] (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-app-boot/lib/index.js:2338:71)\n",
+      "stdout": "dsh web: http://127.0.0.1:44441/?token=Y-0plvgo6uSkXaEGEDPL23G0t1jVbwMjxf6iZtCP9Co\n",
+      "stderr": "dsh: warning: 1 entry did not activate\nmstar (@mstar-harness/dsh): failed to import: Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@mstar-harness/engine' imported from /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-cMJGbp/home/profiles/health-smoke/node_modules/@mstar-harness/dsh/dist/index.js\n    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:314:9)\n    at packageResolve (node:internal/modules/esm/resolve:772:81)\n    at moduleResolve (node:internal/modules/esm/resolve:859:18)\n    at defaultResolve (node:internal/modules/esm/resolve:989:11)\n    at #cachedDefaultResolve (node:internal/modules/esm/loader:747:20)\n    at ModuleLoader.resolve (node:internal/modules/esm/loader:724:38)\n    at file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-app-boot/lib/index.js:2336:77\n    at adapted (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-app-boot/lib/index.js:2283:15)\n    at file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-app-boot/lib/index.js:2308:19\n    at ModuleLoader.wrapped [as resolve] (file:///home/runner/work/_temp/dsh-host/node_modules/@deepseek-ai/dsh-app-boot/lib/index.js:2338:71)\n",
       "truncated": false,
       "details": {
         "ok": false,
@@ -716,12 +716,6 @@
               "id": "mstar",
               "name": "@mstar-harness/dsh",
               "state": null,
-              "disabled": false
-            },
-            {
-              "id": "mstar-mcp",
-              "name": "@deepseek-ai/dsh-mcp-client",
-              "state": 2,
               "disabled": false
             },
             {
@@ -1505,37 +1499,13 @@
               "disabled": false
             },
             {
-              "id": "f711c50a",
+              "id": "f449b2c8",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
             }
           ],
           "tools": [
-            "list_mcp_resource_templates",
-            "list_mcp_resources",
-            "mcp__mstar__mstar_audit",
-            "mcp__mstar__mstar_dashboard",
-            "mcp__mstar__mstar_doctor",
-            "mcp__mstar__mstar_harness",
-            "mcp__mstar__mstar_host",
-            "mcp__mstar__mstar_issue",
-            "mcp__mstar__mstar_iteration",
-            "mcp__mstar__mstar_lint",
-            "mcp__mstar__mstar_milestone",
-            "mcp__mstar__mstar_plan",
-            "mcp__mstar__mstar_pr",
-            "mcp__mstar__mstar_review",
-            "mcp__mstar__mstar_roles",
-            "mcp__mstar__mstar_schema",
-            "mcp__mstar__mstar_sdd",
-            "mcp__mstar__mstar_session",
-            "mcp__mstar__mstar_status",
-            "mcp__mstar__mstar_verify",
-            "mcp__mstar__mstar_view",
-            "mcp__mstar__mstar_workflow",
-            "mcp__mstar__mstar_worktree",
-            "read_mcp_resource",
             "team_task_create",
             "team_task_get",
             "team_task_list",
@@ -1544,10 +1514,10 @@
           "toolsUnavailable": false
         },
         "hostContract": {
-          "checked": 211,
-          "active": 211
+          "checked": 210,
+          "active": 210
         },
-        "error": "AssertionError [ERR_ASSERTION]: profile entries did not activate:\nmstar (@mstar-harness/dsh): not loaded\n\n1 !== 0\n\n    at verifyActivation (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/src/runtime/worker.js:62:10)\n    at main (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/src/runtime/worker.js:262:5)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)"
+        "error": "AssertionError [ERR_ASSERTION]: profile entries did not activate:\nmstar (@mstar-harness/dsh): not loaded\n\n1 !== 0\n\n    at verifyActivation (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/src/runtime/worker.js:62:10)\n    at main (file:///home/runner/work/dsh-plugin-health/dsh-plugin-health/src/runtime/worker.js:262:5)"
       }
     }
   ],
@@ -1565,8 +1535,8 @@
   "subjects": [
     {
       "name": "@mstar-harness/dsh",
-      "version": "6.6.0",
-      "integrity": "sha512-S8QIN4GqPwkTYnR3qsFaV9dDrO1mP3fo3HXIBQNjYOFrgLY7l3l5WivBZv3F3OxD0uZJ8KPrLufCCRIAnSs9mA==",
+      "version": "7.1.1",
+      "integrity": "sha512-ImyNqszaKA4TpKs7d8VmsE8V0oYthDTZ/fPNldv7choKHjC71BSfsU4KsVtDsdaq8bGtZxOlj9NPjT+raWnurA==",
       "resolution": "registry"
     }
   ],
@@ -1589,7 +1559,7 @@
   "failure": {
     "stage": "runtime",
     "kind": "boot-import-error",
-    "detail": "mstar (@mstar-harness/dsh): failed to import: Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@mstar-harness/engine' imported from /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Azj1nS/home/profiles/health-smoke/node_modules/@mstar-harness/dsh/dist/index.js"
+    "detail": "mstar (@mstar-harness/dsh): failed to import: Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@mstar-harness/engine' imported from /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-cMJGbp/home/profiles/health-smoke/node_modules/@mstar-harness/dsh/dist/index.js"
   },
   "level": null,
   "declared": false,
@@ -1602,44 +1572,13 @@
         "disabled": false
       },
       {
-        "id": "mstar-mcp",
-        "name": "@deepseek-ai/dsh-mcp-client",
-        "state": 2,
-        "disabled": false
-      },
-      {
-        "id": "f711c50a",
+        "id": "f449b2c8",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       }
     ],
-    "tools": [
-      "list_mcp_resource_templates",
-      "list_mcp_resources",
-      "mcp__mstar__mstar_audit",
-      "mcp__mstar__mstar_dashboard",
-      "mcp__mstar__mstar_doctor",
-      "mcp__mstar__mstar_harness",
-      "mcp__mstar__mstar_host",
-      "mcp__mstar__mstar_issue",
-      "mcp__mstar__mstar_iteration",
-      "mcp__mstar__mstar_lint",
-      "mcp__mstar__mstar_milestone",
-      "mcp__mstar__mstar_plan",
-      "mcp__mstar__mstar_pr",
-      "mcp__mstar__mstar_review",
-      "mcp__mstar__mstar_roles",
-      "mcp__mstar__mstar_schema",
-      "mcp__mstar__mstar_sdd",
-      "mcp__mstar__mstar_session",
-      "mcp__mstar__mstar_status",
-      "mcp__mstar__mstar_verify",
-      "mcp__mstar__mstar_view",
-      "mcp__mstar__mstar_workflow",
-      "mcp__mstar__mstar_worktree",
-      "read_mcp_resource"
-    ],
+    "tools": [],
     "toolsUnavailable": false,
     "baseline": "host"
   },
@@ -1649,7 +1588,7 @@
     "failure": {
       "stage": "runtime",
       "kind": "boot-import-error",
-      "detail": "mstar (@mstar-harness/dsh): failed to import: Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@mstar-harness/engine' imported from /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Azj1nS/home/profiles/health-smoke/node_modules/@mstar-harness/dsh/dist/index.js"
+      "detail": "mstar (@mstar-harness/dsh): failed to import: Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@mstar-harness/engine' imported from /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-cMJGbp/home/profiles/health-smoke/node_modules/@mstar-harness/dsh/dist/index.js"
     }
   }
 }

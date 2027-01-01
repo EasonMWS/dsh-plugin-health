@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T18:55:44.397Z",
+  "generatedAt": "2027-01-01T17:31:26.796Z",
   "hostVersion": "0.4.0-rc.2",
-  "plugin": "lingshu-skill@6.41.86",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-mvkbLz",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-mvkbLz/home",
+  "plugin": "lingshu-skill@6.42.1",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-JaOyBZ",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-JaOyBZ/home",
   "profile": "health-smoke",
   "ok": false,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-29T18:55:44.759Z",
-      "durationMs": 1482,
+      "startedAt": "2027-01-01T17:31:27.155Z",
+      "durationMs": 1291,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ lingshu-skill 6.41.86\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  lingshu-skill@6.41.86\nDone in 751ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-mvkbLz/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ lingshu-skill 6.42.1\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 593ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-JaOyBZ/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-29T18:55:46.242Z",
-      "durationMs": 61006,
+      "startedAt": "2027-01-01T17:31:28.447Z",
+      "durationMs": 61061,
       "ok": false,
       "exitCode": 0,
       "signal": null,
       "timedOut": true,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:34393/?token=1XSInW44Lmw2O8xp6zW0wBxSbG7dV9uHoUmClWsQJtk\n",
+      "stdout": "dsh web: http://127.0.0.1:36915/?token=Gdv_KqBtE1bbuUxB2t26QhnUEnkH-H-PTz-Nr5lW0wM\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1486,7 +1486,7 @@
               "disabled": false
             },
             {
-              "id": "44851e3c",
+              "id": "5834d46b",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2563,7 +2563,7 @@
               "state": 2
             },
             {
-              "id": "44851e3c",
+              "id": "5834d46b",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2586,8 +2586,8 @@
   "subjects": [
     {
       "name": "lingshu-skill",
-      "version": "6.41.86",
-      "integrity": "sha512-GTh/GoSN8X8FpSww2PQvXqYUrnx77xLxiiZORrrpB5/Svsvg6JDqDuc3CLqAlj4LPF5Lpr4zd+LzGrKgJmApHg==",
+      "version": "6.42.1",
+      "integrity": "sha512-1NUhYeRlrTpDThuqbmWcMvLA7Gt8dVkRkZ4U2UJEYEQXQAJoKSkPZIszQXjxrp2sqObpqIEZef11Ma4gd+ssnQ==",
       "resolution": "registry"
     }
   ],
@@ -2610,7 +2610,7 @@
   "failure": {
     "stage": "runtime",
     "kind": "shutdown-hang",
-    "detail": "dsh web: http://127.0.0.1:34393/?token=1XSInW44Lmw2O8xp6zW0wBxSbG7dV9uHoUmClWsQJtk"
+    "detail": "dsh web: http://127.0.0.1:36915/?token=Gdv_KqBtE1bbuUxB2t26QhnUEnkH-H-PTz-Nr5lW0wM"
   },
   "level": "V2",
   "declared": true,
@@ -2623,7 +2623,7 @@
         "disabled": false
       },
       {
-        "id": "44851e3c",
+        "id": "5834d46b",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

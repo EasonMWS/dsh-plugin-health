@@ -1,49 +1,49 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T18:54:30.384Z",
+  "generatedAt": "2027-01-01T17:30:33.791Z",
   "hostVersion": "0.4.0-rc.2",
-  "plugin": "@240xu/dsh-websearch@2.47.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-paMUPP",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-paMUPP/home",
+  "plugin": "@240xu/dsh-websearch@2.47.1",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-b5IBXn",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-b5IBXn/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "allow-version",
-      "startedAt": "2026-12-29T18:54:30.703Z",
-      "durationMs": 136,
+      "startedAt": "2027-01-01T17:30:34.472Z",
+      "durationMs": 219,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh: allowed @240xu/dsh-websearch@2.47.0 for DSH 0.4.0-rc.2\n",
+      "stdout": "dsh: allowed @240xu/dsh-websearch@2.47.1 for DSH 0.4.0-rc.2\n",
       "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
       "truncated": false
     },
     {
       "name": "install",
-      "startedAt": "2026-12-29T18:54:30.839Z",
-      "durationMs": 1427,
+      "startedAt": "2027-01-01T17:30:34.691Z",
+      "durationMs": 2246,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @240xu/dsh-websearch 2.47.0\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  @240xu/dsh-websearch@2.47.0\nDone in 786ms using pnpm v11.7.0\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @240xu/dsh-websearch 2.47.1\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nDone in 1.2s using pnpm v11.7.0\n",
       "stderr": "",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-29T18:54:32.275Z",
-      "durationMs": 2215,
+      "startedAt": "2027-01-01T17:30:36.950Z",
+      "durationMs": 4069,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:43719/?token=U18r0j86Caz1PR0a50JX_5qeKrWk9Ds9GqdBy9nN0yo\n",
+      "stdout": "dsh web: http://127.0.0.1:34533/?token=zAnI_0xpL6ouLUomuz5a4o83O8xJA9SkzK_cJfZugXY\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1499,7 +1499,7 @@
               "disabled": false
             },
             {
-              "id": "01aaa494",
+              "id": "f7e9f6df",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2576,7 +2576,7 @@
               "state": 2
             },
             {
-              "id": "01aaa494",
+              "id": "f7e9f6df",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2599,8 +2599,8 @@
   "subjects": [
     {
       "name": "@240xu/dsh-websearch",
-      "version": "2.47.0",
-      "integrity": "sha512-wwiVK6xBLJa5TCsGQdtD/gF4hQeUAmZ8nejPelpYz6+ph86hMOFe6440Go2/Ongjlu1V64aC7e16FrMzJmiKEA==",
+      "version": "2.47.1",
+      "integrity": "sha512-oTQrGDwKhJqYUWYr18nLTNvM0XtZtNvmI86dzeBgjsPLC1Xjzu3SDBAKdS95DJo9BiO11cufLoy4k4z7BctMKw==",
       "resolution": "registry"
     }
   ],
@@ -2631,7 +2631,7 @@
         "disabled": false
       },
       {
-        "id": "01aaa494",
+        "id": "f7e9f6df",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

@@ -1,49 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T18:55:56.436Z",
+  "generatedAt": "2027-01-01T17:30:37.071Z",
   "hostVersion": "0.4.0-rc.2",
-  "plugin": "dsh-mnemon@1.0.9",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-misClR",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-misClR/home",
+  "plugin": "dsh-mnemon@1.0.13",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-4rOL9j",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-4rOL9j/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
-      "name": "allow-version",
-      "startedAt": "2026-12-29T18:55:56.936Z",
-      "durationMs": 262,
-      "ok": true,
-      "exitCode": 0,
-      "signal": null,
-      "timedOut": false,
-      "orphaned": false,
-      "stdout": "dsh: allowed dsh-mnemon@1.0.9 for DSH 0.4.0-rc.2\n",
-      "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
-      "truncated": false
-    },
-    {
       "name": "install",
-      "startedAt": "2026-12-29T18:55:57.198Z",
-      "durationMs": 2532,
+      "startedAt": "2027-01-01T17:30:37.410Z",
+      "durationMs": 1563,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-mnemon 1.0.9\n\nPackages: +27\n+++++++++++++++++++++++++++\nProgress: resolved 27, reused 5, downloaded 22, added 27, done\nDone in 1.5s using pnpm v11.7.0\n",
-      "stderr": "",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-mnemon 1.0.13\n\nPackages: +27\n+++++++++++++++++++++++++++\nProgress: resolved 27, reused 4, downloaded 23, added 27, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-mnemon@1.0.13\nDone in 835ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-4rOL9j/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-29T18:55:59.743Z",
-      "durationMs": 4170,
+      "startedAt": "2027-01-01T17:30:38.981Z",
+      "durationMs": 2175,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:42369/?token=ldcTWx4fIQI8UETbKP9dxirm4GnkgOyCtqUo1KZzWmw\n",
+      "stdout": "dsh web: http://127.0.0.1:37209/?token=pQM0IlIwGx3y2xw7oGTD-GP3ASKQiguWSjpRGdYdpkM\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1571,7 +1558,7 @@
               "disabled": true
             },
             {
-              "id": "0918b349",
+              "id": "6b0b36bc",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2695,7 +2682,7 @@
               "state": 2
             },
             {
-              "id": "0918b349",
+              "id": "6b0b36bc",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2718,8 +2705,8 @@
   "subjects": [
     {
       "name": "dsh-mnemon",
-      "version": "1.0.9",
-      "integrity": "sha512-Pd0Np2lCnAwuu7+d53O04y70gOc6hX4cpDAy7JAkzyktnfFKzIDgOoTcNwuG4O5koLa51aSD9catMlfzRKMU+g==",
+      "version": "1.0.13",
+      "integrity": "sha512-pXKj86FdRP7utPfaTF+hAoDvgy6rrzwD23ivdPdU63uU6vk11EMU11XQKbvTOFbWUO7Z6Z+wPW46DH1zVE28tw==",
       "resolution": "registry"
     }
   ],
@@ -2739,8 +2726,8 @@
   "hostBundles": [
     "@deepseek-ai/dsh-web-app"
   ],
-  "level": null,
-  "declared": false,
+  "level": "V3",
+  "declared": true,
   "footprintDelta": {
     "entries": [
       {
@@ -2822,7 +2809,7 @@
         "disabled": true
       },
       {
-        "id": "0918b349",
+        "id": "6b0b36bc",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
@@ -2849,10 +2836,5 @@
     ],
     "toolsUnavailable": false,
     "baseline": "host"
-  },
-  "bypassed": true,
-  "bypass": {
-    "level": "V3",
-    "failure": null
   }
 }

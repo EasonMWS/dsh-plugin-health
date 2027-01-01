@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T16:18:26.231Z",
+  "generatedAt": "2027-01-01T17:34:50.456Z",
   "hostVersion": "0.3.0-rc.5",
-  "plugin": "@michengai/dsh-skills-manager@1.5.29",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-k7E1Fg",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-k7E1Fg/home",
+  "plugin": "@michengai/dsh-skills-manager@1.5.30",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-07rCXj",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-07rCXj/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-27T16:18:26.627Z",
-      "durationMs": 1244,
+      "startedAt": "2027-01-01T17:34:50.948Z",
+      "durationMs": 2291,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @michengai/dsh-skills-manager 1.5.29\n\nPackages: +2\n++\nProgress: resolved 2, reused 0, downloaded 2, added 2, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  @michengai/dsh-skills-manager@1.5.29\nDone in 620ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-k7E1Fg/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @michengai/dsh-skills-manager 1.5.30\n\nPackages: +2\n++\nProgress: resolved 2, reused 0, downloaded 2, added 2, done\nDone in 1.2s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-07rCXj/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-27T16:18:27.874Z",
-      "durationMs": 1904,
+      "startedAt": "2027-01-01T17:34:53.242Z",
+      "durationMs": 3521,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:38951/?token=1Z21P2jbKSeqaX2WoABjydIC0DPmDvDHF9kcKtU_qs8\n",
+      "stdout": "dsh web: http://127.0.0.1:36747/?token=ujhWNz90B1XsSF6mlPljpiUWZkYUK_9hmi0ju7J0llQ\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -39,6 +39,12 @@
         "hostCordis": "4.2.1",
         "footprint": {
           "entries": [
+            {
+              "id": "24617776",
+              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+              "state": 2,
+              "disabled": false
+            },
             {
               "id": "include",
               "name": "cordis:include",
@@ -1442,12 +1448,6 @@
               "name": "@deepseek-ai/dsh-agent-preset",
               "state": 2,
               "disabled": false
-            },
-            {
-              "id": "9cee03f3",
-              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-              "state": 2,
-              "disabled": false
             }
           ],
           "tools": [
@@ -1466,6 +1466,11 @@
         "assertions": {
           "bootOnly": true,
           "activeEntries": [
+            {
+              "id": "24617776",
+              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+              "state": 2
+            },
             {
               "id": "include",
               "name": "cordis:include",
@@ -2475,11 +2480,6 @@
               "id": "preset-cordis",
               "name": "@deepseek-ai/dsh-agent-preset",
               "state": 2
-            },
-            {
-              "id": "9cee03f3",
-              "name": "@deepseek-ai/dsh-host-directory-picker-browse",
-              "state": 2
             }
           ]
         }
@@ -2500,8 +2500,8 @@
   "subjects": [
     {
       "name": "@michengai/dsh-skills-manager",
-      "version": "1.5.29",
-      "integrity": "sha512-I1LS0DelsGAjujrstziMmyBHf3HEKmWgrTm1a5e45syVylwS1dwAX+eKRzejh8mt0G/G/Ysx+UBLi+Ft33Uddg==",
+      "version": "1.5.30",
+      "integrity": "sha512-yukR1+292aS5hywlVfUudhQUY4bKJR0JmrXVk/uXE2q3UOS73hLBSUUaWpFW7YZWph0GbxqJ3nzfPAHNsKOHkw==",
       "resolution": "registry"
     }
   ],
@@ -2526,14 +2526,14 @@
   "footprintDelta": {
     "entries": [
       {
-        "id": "skills-manager",
-        "name": "@michengai/dsh-skills-manager",
+        "id": "24617776",
+        "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
       },
       {
-        "id": "9cee03f3",
-        "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+        "id": "skills-manager",
+        "name": "@michengai/dsh-skills-manager",
         "state": 2,
         "disabled": false
       }

@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T18:54:23.652Z",
+  "generatedAt": "2027-01-01T17:30:23.829Z",
   "hostVersion": "0.4.0-rc.2",
-  "plugin": "@changfenhuang/dsh-genui@0.22.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-FVoscF",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-FVoscF/home",
+  "plugin": "@changfenhuang/dsh-genui@0.23.2",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-RWNupO",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-RWNupO/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-29T18:54:23.924Z",
-      "durationMs": 1863,
+      "startedAt": "2027-01-01T17:30:24.114Z",
+      "durationMs": 2108,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @changfenhuang/dsh-genui 0.22.0\n\nPackages: +45\n+++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 45, reused 0, downloaded 45, added 45, done\nDone in 1.2s using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-FVoscF/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ @changfenhuang/dsh-genui 0.23.2\n\nPackages: +45\n+++++++++++++++++++++++++++++++++++++++++++++\nProgress: resolved 45, reused 0, downloaded 45, added 45, done\nDone in 1.4s using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-RWNupO/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-29T18:54:25.805Z",
-      "durationMs": 2689,
+      "startedAt": "2027-01-01T17:30:26.287Z",
+      "durationMs": 2586,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:41179/?token=CYxAM714f9Mz7vjB3rhr667_D_94J3hmYWD4wHBe9X4\n",
+      "stdout": "dsh web: http://127.0.0.1:34139/?token=RSFDMe5omxOijk4QzJZOQh68YYAQCJy0AzvfYQ2_yrc\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1486,7 +1486,7 @@
               "disabled": false
             },
             {
-              "id": "ec8ccafc",
+              "id": "515708a3",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -1498,7 +1498,8 @@
             "team_task_get",
             "team_task_list",
             "team_task_update",
-            "validate_dsh_ui"
+            "validate_dsh_ui",
+            "write_visual_file"
           ],
           "toolsUnavailable": false
         },
@@ -2565,7 +2566,7 @@
               "state": 2
             },
             {
-              "id": "ec8ccafc",
+              "id": "515708a3",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2588,8 +2589,8 @@
   "subjects": [
     {
       "name": "@changfenhuang/dsh-genui",
-      "version": "0.22.0",
-      "integrity": "sha512-AB3cjen96l7xzoxxSr8TnbY1UnDDK23PEh/QICVC97zY/hPz/hjr/n6P+4Ef+3T8h7ycvZm50BOVZTpc0NyyQw==",
+      "version": "0.23.2",
+      "integrity": "sha512-fJOR6ioq6/E1PYpa7aZsM3ksyT5QpEQSFkRGMECcQrGdYGYdeUMiH5YzyiLEZMtsoUZqWIadTW/hJ/KjpF/JqA==",
       "resolution": "registry"
     }
   ],
@@ -2620,7 +2621,7 @@
         "disabled": false
       },
       {
-        "id": "ec8ccafc",
+        "id": "515708a3",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
@@ -2628,7 +2629,8 @@
     ],
     "tools": [
       "render_ui",
-      "validate_dsh_ui"
+      "validate_dsh_ui",
+      "write_visual_file"
     ],
     "toolsUnavailable": false,
     "baseline": "host"

@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T18:55:18.815Z",
+  "generatedAt": "2027-01-01T17:31:01.827Z",
   "hostVersion": "0.4.0-rc.2",
-  "plugin": "dsh-unlag@1.17.22",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-zUAJDO",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-zUAJDO/home",
+  "plugin": "dsh-unlag@1.17.25",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-pSU0hY",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-pSU0hY/home",
   "profile": "health-smoke",
   "ok": false,
   "stages": [
     {
       "name": "install",
-      "startedAt": "2026-12-29T18:55:19.180Z",
-      "durationMs": 1285,
+      "startedAt": "2027-01-01T17:31:02.328Z",
+      "durationMs": 1952,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-unlag 1.17.22\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-unlag@1.17.22\nDone in 560ms using pnpm v11.7.0\n",
-      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-zUAJDO/home/profiles/health-smoke\n",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n\ndependencies:\n+ dsh-unlag 1.17.25\n\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nAdded 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):\n  dsh-unlag@1.17.25\nDone in 891ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-pSU0hY/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-29T18:55:20.466Z",
-      "durationMs": 2589,
+      "startedAt": "2027-01-01T17:31:04.283Z",
+      "durationMs": 3667,
       "ok": false,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "dsh web: http://127.0.0.1:36325/?token=24Qlh_WSkY4EqrwYeaD2PZq93BOO5n-m0SmfsGXBe8E\n",
+      "stdout": "dsh web: http://127.0.0.1:41787/?token=oetitqxv_0CKHmcurW96rrW-rwU-MrBCJzyHUvOvXts\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1486,7 +1486,7 @@
               "disabled": false
             },
             {
-              "id": "41b49bc9",
+              "id": "b462239c",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2564,7 +2564,7 @@
               "state": 2
             },
             {
-              "id": "41b49bc9",
+              "id": "b462239c",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2587,8 +2587,8 @@
   "subjects": [
     {
       "name": "dsh-unlag",
-      "version": "1.17.22",
-      "integrity": "sha512-vdWh3QxTmjjjM5wio4ml3sTU3oYhFiI569trU3qV0ruJSNeuYw5ZLL2QaCBrSYoNyI3OM9QZAFF4u+HNVZP8jQ==",
+      "version": "1.17.25",
+      "integrity": "sha512-rxccDbvhG83oIOO3UeUG5zWCxN1yWcOtIUXygqC7HcbSem/+CGbhDRyZ6ofxarCrJhKamXV1aZMSv/C5tZcXvw==",
       "resolution": "registry"
     }
   ],
@@ -2611,7 +2611,7 @@
   "failure": {
     "stage": "runtime",
     "kind": "unknown",
-    "detail": "dsh web: http://127.0.0.1:36325/?token=24Qlh_WSkY4EqrwYeaD2PZq93BOO5n-m0SmfsGXBe8E"
+    "detail": "dsh web: http://127.0.0.1:41787/?token=oetitqxv_0CKHmcurW96rrW-rwU-MrBCJzyHUvOvXts"
   },
   "level": "V2",
   "declared": true,
@@ -2624,7 +2624,7 @@
         "disabled": false
       },
       {
-        "id": "41b49bc9",
+        "id": "b462239c",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false

@@ -1,49 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T18:55:11.813Z",
+  "generatedAt": "2027-01-01T17:30:56.408Z",
   "hostVersion": "0.4.0-rc.2",
-  "plugin": "dsh-builtin-browser@2.0.0",
-  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Le0MLa",
-  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-Le0MLa/home",
+  "plugin": "dsh-builtin-browser@2.0.1",
+  "directory": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-9ZbXsG",
+  "home": "/home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-9ZbXsG/home",
   "profile": "health-smoke",
   "ok": true,
   "stages": [
     {
-      "name": "allow-version",
-      "startedAt": "2026-12-29T18:55:12.113Z",
-      "durationMs": 110,
-      "ok": true,
-      "exitCode": 0,
-      "signal": null,
-      "timedOut": false,
-      "orphaned": false,
-      "stdout": "dsh: allowed dsh-builtin-browser@2.0.0 for DSH 0.4.0-rc.2\n",
-      "stderr": "dsh: warning: allowing incompatible plugin versions can break the application or corrupt data. Approval applies only to the exact package and DSH versions.\n",
-      "truncated": false
-    },
-    {
       "name": "install",
-      "startedAt": "2026-12-29T18:55:12.223Z",
-      "durationMs": 1455,
+      "startedAt": "2027-01-01T17:30:56.716Z",
+      "durationMs": 1472,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-builtin-browser 2.0.0\n\nPackages: +3\n+++\nProgress: resolved 3, reused 0, downloaded 3, added 3, done\nDone in 832ms using pnpm v11.7.0\n",
-      "stderr": "",
+      "stdout": "Progress: resolved 1, reused 0, downloaded 0, added 0\n[WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.\n\ndependencies:\n+ dsh-builtin-browser 2.0.1\n\nPackages: +3\n+++\nProgress: resolved 3, reused 0, downloaded 3, added 3, done\nDone in 862ms using pnpm v11.7.0\n",
+      "stderr": "dsh: initialized profile health-smoke at /home/runner/work/dsh-plugin-health/dsh-plugin-health/out/runs/dsh-health-smoke-9ZbXsG/home/profiles/health-smoke\n",
       "truncated": false
     },
     {
       "name": "runtime",
-      "startedAt": "2026-12-29T18:55:13.682Z",
-      "durationMs": 2997,
+      "startedAt": "2027-01-01T17:30:58.190Z",
+      "durationMs": 2347,
       "ok": true,
       "exitCode": 0,
       "signal": null,
       "timedOut": false,
       "orphaned": false,
-      "stdout": "[tool-browser] registered, surface=panel\ndsh web: http://127.0.0.1:36627/?token=F2Hfj4tkmSypujOOTfoFpKWFpq6KgF85J8CLRCRvuKk\n",
+      "stdout": "[tool-browser] registered, surface=panel\ndsh web: http://127.0.0.1:36605/?token=ZW0rOM2f3qoCIu4Olgg1WLuU_Jadg5qm6ADF5l-sK6Y\n",
       "stderr": "",
       "truncated": false,
       "details": {
@@ -1523,7 +1510,7 @@
               "disabled": false
             },
             {
-              "id": "ae61379e",
+              "id": "0862cf16",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2,
               "disabled": false
@@ -2625,7 +2612,7 @@
               "state": 2
             },
             {
-              "id": "ae61379e",
+              "id": "0862cf16",
               "name": "@deepseek-ai/dsh-host-directory-picker-browse",
               "state": 2
             }
@@ -2648,8 +2635,8 @@
   "subjects": [
     {
       "name": "dsh-builtin-browser",
-      "version": "2.0.0",
-      "integrity": "sha512-9jWb6ft5fEprSZ4WRXQa4sE+pZ7ww3eT8oachaJVS6o4MBEPahZCTd444pFoVZ//yPyJi/WUQSR8PvH7DREIVw==",
+      "version": "2.0.1",
+      "integrity": "sha512-pzBmLy45TgL3G2MW1nXo897RG2Yfnfueij6R6lsRyKm1BoLuRLIXMqGGK3oAWqAXAbJgYGUtlfIldS4dlGEriQ==",
       "resolution": "registry"
     }
   ],
@@ -2669,8 +2656,8 @@
   "hostBundles": [
     "@deepseek-ai/dsh-web-app"
   ],
-  "level": null,
-  "declared": false,
+  "level": "V3",
+  "declared": true,
   "footprintDelta": {
     "entries": [
       {
@@ -2704,7 +2691,7 @@
         "disabled": false
       },
       {
-        "id": "ae61379e",
+        "id": "0862cf16",
         "name": "@deepseek-ai/dsh-host-directory-picker-browse",
         "state": 2,
         "disabled": false
@@ -2719,10 +2706,5 @@
     ],
     "toolsUnavailable": false,
     "baseline": "host"
-  },
-  "bypassed": true,
-  "bypass": {
-    "level": "V3",
-    "failure": null
   }
 }
